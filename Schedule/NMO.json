@@ -1,6 +1,22 @@
 {
   "data" : [
     {
+      "dest_station" : "DP",
+      "dest_station_name" : "DEPOK",
+      "trains" : [
+        {
+          "color" : "#F76114",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-DEPOK",
+          "station_name" : "NAMBO",
+          "time_at_station" : "22:50:00",
+          "train_no" : "1535"
+        }
+      ]
+    },
+    {
       "dest_station" : "JAKK",
       "dest_station_name" : "JAKARTAKOTA",
       "trains" : [
@@ -31,7 +47,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "06:55:00",
+          "time_at_station" : "07:00:00",
           "train_no" : "1505"
         },
         {
@@ -41,7 +57,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "07:50:00",
+          "time_at_station" : "08:00:00",
           "train_no" : "1507"
         },
         {
@@ -51,7 +67,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "09:15:00",
+          "time_at_station" : "09:07:00",
           "train_no" : "1509"
         },
         {
@@ -61,7 +77,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "10:20:00",
+          "time_at_station" : "10:08:00",
           "train_no" : "1511"
         },
         {
@@ -71,7 +87,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "11:20:00",
+          "time_at_station" : "11:16:00",
           "train_no" : "1513"
         },
         {
@@ -81,8 +97,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "12:35:00",
-          "train_no" : "1515A"
+          "time_at_station" : "12:15:00",
+          "train_no" : "1515"
         },
         {
           "color" : "#E30A16",
@@ -91,7 +107,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "13:45:00",
+          "time_at_station" : "13:29:00",
           "train_no" : "1517"
         },
         {
@@ -101,7 +117,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "14:50:00",
+          "time_at_station" : "14:30:00",
           "train_no" : "1519"
         },
         {
@@ -111,7 +127,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "16:00:00",
+          "time_at_station" : "15:30:00",
           "train_no" : "1521"
         },
         {
@@ -121,7 +137,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "16:55:00",
+          "time_at_station" : "16:37:00",
           "train_no" : "1523"
         },
         {
@@ -131,7 +147,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "18:00:00",
+          "time_at_station" : "17:45:00",
           "train_no" : "1525"
         },
         {
@@ -141,7 +157,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "19:17:00",
+          "time_at_station" : "18:38:00",
           "train_no" : "1527"
         },
         {
@@ -151,7 +167,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "20:27:00",
+          "time_at_station" : "19:38:00",
           "train_no" : "1529"
         },
         {
@@ -161,11 +177,21 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "NAMBO",
-          "time_at_station" : "21:55:00",
+          "time_at_station" : "20:40:00",
           "train_no" : "1531"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "NAMBO",
+          "time_at_station" : "21:53:00",
+          "train_no" : "1533"
         }
       ]
     }
   ],
-  "timestamp" : 1794990201
+  "timestamp" : 1796389509
 }

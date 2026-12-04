@@ -1,6 +1,680 @@
 {
   "data" : [
     {
+      "dest_station" : "BST",
+      "dest_station_name" : " BANDARASOEKARNOHATTA",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : " BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BOGOR - BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "06:35:00",
+          "train_no" : "809-810"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : " BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BOGOR - BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "10:35:00",
+          "train_no" : "841-842"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : " BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BOGOR - BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "21:35:00",
+          "train_no" : "929-930"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BST",
+      "dest_station_name" : "BANDARASOEKARNOHATTA",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "05:35:00",
+          "train_no" : "801-802"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "06:05:00",
+          "train_no" : "805F-806F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "07:05:00",
+          "train_no" : "813-814"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "07:35:00",
+          "train_no" : "817-818"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "08:05:00",
+          "train_no" : "821-822"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "08:35:00",
+          "train_no" : "825-826"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "09:05:00",
+          "train_no" : "829-830"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "10:05:00",
+          "train_no" : "837-838"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "11:05:00",
+          "train_no" : "845-846"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "11:35:00",
+          "train_no" : "849-850"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "12:05:00",
+          "train_no" : "853-854"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "12:35:00",
+          "train_no" : "857-858"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "13:05:00",
+          "train_no" : "861-862"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "13:35:00",
+          "train_no" : "865-866"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "14:05:00",
+          "train_no" : "869-870"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "14:35:00",
+          "train_no" : "873-874"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "15:05:00",
+          "train_no" : "877-878"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "15:35:00",
+          "train_no" : "881-882"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "16:05:00",
+          "train_no" : "885-886"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "16:35:00",
+          "train_no" : "889-890"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "17:05:00",
+          "train_no" : "893-894"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "17:35:00",
+          "train_no" : "897-898"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "18:05:00",
+          "train_no" : "901-902"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "19:05:00",
+          "train_no" : "909-910"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "19:35:00",
+          "train_no" : "913-914"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "20:05:00",
+          "train_no" : "917-918"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "20:35:00",
+          "train_no" : "921-922"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "21:05:00",
+          "train_no" : "925F-926F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "22:05:00",
+          "train_no" : "933F-934F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "22:35:00",
+          "train_no" : "937-938"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BOO",
+      "dest_station_name" : " BOGOR",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "BOO",
+          "dest_station_name" : " BOGOR",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA - BOGOR",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "07:09:00",
+          "train_no" : "811-812"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BOO",
+          "dest_station_name" : " BOGOR",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA - BOGOR",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "18:09:00",
+          "train_no" : "899-900"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BOO",
+          "dest_station_name" : " BOGOR",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA - BOGOR",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "20:09:00",
+          "train_no" : "915-916"
+        }
+      ]
+    },
+    {
+      "dest_station" : "MRI",
+      "dest_station_name" : "MANGGARAI",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "06:09:00",
+          "train_no" : "803-804"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "06:39:00",
+          "train_no" : "807F-808F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "07:39:00",
+          "train_no" : "815-816"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "08:09:00",
+          "train_no" : "819-820"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "08:39:00",
+          "train_no" : "823-824"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "09:09:00",
+          "train_no" : "827-828"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "10:39:00",
+          "train_no" : "839-840"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "11:09:00",
+          "train_no" : "843-844"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "11:39:00",
+          "train_no" : "847-848"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "12:09:00",
+          "train_no" : "851-852"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "12:39:00",
+          "train_no" : "855-856"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "13:09:00",
+          "train_no" : "859-860"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "13:39:00",
+          "train_no" : "863-864"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "14:09:00",
+          "train_no" : "867-868"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "14:39:00",
+          "train_no" : "871-872"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "15:09:00",
+          "train_no" : "875-876"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "15:39:00",
+          "train_no" : "879-880"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "16:09:00",
+          "train_no" : "883-884"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "16:39:00",
+          "train_no" : "887-888"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "17:09:00",
+          "train_no" : "891-892"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "17:39:00",
+          "train_no" : "895-896"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "18:39:00",
+          "train_no" : "903-904"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "19:09:00",
+          "train_no" : "907-908"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "19:39:00",
+          "train_no" : "911-912"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "20:39:00",
+          "train_no" : "919-920"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "21:09:00",
+          "train_no" : "923-924"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "21:39:00",
+          "train_no" : "927F-928F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "22:39:00",
+          "train_no" : "935F-936F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "23:09:00",
+          "train_no" : "939-940"
+        }
+      ]
+    },
+    {
       "dest_station" : "TNG",
       "dest_station_name" : "TANGERANG",
       "trains" : [
@@ -11,8 +685,8 @@
           "line_name" : "Commuter Line Tangerang",
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
-          "time_at_station" : "00:08:00",
-          "train_no" : "2024A"
+          "time_at_station" : "00:10:00",
+          "train_no" : "2124"
         },
         {
           "color" : "#623814",
@@ -22,7 +696,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "05:30:00",
-          "train_no" : "1904A"
+          "train_no" : "2002"
         },
         {
           "color" : "#623814",
@@ -32,7 +706,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "05:44:00",
-          "train_no" : "1906A"
+          "train_no" : "2004"
         },
         {
           "color" : "#623814",
@@ -42,7 +716,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:00:00",
-          "train_no" : "1908A"
+          "train_no" : "2006"
         },
         {
           "color" : "#623814",
@@ -52,7 +726,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:14:00",
-          "train_no" : "1910A"
+          "train_no" : "2008"
         },
         {
           "color" : "#623814",
@@ -62,7 +736,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:30:00",
-          "train_no" : "1912A"
+          "train_no" : "2010"
         },
         {
           "color" : "#623814",
@@ -72,7 +746,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:44:00",
-          "train_no" : "1914A"
+          "train_no" : "2012"
         },
         {
           "color" : "#623814",
@@ -82,7 +756,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:00:00",
-          "train_no" : "1916A"
+          "train_no" : "2014"
         },
         {
           "color" : "#623814",
@@ -92,7 +766,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:14:00",
-          "train_no" : "1918A"
+          "train_no" : "2016"
         },
         {
           "color" : "#623814",
@@ -102,7 +776,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:30:00",
-          "train_no" : "1920A"
+          "train_no" : "2018"
         },
         {
           "color" : "#623814",
@@ -112,7 +786,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:44:00",
-          "train_no" : "1922A"
+          "train_no" : "2020"
         },
         {
           "color" : "#623814",
@@ -122,7 +796,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:00:00",
-          "train_no" : "1924A"
+          "train_no" : "2022"
         },
         {
           "color" : "#623814",
@@ -132,7 +806,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:14:00",
-          "train_no" : "1926A"
+          "train_no" : "2024"
         },
         {
           "color" : "#623814",
@@ -142,7 +816,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:30:00",
-          "train_no" : "1928A"
+          "train_no" : "2026"
         },
         {
           "color" : "#623814",
@@ -152,7 +826,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:44:00",
-          "train_no" : "1930A"
+          "train_no" : "2028"
         },
         {
           "color" : "#623814",
@@ -162,7 +836,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:00:00",
-          "train_no" : "1932A"
+          "train_no" : "2030"
         },
         {
           "color" : "#623814",
@@ -172,7 +846,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:14:00",
-          "train_no" : "1934A"
+          "train_no" : "2032"
         },
         {
           "color" : "#623814",
@@ -182,7 +856,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:30:00",
-          "train_no" : "1936A"
+          "train_no" : "2034"
         },
         {
           "color" : "#623814",
@@ -192,7 +866,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:44:00",
-          "train_no" : "1938A"
+          "train_no" : "2036"
         },
         {
           "color" : "#623814",
@@ -202,7 +876,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "10:00:00",
-          "train_no" : "1940A"
+          "train_no" : "2038"
         },
         {
           "color" : "#623814",
@@ -212,17 +886,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "10:14:00",
-          "train_no" : "1942A"
-        },
-        {
-          "color" : "#623814",
-          "dest_station" : "TNG",
-          "dest_station_name" : "TANGERANG",
-          "line_name" : "Commuter Line Tangerang",
-          "route" : "DURI-TANGERANG",
-          "station_name" : "BATU CEPER",
-          "time_at_station" : "10:30:00",
-          "train_no" : "1944A"
+          "train_no" : "2040"
         },
         {
           "color" : "#623814",
@@ -232,7 +896,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "10:44:00",
-          "train_no" : "1946A"
+          "train_no" : "2042"
         },
         {
           "color" : "#623814",
@@ -242,7 +906,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "11:00:00",
-          "train_no" : "1948A"
+          "train_no" : "2044"
         },
         {
           "color" : "#623814",
@@ -252,7 +916,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "11:30:00",
-          "train_no" : "1950A"
+          "train_no" : "2046"
         },
         {
           "color" : "#623814",
@@ -262,7 +926,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "12:00:00",
-          "train_no" : "1952A"
+          "train_no" : "2048"
         },
         {
           "color" : "#623814",
@@ -272,7 +936,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "12:30:00",
-          "train_no" : "1954A"
+          "train_no" : "2052"
         },
         {
           "color" : "#623814",
@@ -282,7 +946,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "13:00:00",
-          "train_no" : "1956A"
+          "train_no" : "2054"
         },
         {
           "color" : "#623814",
@@ -292,7 +956,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "13:30:00",
-          "train_no" : "1958A"
+          "train_no" : "2056"
         },
         {
           "color" : "#623814",
@@ -302,7 +966,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "14:00:00",
-          "train_no" : "1960A"
+          "train_no" : "2058"
         },
         {
           "color" : "#623814",
@@ -312,7 +976,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "14:30:00",
-          "train_no" : "1962A"
+          "train_no" : "2060"
         },
         {
           "color" : "#623814",
@@ -322,7 +986,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "15:00:00",
-          "train_no" : "1964A"
+          "train_no" : "2062"
         },
         {
           "color" : "#623814",
@@ -332,7 +996,17 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "15:30:00",
-          "train_no" : "1966A"
+          "train_no" : "2064"
+        },
+        {
+          "color" : "#623814",
+          "dest_station" : "TNG",
+          "dest_station_name" : "TANGERANG",
+          "line_name" : "Commuter Line Tangerang",
+          "route" : "DURI-TANGERANG",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "15:44:00",
+          "train_no" : "2066"
         },
         {
           "color" : "#623814",
@@ -342,7 +1016,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:00:00",
-          "train_no" : "1968A"
+          "train_no" : "2068"
         },
         {
           "color" : "#623814",
@@ -352,7 +1026,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:14:00",
-          "train_no" : "1970A"
+          "train_no" : "2070"
         },
         {
           "color" : "#623814",
@@ -362,7 +1036,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:30:00",
-          "train_no" : "1972A"
+          "train_no" : "2072"
         },
         {
           "color" : "#623814",
@@ -372,7 +1046,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:44:00",
-          "train_no" : "1974A"
+          "train_no" : "2074"
         },
         {
           "color" : "#623814",
@@ -382,7 +1056,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:00:00",
-          "train_no" : "1976A"
+          "train_no" : "2076"
         },
         {
           "color" : "#623814",
@@ -392,7 +1066,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:14:00",
-          "train_no" : "1978A"
+          "train_no" : "2078"
         },
         {
           "color" : "#623814",
@@ -402,7 +1076,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:30:00",
-          "train_no" : "1980A"
+          "train_no" : "2080"
         },
         {
           "color" : "#623814",
@@ -412,7 +1086,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:44:00",
-          "train_no" : "1982A"
+          "train_no" : "2082"
         },
         {
           "color" : "#623814",
@@ -422,7 +1096,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:00:00",
-          "train_no" : "1984A"
+          "train_no" : "2084"
         },
         {
           "color" : "#623814",
@@ -432,7 +1106,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:14:00",
-          "train_no" : "1986A"
+          "train_no" : "2086"
         },
         {
           "color" : "#623814",
@@ -442,7 +1116,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:30:00",
-          "train_no" : "1988A"
+          "train_no" : "2088"
         },
         {
           "color" : "#623814",
@@ -452,7 +1126,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:44:00",
-          "train_no" : "1990A"
+          "train_no" : "2090"
         },
         {
           "color" : "#623814",
@@ -462,7 +1136,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:00:00",
-          "train_no" : "1992A"
+          "train_no" : "2092"
         },
         {
           "color" : "#623814",
@@ -472,7 +1146,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:14:00",
-          "train_no" : "1994A"
+          "train_no" : "2094"
         },
         {
           "color" : "#623814",
@@ -482,7 +1156,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:30:00",
-          "train_no" : "1996A"
+          "train_no" : "2096"
         },
         {
           "color" : "#623814",
@@ -492,7 +1166,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:44:00",
-          "train_no" : "1998A"
+          "train_no" : "2098"
         },
         {
           "color" : "#623814",
@@ -502,7 +1176,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:00:00",
-          "train_no" : "2000A"
+          "train_no" : "2100"
         },
         {
           "color" : "#623814",
@@ -512,7 +1186,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:14:00",
-          "train_no" : "2002A"
+          "train_no" : "2102"
         },
         {
           "color" : "#623814",
@@ -522,7 +1196,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:30:00",
-          "train_no" : "2004A"
+          "train_no" : "2104"
         },
         {
           "color" : "#623814",
@@ -532,7 +1206,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:44:00",
-          "train_no" : "2006A"
+          "train_no" : "2106"
         },
         {
           "color" : "#623814",
@@ -542,7 +1216,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "21:00:00",
-          "train_no" : "2008A"
+          "train_no" : "2108"
         },
         {
           "color" : "#623814",
@@ -552,7 +1226,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "21:14:00",
-          "train_no" : "2010A"
+          "train_no" : "2110"
         },
         {
           "color" : "#623814",
@@ -562,7 +1236,17 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "21:30:00",
-          "train_no" : "2012A"
+          "train_no" : "2112"
+        },
+        {
+          "color" : "#623814",
+          "dest_station" : "TNG",
+          "dest_station_name" : "TANGERANG",
+          "line_name" : "Commuter Line Tangerang",
+          "route" : "DURI-TANGERANG",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "21:44:00",
+          "train_no" : "2114"
         },
         {
           "color" : "#623814",
@@ -572,7 +1256,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "22:14:00",
-          "train_no" : "2016A"
+          "train_no" : "2116"
         },
         {
           "color" : "#623814",
@@ -582,7 +1266,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "22:44:00",
-          "train_no" : "2018A"
+          "train_no" : "2118"
         },
         {
           "color" : "#623814",
@@ -592,7 +1276,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "23:14:00",
-          "train_no" : "2020A"
+          "train_no" : "2120"
         },
         {
           "color" : "#623814",
@@ -602,7 +1286,7 @@
           "route" : "DURI-TANGERANG",
           "station_name" : "BATU CEPER",
           "time_at_station" : "23:35:00",
-          "train_no" : "2022A"
+          "train_no" : "2122"
         }
       ]
     },
@@ -617,8 +1301,8 @@
           "line_name" : "Commuter Line Tangerang",
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
-          "time_at_station" : "04:34:00",
-          "train_no" : "1903A"
+          "time_at_station" : "04:33:00",
+          "train_no" : "2001"
         },
         {
           "color" : "#623814",
@@ -628,7 +1312,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "04:57:00",
-          "train_no" : "1905A"
+          "train_no" : "2003"
         },
         {
           "color" : "#623814",
@@ -638,7 +1322,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "05:14:00",
-          "train_no" : "1907A"
+          "train_no" : "2005"
         },
         {
           "color" : "#623814",
@@ -648,7 +1332,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "05:27:00",
-          "train_no" : "1909A"
+          "train_no" : "2007"
         },
         {
           "color" : "#623814",
@@ -658,7 +1342,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "05:44:00",
-          "train_no" : "1911A"
+          "train_no" : "2009"
         },
         {
           "color" : "#623814",
@@ -668,7 +1352,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "05:57:00",
-          "train_no" : "1913A"
+          "train_no" : "2011"
         },
         {
           "color" : "#623814",
@@ -678,7 +1362,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:14:00",
-          "train_no" : "1915A"
+          "train_no" : "2013"
         },
         {
           "color" : "#623814",
@@ -688,7 +1372,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:27:00",
-          "train_no" : "1917A"
+          "train_no" : "2015"
         },
         {
           "color" : "#623814",
@@ -698,7 +1382,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:44:00",
-          "train_no" : "1919A"
+          "train_no" : "2017"
         },
         {
           "color" : "#623814",
@@ -708,7 +1392,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "06:57:00",
-          "train_no" : "1921A"
+          "train_no" : "2019"
         },
         {
           "color" : "#623814",
@@ -718,7 +1402,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:14:00",
-          "train_no" : "1923A"
+          "train_no" : "2021"
         },
         {
           "color" : "#623814",
@@ -728,7 +1412,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:27:00",
-          "train_no" : "1925A"
+          "train_no" : "2023"
         },
         {
           "color" : "#623814",
@@ -738,7 +1422,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:44:00",
-          "train_no" : "1927A"
+          "train_no" : "2025"
         },
         {
           "color" : "#623814",
@@ -748,7 +1432,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "07:57:00",
-          "train_no" : "1929A"
+          "train_no" : "2027"
         },
         {
           "color" : "#623814",
@@ -758,7 +1442,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:14:00",
-          "train_no" : "1931A"
+          "train_no" : "2029"
         },
         {
           "color" : "#623814",
@@ -768,7 +1452,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:27:00",
-          "train_no" : "1933A"
+          "train_no" : "2031"
         },
         {
           "color" : "#623814",
@@ -778,7 +1462,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:44:00",
-          "train_no" : "1935A"
+          "train_no" : "2033"
         },
         {
           "color" : "#623814",
@@ -788,7 +1472,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "08:57:00",
-          "train_no" : "1937A"
+          "train_no" : "2035"
         },
         {
           "color" : "#623814",
@@ -798,7 +1482,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:14:00",
-          "train_no" : "1939A"
+          "train_no" : "2037"
         },
         {
           "color" : "#623814",
@@ -808,7 +1492,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:27:00",
-          "train_no" : "1941A"
+          "train_no" : "2039"
         },
         {
           "color" : "#623814",
@@ -818,7 +1502,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:44:00",
-          "train_no" : "1943A"
+          "train_no" : "2041"
         },
         {
           "color" : "#623814",
@@ -828,7 +1512,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "09:57:00",
-          "train_no" : "1945A"
+          "train_no" : "2043"
         },
         {
           "color" : "#623814",
@@ -838,7 +1522,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "10:14:00",
-          "train_no" : "1947A"
+          "train_no" : "2045"
         },
         {
           "color" : "#623814",
@@ -848,7 +1532,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "10:44:00",
-          "train_no" : "1949A"
+          "train_no" : "2047"
         },
         {
           "color" : "#623814",
@@ -858,7 +1542,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "11:14:00",
-          "train_no" : "1951A"
+          "train_no" : "2049"
         },
         {
           "color" : "#623814",
@@ -868,7 +1552,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "11:44:00",
-          "train_no" : "1953A"
+          "train_no" : "2051"
         },
         {
           "color" : "#623814",
@@ -878,7 +1562,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "12:14:00",
-          "train_no" : "1955A"
+          "train_no" : "2053"
         },
         {
           "color" : "#623814",
@@ -888,7 +1572,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "12:44:00",
-          "train_no" : "1957A"
+          "train_no" : "2055"
         },
         {
           "color" : "#623814",
@@ -898,7 +1582,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "13:14:00",
-          "train_no" : "1959A"
+          "train_no" : "2057"
         },
         {
           "color" : "#623814",
@@ -908,7 +1592,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "13:44:00",
-          "train_no" : "1961A"
+          "train_no" : "2059"
         },
         {
           "color" : "#623814",
@@ -918,7 +1602,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "14:14:00",
-          "train_no" : "1963A"
+          "train_no" : "2061"
         },
         {
           "color" : "#623814",
@@ -928,7 +1612,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "14:44:00",
-          "train_no" : "1965A"
+          "train_no" : "2063"
         },
         {
           "color" : "#623814",
@@ -937,8 +1621,8 @@
           "line_name" : "Commuter Line Tangerang",
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1967A"
+          "time_at_station" : "14:57:00",
+          "train_no" : "2065"
         },
         {
           "color" : "#623814",
@@ -948,7 +1632,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "15:27:00",
-          "train_no" : "1969A"
+          "train_no" : "2069"
         },
         {
           "color" : "#623814",
@@ -958,7 +1642,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "15:44:00",
-          "train_no" : "1971A"
+          "train_no" : "2071"
         },
         {
           "color" : "#623814",
@@ -968,7 +1652,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "15:57:00",
-          "train_no" : "1973A"
+          "train_no" : "2073"
         },
         {
           "color" : "#623814",
@@ -978,7 +1662,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:14:00",
-          "train_no" : "1975A"
+          "train_no" : "2075"
         },
         {
           "color" : "#623814",
@@ -988,7 +1672,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:27:00",
-          "train_no" : "1977A"
+          "train_no" : "2077"
         },
         {
           "color" : "#623814",
@@ -998,7 +1682,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:44:00",
-          "train_no" : "1979A"
+          "train_no" : "2079"
         },
         {
           "color" : "#623814",
@@ -1008,7 +1692,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "16:57:00",
-          "train_no" : "1981A"
+          "train_no" : "2081"
         },
         {
           "color" : "#623814",
@@ -1018,7 +1702,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:14:00",
-          "train_no" : "1983A"
+          "train_no" : "2083"
         },
         {
           "color" : "#623814",
@@ -1028,7 +1712,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:27:00",
-          "train_no" : "1985A"
+          "train_no" : "2085"
         },
         {
           "color" : "#623814",
@@ -1038,7 +1722,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:44:00",
-          "train_no" : "1987A"
+          "train_no" : "2087"
         },
         {
           "color" : "#623814",
@@ -1048,7 +1732,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "17:57:00",
-          "train_no" : "1989A"
+          "train_no" : "2089"
         },
         {
           "color" : "#623814",
@@ -1058,7 +1742,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:14:00",
-          "train_no" : "1991A"
+          "train_no" : "2091"
         },
         {
           "color" : "#623814",
@@ -1068,7 +1752,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:27:00",
-          "train_no" : "1993A"
+          "train_no" : "2093"
         },
         {
           "color" : "#623814",
@@ -1078,7 +1762,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:44:00",
-          "train_no" : "1995A"
+          "train_no" : "2095"
         },
         {
           "color" : "#623814",
@@ -1088,7 +1772,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "18:57:00",
-          "train_no" : "1997A"
+          "train_no" : "2097"
         },
         {
           "color" : "#623814",
@@ -1098,7 +1782,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:14:00",
-          "train_no" : "1999A"
+          "train_no" : "2099"
         },
         {
           "color" : "#623814",
@@ -1108,7 +1792,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:27:00",
-          "train_no" : "2001A"
+          "train_no" : "2101"
         },
         {
           "color" : "#623814",
@@ -1118,7 +1802,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:44:00",
-          "train_no" : "2003A"
+          "train_no" : "2103"
         },
         {
           "color" : "#623814",
@@ -1128,7 +1812,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "19:57:00",
-          "train_no" : "2005A"
+          "train_no" : "2105"
         },
         {
           "color" : "#623814",
@@ -1138,7 +1822,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:14:00",
-          "train_no" : "2007A"
+          "train_no" : "2107"
         },
         {
           "color" : "#623814",
@@ -1148,7 +1832,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:27:00",
-          "train_no" : "2009A"
+          "train_no" : "2109"
         },
         {
           "color" : "#623814",
@@ -1158,7 +1842,17 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "20:44:00",
-          "train_no" : "2011A"
+          "train_no" : "2111"
+        },
+        {
+          "color" : "#623814",
+          "dest_station" : "DU",
+          "dest_station_name" : "DURI",
+          "line_name" : "Commuter Line Tangerang",
+          "route" : "TANGERANG-DURI",
+          "station_name" : "BATU CEPER",
+          "time_at_station" : "20:57:00",
+          "train_no" : "2113"
         },
         {
           "color" : "#623814",
@@ -1168,7 +1862,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "21:14:00",
-          "train_no" : "2013A"
+          "train_no" : "2115"
         },
         {
           "color" : "#623814",
@@ -1178,7 +1872,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "21:27:00",
-          "train_no" : "2015A"
+          "train_no" : "2117"
         },
         {
           "color" : "#623814",
@@ -1188,7 +1882,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "21:57:00",
-          "train_no" : "2017A"
+          "train_no" : "2119"
         },
         {
           "color" : "#623814",
@@ -1198,7 +1892,7 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "22:14:00",
-          "train_no" : "2019A"
+          "train_no" : "2121"
         },
         {
           "color" : "#623814",
@@ -1208,10 +1902,10 @@
           "route" : "TANGERANG-DURI",
           "station_name" : "BATU CEPER",
           "time_at_station" : "22:44:00",
-          "train_no" : "2021A"
+          "train_no" : "2123"
         }
       ]
     }
   ],
-  "timestamp" : 1794990183
+  "timestamp" : 1796389474
 }

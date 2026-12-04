@@ -18,7 +18,7 @@
         "line" : 2,
         "station_id" : "POC",
         "station_name" : "Pondok Cina",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 2,
         "station_id" : "UI",
         "station_name" : "Universitas Indonesia",
-        "time" : 4,
+        "time" : 3,
         "transit" : false
       }
     ]

@@ -1,61 +1,87 @@
 {
   "data" : [
     {
+      "dest_station" : "KM",
+      "dest_station_name" : "KEBUMEN",
+      "trains" : [
+        {
+          "color" : "#16812b",
+          "dest_station" : "KM",
+          "dest_station_name" : "KEBUMEN",
+          "line_name" : "Dinas Rangkaian",
+          "route" : "KUTOARJO-KEBUMEN",
+          "station_name" : "KUTOARJO",
+          "time_at_station" : "03:45:00",
+          "train_no" : "R522-1"
+        },
+        {
+          "color" : "#16812b",
+          "dest_station" : "KM",
+          "dest_station_name" : "KEBUMEN",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KEBUMEN",
+          "station_name" : "KUTOARJO",
+          "time_at_station" : "20:32:00",
+          "train_no" : "521"
+        }
+      ]
+    },
+    {
       "dest_station" : "YK",
       "dest_station_name" : "YOGYAKARTA",
       "trains" : [
         {
-          "color" : "#0084D8",
+          "color" : "#16812b",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "KUTOARJO-YOGYAKARTA",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "KEBUMEN-YOGYAKARTA",
           "station_name" : "KUTOARJO",
-          "time_at_station" : "05:10:00",
-          "train_no" : "508"
+          "time_at_station" : "05:28:00",
+          "train_no" : "522"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "KUTOARJO-YOGYAKARTA",
           "station_name" : "KUTOARJO",
-          "time_at_station" : "09:05:00",
-          "train_no" : "502"
+          "time_at_station" : "08:30:00",
+          "train_no" : "516"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "KUTOARJO-YOGYAKARTA",
           "station_name" : "KUTOARJO",
-          "time_at_station" : "13:19:00",
-          "train_no" : "504"
+          "time_at_station" : "13:15:00",
+          "train_no" : "518"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "KUTOARJO-YOGYAKARTA",
           "station_name" : "KUTOARJO",
-          "time_at_station" : "16:50:00",
-          "train_no" : "506"
+          "time_at_station" : "17:04:00",
+          "train_no" : "520"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "KUTOARJO-YOGYAKARTA",
           "station_name" : "KUTOARJO",
-          "time_at_station" : "18:45:00",
-          "train_no" : "510"
+          "time_at_station" : "18:56:00",
+          "train_no" : "524"
         }
       ]
     }
   ],
-  "timestamp" : 1794990214
+  "timestamp" : 1796389547
 }

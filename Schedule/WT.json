@@ -1,182 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "YK",
-      "dest_station_name" : "YOGYAKARTA",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "05:31:00",
-          "train_no" : "522"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "KUTOARJO-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "05:45:00",
-          "train_no" : "508"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "06:35:00",
-          "train_no" : "562"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "08:01:00",
-          "train_no" : "524"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "KUTOARJO-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "09:41:00",
-          "train_no" : "502"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "10:08:00",
-          "train_no" : "526"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "11:50:00",
-          "train_no" : "564"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "13:40:00",
-          "train_no" : "528"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "KUTOARJO-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "13:54:00",
-          "train_no" : "504"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "15:11:00",
-          "train_no" : "566"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "15:35:00",
-          "train_no" : "530"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "17:15:00",
-          "train_no" : "568"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "KUTOARJO-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "17:28:00",
-          "train_no" : "506"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "17:49:00",
-          "train_no" : "532"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "KUTOARJO-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "19:20:00",
-          "train_no" : "510"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "20:01:00",
-          "train_no" : "570"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "WATES",
-          "time_at_station" : "21:10:00",
-          "train_no" : "534"
-        }
-      ]
-    },
-    {
       "dest_station" : "YIA",
       "dest_station_name" : "YOGYAKARTA INT AIRPORT",
       "trains" : [
@@ -187,118 +11,310 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "WATES",
-          "time_at_station" : "04:46:00",
+          "time_at_station" : "04:56:00",
+          "train_no" : "541"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "05:38:00",
+          "train_no" : "581"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "06:57:00",
+          "train_no" : "543"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "08:47:00",
+          "train_no" : "545"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "09:48:00",
+          "train_no" : "583"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "11:02:00",
+          "train_no" : "547"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "13:48:00",
+          "train_no" : "585"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "15:06:00",
+          "train_no" : "549"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "15:36:00",
+          "train_no" : "587"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "17:13:00",
+          "train_no" : "551"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "19:12:00",
+          "train_no" : "589"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "WATES",
+          "time_at_station" : "20:04:00",
+          "train_no" : "553"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KM",
+      "dest_station_name" : "KEBUMEN",
+      "trains" : [
+        {
+          "color" : "#16812b",
+          "dest_station" : "KM",
+          "dest_station_name" : "KEBUMEN",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KEBUMEN",
+          "station_name" : "WATES",
+          "time_at_station" : "19:50:00",
           "train_no" : "521"
+        }
+      ]
+    },
+    {
+      "dest_station" : "YK",
+      "dest_station_name" : "YOGYAKARTA",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "WATES",
+          "time_at_station" : "05:32:00",
+          "train_no" : "542"
+        },
+        {
+          "color" : "#16812b",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "KEBUMEN-YOGYAKARTA",
+          "station_name" : "WATES",
+          "time_at_station" : "06:03:00",
+          "train_no" : "522"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "05:36:00",
-          "train_no" : "561"
+          "time_at_station" : "06:19:00",
+          "train_no" : "582"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "06:56:00",
-          "train_no" : "523"
+          "time_at_station" : "07:34:00",
+          "train_no" : "544"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "KUTOARJO-YOGYAKARTA",
+          "station_name" : "WATES",
+          "time_at_station" : "09:05:00",
+          "train_no" : "516"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "08:59:00",
-          "train_no" : "525"
+          "time_at_station" : "09:54:00",
+          "train_no" : "546"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "09:21:00",
-          "train_no" : "563"
+          "time_at_station" : "11:28:00",
+          "train_no" : "584"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "12:26:00",
-          "train_no" : "527"
+          "time_at_station" : "11:56:00",
+          "train_no" : "548"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "KUTOARJO-YOGYAKARTA",
+          "station_name" : "WATES",
+          "time_at_station" : "13:50:00",
+          "train_no" : "518"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "13:01:00",
-          "train_no" : "565"
+          "time_at_station" : "14:28:00",
+          "train_no" : "586"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "14:39:00",
-          "train_no" : "529"
+          "time_at_station" : "16:11:00",
+          "train_no" : "550"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "16:15:00",
-          "train_no" : "567"
+          "time_at_station" : "17:30:00",
+          "train_no" : "588"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "KUTOARJO-YOGYAKARTA",
+          "station_name" : "WATES",
+          "time_at_station" : "17:40:00",
+          "train_no" : "520"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "16:33:00",
-          "train_no" : "531"
+          "time_at_station" : "17:50:00",
+          "train_no" : "552"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "KUTOARJO-YOGYAKARTA",
+          "station_name" : "WATES",
+          "time_at_station" : "19:31:00",
+          "train_no" : "524"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "18:51:00",
-          "train_no" : "569"
+          "time_at_station" : "20:11:00",
+          "train_no" : "590"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "route" : "YIA-YOGYAKARTA",
           "station_name" : "WATES",
-          "time_at_station" : "19:42:00",
-          "train_no" : "533"
+          "time_at_station" : "20:42:00",
+          "train_no" : "554"
         }
       ]
     },
@@ -310,54 +326,44 @@
           "color" : "#0084D8",
           "dest_station" : "KTA",
           "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "YOGYAKARTA-KUTOARJO",
           "station_name" : "WATES",
           "time_at_station" : "07:07:00",
-          "train_no" : "501"
+          "train_no" : "515"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KTA",
           "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "YOGYAKARTA-KUTOARJO",
           "station_name" : "WATES",
-          "time_at_station" : "12:15:00",
-          "train_no" : "503"
+          "time_at_station" : "10:42:00",
+          "train_no" : "517"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KTA",
           "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "YOGYAKARTA-KUTOARJO",
           "station_name" : "WATES",
-          "time_at_station" : "15:42:00",
-          "train_no" : "505"
+          "time_at_station" : "15:25:00",
+          "train_no" : "519"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KTA",
           "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
+          "line_name" : "Commuter Line Prameks",
           "route" : "YOGYAKARTA-KUTOARJO",
           "station_name" : "WATES",
-          "time_at_station" : "16:45:00",
-          "train_no" : "509"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KTA",
-          "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "YOGYAKARTA-KUTOARJO",
-          "station_name" : "WATES",
-          "time_at_station" : "18:29:00",
-          "train_no" : "507"
+          "time_at_station" : "17:23:00",
+          "train_no" : "523"
         }
       ]
     }
   ],
-  "timestamp" : 1794990215
+  "timestamp" : 1796389549
 }

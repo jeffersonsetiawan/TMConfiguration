@@ -1,724 +1,816 @@
 {
   "data" : [
     {
-      "dest_station" : "TB",
-      "dest_station_name" : "TAMBUN",
+      "dest_station" : "CKR",
+      "dest_station_name" : "CIKARANG VIA MRI",
       "trains" : [
         {
           "color" : "#0084D8",
-          "dest_station" : "TB",
-          "dest_station_name" : "TAMBUN",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-TAMBUN",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:42:30",
-          "train_no" : "5022D"
+          "time_at_station" : "07:27:00",
+          "train_no" : "5034"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "TB",
-          "dest_station_name" : "TAMBUN",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-TAMBUN",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:10:30",
-          "train_no" : "6018D"
+          "time_at_station" : "07:57:00",
+          "train_no" : "5038"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "TB",
-          "dest_station_name" : "TAMBUN",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-TAMBUN",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:02:30",
-          "train_no" : "5146D"
+          "time_at_station" : "08:50:00",
+          "train_no" : "6018"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:21:00",
+          "train_no" : "6020"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:41:00",
+          "train_no" : "5062"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:13:00",
+          "train_no" : "6028"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:41:00",
+          "train_no" : "6030"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:21:00",
+          "train_no" : "6034"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:49:00",
+          "train_no" : "5082"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:11:30",
+          "train_no" : "6040"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:12:00",
+          "train_no" : "6050"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:42:00",
+          "train_no" : "6052"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:57:00",
+          "train_no" : "5122"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:04:00",
+          "train_no" : "6060"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:28:00",
+          "train_no" : "6062"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:24:00",
+          "train_no" : "6068"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:54:00",
+          "train_no" : "6072"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:19:00",
+          "train_no" : "5166"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:35:00",
+          "train_no" : "6082"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:48:00",
+          "train_no" : "6084"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "23:46:00",
+          "train_no" : "5174"
         }
       ]
     },
     {
-      "dest_station" : "AK",
-      "dest_station_name" : "ANGKE",
+      "dest_station" : "BOO",
+      "dest_station_name" : " BOGOR",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "BOO",
+          "dest_station_name" : " BOGOR",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA - BOGOR",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:37:00",
+          "train_no" : "811-812"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BOO",
+          "dest_station_name" : " BOGOR",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA - BOGOR",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:38:00",
+          "train_no" : "899-900"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BOO",
+          "dest_station_name" : " BOGOR",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA - BOGOR",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:38:00",
+          "train_no" : "915-916"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BKS",
+      "dest_station_name" : "BEKASI VIA MRI",
       "trains" : [
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "04:35:30",
-          "train_no" : "5703C"
+          "time_at_station" : "05:19:00",
+          "train_no" : "5014"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:00:00",
-          "train_no" : "5021C"
+          "time_at_station" : "06:15:00",
+          "train_no" : "6002"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:10:00",
-          "train_no" : "5023C"
+          "time_at_station" : "06:49:30",
+          "train_no" : "6006"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:16:00",
-          "train_no" : "5027C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:29:00",
-          "train_no" : "5029C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:09:00",
-          "train_no" : "5033C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:22:00",
-          "train_no" : "5037C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:42:30",
-          "train_no" : "5039D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:48:30",
-          "train_no" : "5041D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:54:30",
-          "train_no" : "5043D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:10:00",
-          "train_no" : "5045C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
           "time_at_station" : "07:15:00",
-          "train_no" : "5049C"
+          "train_no" : "6010"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:25:30",
-          "train_no" : "5711C"
+          "time_at_station" : "07:43:00",
+          "train_no" : "6012"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:30:00",
-          "train_no" : "5051C"
+          "time_at_station" : "08:15:00",
+          "train_no" : "5040"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:39:00",
-          "train_no" : "5053C"
+          "time_at_station" : "08:33:00",
+          "train_no" : "5044"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:00:30",
-          "train_no" : "5055D"
+          "time_at_station" : "09:51:00",
+          "train_no" : "6022"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:09:00",
-          "train_no" : "5057D"
+          "time_at_station" : "10:16:00",
+          "train_no" : "6024"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:24:30",
-          "train_no" : "5719C"
+          "time_at_station" : "10:49:00",
+          "train_no" : "6026"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:30:00",
-          "train_no" : "5059C"
+          "time_at_station" : "13:12:30",
+          "train_no" : "6036"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:58:00",
-          "train_no" : "5065C"
+          "time_at_station" : "13:44:30",
+          "train_no" : "6038"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:10:00",
-          "train_no" : "5067C"
+          "time_at_station" : "14:48:30",
+          "train_no" : "6042"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:30:00",
-          "train_no" : "5723C"
+          "time_at_station" : "15:16:00",
+          "train_no" : "6044"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:50:00",
-          "train_no" : "5071C"
+          "time_at_station" : "15:44:00",
+          "train_no" : "6046"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:00:00",
-          "train_no" : "5075C"
+          "time_at_station" : "17:16:30",
+          "train_no" : "6054"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:10:00",
-          "train_no" : "5077C"
+          "time_at_station" : "17:35:00",
+          "train_no" : "6056"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:29:00",
-          "train_no" : "5079C"
+          "time_at_station" : "18:42:00",
+          "train_no" : "5134"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:47:00",
-          "train_no" : "5081C"
+          "time_at_station" : "19:16:00",
+          "train_no" : "6066"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:10:00",
-          "train_no" : "5085C"
+          "time_at_station" : "19:32:00",
+          "train_no" : "6070"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:24:00",
-          "train_no" : "5087C"
+          "time_at_station" : "20:23:00",
+          "train_no" : "6074"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:40:00",
-          "train_no" : "5091C"
+          "time_at_station" : "20:54:00",
+          "train_no" : "6076"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:46:00",
-          "train_no" : "5093D"
+          "time_at_station" : "21:47:00",
+          "train_no" : "6080"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:00:00",
-          "train_no" : "5095C"
+          "time_at_station" : "23:20:00",
+          "train_no" : "6088"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:15:00",
-          "train_no" : "5097C"
+          "time_at_station" : "23:33:00",
+          "train_no" : "5172"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BST",
+      "dest_station_name" : "BANDARASOEKARNOHATTA",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:07:00",
+          "train_no" : "801-802"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:29:30",
-          "train_no" : "5099D"
+          "time_at_station" : "05:37:00",
+          "train_no" : "805F-806F"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:39:30",
-          "train_no" : "5101D"
+          "time_at_station" : "06:37:00",
+          "train_no" : "813-814"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:56:00",
-          "train_no" : "5103C"
+          "time_at_station" : "07:07:00",
+          "train_no" : "817-818"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:26:00",
-          "train_no" : "5729C"
+          "time_at_station" : "07:37:00",
+          "train_no" : "821-822"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:49:30",
-          "train_no" : "5111D"
+          "time_at_station" : "08:07:00",
+          "train_no" : "825-826"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "MANGGARAI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:08:30",
-          "train_no" : "1727E"
+          "time_at_station" : "08:37:00",
+          "train_no" : "829-830"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:15:00",
-          "train_no" : "5115C"
+          "time_at_station" : "09:37:00",
+          "train_no" : "837-838"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:27:00",
-          "train_no" : "5117C"
+          "time_at_station" : "10:37:00",
+          "train_no" : "845-846"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:44:00",
-          "train_no" : "5121C"
+          "time_at_station" : "11:07:00",
+          "train_no" : "849-850"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:57:00",
-          "train_no" : "5123C"
+          "time_at_station" : "11:37:00",
+          "train_no" : "853-854"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:21:00",
-          "train_no" : "5125C"
+          "time_at_station" : "12:07:00",
+          "train_no" : "857-858"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:44:30",
-          "train_no" : "5731C"
+          "time_at_station" : "12:37:00",
+          "train_no" : "861-862"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:54:00",
-          "train_no" : "5131C"
+          "time_at_station" : "13:07:00",
+          "train_no" : "865-866"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:59:30",
-          "train_no" : "5733C"
+          "time_at_station" : "13:37:00",
+          "train_no" : "869-870"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:24:30",
-          "train_no" : "5133D"
+          "time_at_station" : "14:07:00",
+          "train_no" : "873-874"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:30:30",
-          "train_no" : "5735C"
+          "time_at_station" : "14:37:00",
+          "train_no" : "877-878"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:40:00",
-          "train_no" : "5139C"
+          "time_at_station" : "15:07:00",
+          "train_no" : "881-882"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:55:00",
-          "train_no" : "5141C"
+          "time_at_station" : "15:37:00",
+          "train_no" : "885-886"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:10:00",
-          "train_no" : "5145C"
+          "time_at_station" : "16:07:00",
+          "train_no" : "889-890"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:40:00",
-          "train_no" : "5149C"
+          "time_at_station" : "16:37:00",
+          "train_no" : "893-894"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:46:30",
-          "train_no" : "5151D"
+          "time_at_station" : "17:07:00",
+          "train_no" : "897-898"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:16:00",
-          "train_no" : "5155C"
+          "time_at_station" : "17:37:00",
+          "train_no" : "901-902"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:48:00",
-          "train_no" : "5161C"
+          "time_at_station" : "18:37:00",
+          "train_no" : "909-910"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:13:00",
-          "train_no" : "5165C"
+          "time_at_station" : "19:07:00",
+          "train_no" : "913-914"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:31:00",
-          "train_no" : "5167C"
+          "time_at_station" : "19:37:00",
+          "train_no" : "917-918"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:49:30",
-          "train_no" : "5171D"
+          "time_at_station" : "20:07:00",
+          "train_no" : "921-922"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:59:30",
-          "train_no" : "5173D"
+          "time_at_station" : "20:37:00",
+          "train_no" : "925F-926F"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:27:30",
-          "train_no" : "5175C"
+          "time_at_station" : "21:37:00",
+          "train_no" : "933F-934F"
         },
         {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : "BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "MANGGARAI-BANDARASOEKARNOHATTA",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:14:00",
-          "train_no" : "5181C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:52:30",
-          "train_no" : "5185D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:09:00",
-          "train_no" : "5187C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:26:00",
-          "train_no" : "5189C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:43:00",
-          "train_no" : "5193C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:25:30",
-          "train_no" : "5197D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-ANGKE",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:35:00",
-          "train_no" : "5199C"
+          "time_at_station" : "22:07:00",
+          "train_no" : "937-938"
         }
       ]
     },
@@ -733,8 +825,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:13:30",
-          "train_no" : "5016C"
+          "time_at_station" : "05:31:00",
+          "train_no" : "5022"
         },
         {
           "color" : "#0084D8",
@@ -743,8 +835,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:51:30",
-          "train_no" : "5024D"
+          "time_at_station" : "05:40:00",
+          "train_no" : "5024"
         },
         {
           "color" : "#0084D8",
@@ -753,8 +845,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:26:30",
-          "train_no" : "5028C"
+          "time_at_station" : "06:19:00",
+          "train_no" : "5028"
         },
         {
           "color" : "#0084D8",
@@ -763,8 +855,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:46:30",
-          "train_no" : "5030D"
+          "time_at_station" : "08:25:00",
+          "train_no" : "5042"
         },
         {
           "color" : "#0084D8",
@@ -773,28 +865,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:00:30",
-          "train_no" : "5036D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:10:30",
-          "train_no" : "6006C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:40:30",
-          "train_no" : "6008C"
+          "time_at_station" : "08:54:30",
+          "train_no" : "5046"
         },
         {
           "color" : "#0084D8",
@@ -803,8 +875,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:50:30",
-          "train_no" : "5046C"
+          "time_at_station" : "09:16:00",
+          "train_no" : "5048"
         },
         {
           "color" : "#0084D8",
@@ -813,8 +885,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:29:30",
-          "train_no" : "5054C"
+          "time_at_station" : "10:31:00",
+          "train_no" : "5060"
         },
         {
           "color" : "#0084D8",
@@ -823,8 +895,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:45:30",
-          "train_no" : "5056C"
+          "time_at_station" : "11:04:00",
+          "train_no" : "5066"
         },
         {
           "color" : "#0084D8",
@@ -833,8 +905,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:58:30",
-          "train_no" : "6014C"
+          "time_at_station" : "11:22:00",
+          "train_no" : "5068"
         },
         {
           "color" : "#0084D8",
@@ -843,8 +915,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:19:30",
-          "train_no" : "5060C"
+          "time_at_station" : "11:31:00",
+          "train_no" : "5070"
         },
         {
           "color" : "#0084D8",
@@ -853,18 +925,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:32:30",
-          "train_no" : "5062D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:57:30",
-          "train_no" : "5066C"
+          "time_at_station" : "11:52:00",
+          "train_no" : "5072"
         },
         {
           "color" : "#0084D8",
@@ -873,28 +935,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:15:30",
-          "train_no" : "5068C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:29:30",
-          "train_no" : "5072C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:02:30",
-          "train_no" : "6022C"
+          "time_at_station" : "12:11:00",
+          "train_no" : "5074"
         },
         {
           "color" : "#0084D8",
@@ -903,8 +945,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:11:30",
-          "train_no" : "5078C"
+          "time_at_station" : "12:27:00",
+          "train_no" : "5080"
         },
         {
           "color" : "#0084D8",
@@ -913,18 +955,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:16:30",
-          "train_no" : "5080C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:57:30",
-          "train_no" : "6026D"
+          "time_at_station" : "12:59:00",
+          "train_no" : "5084"
         },
         {
           "color" : "#0084D8",
@@ -933,18 +965,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:21:30",
-          "train_no" : "5090D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:41:30",
-          "train_no" : "5092C"
+          "time_at_station" : "13:33:00",
+          "train_no" : "5088"
         },
         {
           "color" : "#0084D8",
@@ -953,8 +975,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:10:30",
-          "train_no" : "5098D"
+          "time_at_station" : "13:51:00",
+          "train_no" : "5090"
         },
         {
           "color" : "#0084D8",
@@ -963,28 +985,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:21:30",
-          "train_no" : "5102C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:32:30",
-          "train_no" : "6032C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:44:30",
-          "train_no" : "6034C"
+          "time_at_station" : "14:16:00",
+          "train_no" : "5092"
         },
         {
           "color" : "#0084D8",
@@ -993,18 +995,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:11:30",
-          "train_no" : "5106C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:26:30",
-          "train_no" : "5108C"
+          "time_at_station" : "14:27:00",
+          "train_no" : "5094"
         },
         {
           "color" : "#0084D8",
@@ -1013,28 +1005,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:31:30",
-          "train_no" : "5110C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:48:30",
-          "train_no" : "6040C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:16:30",
-          "train_no" : "6042C"
+          "time_at_station" : "14:53:00",
+          "train_no" : "5098"
         },
         {
           "color" : "#0084D8",
@@ -1042,1383 +1014,179 @@
           "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:26:30",
-          "train_no" : "5120C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:41:30",
-          "train_no" : "6044C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:27:30",
-          "train_no" : "5128C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:41:30",
-          "train_no" : "6050D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:59:30",
-          "train_no" : "5134C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:11:30",
-          "train_no" : "6052D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:26:30",
-          "train_no" : "5138C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:40:30",
-          "train_no" : "5140C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:56:30",
-          "train_no" : "5144C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:13:30",
-          "train_no" : "6058C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:31:30",
-          "train_no" : "5150C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:56:30",
-          "train_no" : "6062C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:01:30",
-          "train_no" : "5152C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:14:00",
-          "train_no" : "5154C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:49:30",
-          "train_no" : "5160C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:52:00",
-          "train_no" : "6070C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:02:30",
-          "train_no" : "5170C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:26:30",
-          "train_no" : "6074C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:56:30",
-          "train_no" : "5180C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-BEKASI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:12:30",
-          "train_no" : "5190C"
-        }
-      ]
-    },
-    {
-      "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "00:04:30",
-          "train_no" : "5198C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:51:30",
-          "train_no" : "5034D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:19:30",
-          "train_no" : "5038D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:32:30",
-          "train_no" : "5044E"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:02:30",
-          "train_no" : "5048E"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:14:30",
-          "train_no" : "5050D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:18:30",
-          "train_no" : "5052D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:41:30",
-          "train_no" : "5064C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:25:30",
-          "train_no" : "5070C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:27:30",
-          "train_no" : "5082D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:50:30",
-          "train_no" : "5086C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:12:30",
-          "train_no" : "5088C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:46:30",
-          "train_no" : "5094C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:15:30",
-          "train_no" : "5100D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:50:30",
-          "train_no" : "5104D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:56:30",
-          "train_no" : "5114C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:11:30",
-          "train_no" : "5116C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:57:30",
-          "train_no" : "5124C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:18:30",
-          "train_no" : "5126D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:50:30",
-          "train_no" : "5132C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:15:30",
-          "train_no" : "5136C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:45:30",
-          "train_no" : "5142C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:19:30",
-          "train_no" : "5148C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:20:30",
-          "train_no" : "5156C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:16:30",
-          "train_no" : "5166D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:27:30",
-          "train_no" : "5168D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:12:30",
-          "train_no" : "5174C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:40:30",
-          "train_no" : "5176C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:31:30",
-          "train_no" : "5186D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:30:30",
-          "train_no" : "5192C"
-        }
-      ]
-    },
-    {
-      "dest_station" : "MRI",
-      "dest_station_name" : "MANGGARAI",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "00:14:30",
-          "train_no" : "5752C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:55:30",
-          "train_no" : "5706C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:25:30",
-          "train_no" : "5708C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:55:30",
-          "train_no" : "5710C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:10:30",
-          "train_no" : "5712C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:25:30",
-          "train_no" : "5714C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:49:30",
-          "train_no" : "5716C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:11:30",
-          "train_no" : "5718C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:51:30",
-          "train_no" : "5720C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:21:00",
-          "train_no" : "1676D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:47:30",
-          "train_no" : "5722C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:51:30",
-          "train_no" : "5728C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:00:00",
-          "train_no" : "6030C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:51:30",
-          "train_no" : "5730C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:55:30",
-          "train_no" : "5732C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:20:30",
-          "train_no" : "5734C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:47:30",
-          "train_no" : "5736C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:25:30",
-          "train_no" : "5738C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:41:30",
-          "train_no" : "5740C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:22:30",
-          "train_no" : "5742D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:41:30",
-          "train_no" : "5744C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:17:30",
-          "train_no" : "5746C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Tangerang",
-          "route" : "DURI-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:51:00",
-          "train_no" : "2014C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:46:30",
-          "train_no" : "5750C"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KPB",
-      "dest_station_name" : "KAMPUNGBANDAN",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "04:20:30",
-          "train_no" : "5701C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:58:00",
-          "train_no" : "5031C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:26:30",
-          "train_no" : "5707C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:00:30",
-          "train_no" : "5513C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "TAMBUN-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:20:00",
-          "train_no" : "5515C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:52:30",
-          "train_no" : "5715C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:40:00",
-          "train_no" : "5521C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:53:30",
-          "train_no" : "5523C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:17:00",
-          "train_no" : "5525D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:15:00",
-          "train_no" : "5529C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:22:30",
-          "train_no" : "5725C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:56:30",
-          "train_no" : "5533D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:17:30",
-          "train_no" : "5535C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:30:00",
-          "train_no" : "5089C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "TAMBUN-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:51:00",
-          "train_no" : "5537C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:21:00",
-          "train_no" : "5107C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:56:00",
-          "train_no" : "5545C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
           "station_name" : "SUDIRMAN BARU",
           "time_at_station" : "15:11:00",
-          "train_no" : "5551C"
+          "train_no" : "5102"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:49:00",
-          "train_no" : "5129C"
+          "time_at_station" : "15:32:00",
+          "train_no" : "5106"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:11:00",
-          "train_no" : "5555C"
+          "time_at_station" : "16:03:00",
+          "train_no" : "5110"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:19:30",
-          "train_no" : "5137D"
+          "time_at_station" : "16:19:00",
+          "train_no" : "5112"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:45:00",
-          "train_no" : "5557C"
+          "time_at_station" : "16:27:00",
+          "train_no" : "5114"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:00:00",
-          "train_no" : "5143C"
+          "time_at_station" : "16:52:00",
+          "train_no" : "5120"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:17:30",
-          "train_no" : "5559C"
+          "time_at_station" : "17:21:00",
+          "train_no" : "5124"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:52:00",
-          "train_no" : "5561C"
+          "time_at_station" : "17:30:00",
+          "train_no" : "5126"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:00:30",
-          "train_no" : "5737C"
+          "time_at_station" : "17:53:00",
+          "train_no" : "5130"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:10:00",
-          "train_no" : "5153C"
+          "time_at_station" : "18:20:00",
+          "train_no" : "5132"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:25:00",
-          "train_no" : "5563C"
+          "time_at_station" : "18:46:00",
+          "train_no" : "5140"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:30:00",
-          "train_no" : "5157C"
+          "time_at_station" : "19:43:00",
+          "train_no" : "5144"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:39:00",
-          "train_no" : "5569C"
+          "time_at_station" : "20:47:00",
+          "train_no" : "5154"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:55:30",
-          "train_no" : "5571C"
+          "time_at_station" : "20:58:30",
+          "train_no" : "5156"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:10:00",
-          "train_no" : "5573C"
+          "time_at_station" : "21:15:00",
+          "train_no" : "5158"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:22:00",
-          "train_no" : "5579C"
+          "time_at_station" : "21:43:00",
+          "train_no" : "5162"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:15:00",
-          "train_no" : "5583C"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KPB",
-      "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:24:00",
-          "train_no" : "5505C"
+          "time_at_station" : "22:01:00",
+          "train_no" : "5164"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:47:00",
-          "train_no" : "5507C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:16:00",
-          "train_no" : "5509C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:37:30",
-          "train_no" : "5511D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "07:44:30",
-          "train_no" : "5517C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:17:30",
-          "train_no" : "5519D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "08:46:30",
-          "train_no" : "5063D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:24:30",
-          "train_no" : "5069D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:43:00",
-          "train_no" : "5527C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:55:00",
-          "train_no" : "5073C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:39:30",
-          "train_no" : "5531D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:20:00",
-          "train_no" : "5539C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:45:30",
-          "train_no" : "5541D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:16:00",
-          "train_no" : "5543C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:43:00",
-          "train_no" : "5109C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:21:00",
-          "train_no" : "5547C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:37:30",
-          "train_no" : "5119D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:49:00",
-          "train_no" : "5549C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:39:00",
-          "train_no" : "5553C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:27:30",
-          "train_no" : "5147D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:41:00",
-          "train_no" : "5159C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:58:30",
-          "train_no" : "5565D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:21:00",
-          "train_no" : "5567C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:21:30",
-          "train_no" : "5575D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "20:45:00",
-          "train_no" : "5577C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:00:00",
-          "train_no" : "5179C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "21:47:30",
-          "train_no" : "5581D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:34:00",
-          "train_no" : "5191C"
+          "time_at_station" : "22:58:00",
+          "train_no" : "5168"
         }
       ]
     },
@@ -2433,257 +1201,2347 @@
           "line_name" : "Commuter Line Tangerang",
           "route" : "MANGGARAI-DURI",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:20:30",
-          "train_no" : "2023C"
+          "time_at_station" : "23:26:00",
+          "train_no" : "5747"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KPB",
+      "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:09:00",
+          "train_no" : "5505"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:32:00",
+          "train_no" : "5507"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:44:00",
+          "train_no" : "5029"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:55:00",
+          "train_no" : "5509"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:10:00",
+          "train_no" : "5511"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:31:00",
+          "train_no" : "5513"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:47:00",
+          "train_no" : "5515"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:56:00",
+          "train_no" : "5517"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "TAMBUN-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:10:00",
+          "train_no" : "5519"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:20:00",
+          "train_no" : "5041"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:32:00",
+          "train_no" : "5521"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:40:00",
+          "train_no" : "5043"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:50:00",
+          "train_no" : "5523"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:18:00",
+          "train_no" : "5049"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:27:00",
+          "train_no" : "5527"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:39:00",
+          "train_no" : "5051"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:54:00",
+          "train_no" : "5529"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:41:00",
+          "train_no" : "5533"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:48:00",
+          "train_no" : "5061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:57:00",
+          "train_no" : "5537"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:31:00",
+          "train_no" : "5539"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:23:00",
+          "train_no" : "5543"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:39:00",
+          "train_no" : "5077"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:14:00",
+          "train_no" : "5547"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:28:00",
+          "train_no" : "5085"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:51:00",
+          "train_no" : "5549"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:16:00",
+          "train_no" : "5551"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:32:00",
+          "train_no" : "5553"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:59:00",
+          "train_no" : "5555"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:24:00",
+          "train_no" : "5557"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:00:00",
+          "train_no" : "5561"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:01:00",
+          "train_no" : "5117"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:31:00",
+          "train_no" : "5567"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:40:00",
+          "train_no" : "5133"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:48:00",
+          "train_no" : "5573"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:22:00",
+          "train_no" : "5575"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:20:00",
+          "train_no" : "5581"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:43:00",
+          "train_no" : "5583"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:55:00",
+          "train_no" : "5585"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:15:00",
+          "train_no" : "5587"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:40:00",
+          "train_no" : "5589"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:10:00",
+          "train_no" : "5591"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:26:00",
+          "train_no" : "5165"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:43:00",
+          "train_no" : "5593"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:58:00",
+          "train_no" : "5595"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:36:00",
+          "train_no" : "5171"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:55:00",
+          "train_no" : "5173"
+        }
+      ]
+    },
+    {
+      "dest_station" : "AK",
+      "dest_station_name" : "ANGKE",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "04:43:00",
+          "train_no" : "5703"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "04:59:00",
+          "train_no" : "5023"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:14:00",
+          "train_no" : "5025"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:21:00",
+          "train_no" : "5027"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:39:00",
+          "train_no" : "5705"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:02:00",
+          "train_no" : "5031"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:21:00",
+          "train_no" : "5707"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:39:00",
+          "train_no" : "5033"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:50:00",
+          "train_no" : "5709"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:16:00",
+          "train_no" : "5039"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:27:00",
+          "train_no" : "5711"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:46:00",
+          "train_no" : "5713"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:57:00",
+          "train_no" : "5045"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:02:00",
+          "train_no" : "5047"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:31:00",
+          "train_no" : "5715"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:44:00",
+          "train_no" : "5717"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:48:00",
+          "train_no" : "5053"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:00:00",
+          "train_no" : "5055"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:16:00",
+          "train_no" : "5057"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:25:00",
+          "train_no" : "5721"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:29:00",
+          "train_no" : "5059"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:01:00",
+          "train_no" : "5723"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:13:00",
+          "train_no" : "5063"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:23:00",
+          "train_no" : "5065"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:46:00",
+          "train_no" : "5067"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:53:00",
+          "train_no" : "5069"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:10:00",
+          "train_no" : "5725"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:15:00",
+          "train_no" : "5071"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:32:00",
+          "train_no" : "5073"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:53:00",
+          "train_no" : "5079"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:01:00",
+          "train_no" : "5081"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:21:00",
+          "train_no" : "5083"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:39:00",
+          "train_no" : "5727"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:45:00",
+          "train_no" : "5087A"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:02:00",
+          "train_no" : "5089"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:09:00",
+          "train_no" : "5729"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:22:00",
+          "train_no" : "5091"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:47:00",
+          "train_no" : "5093"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:52:00",
+          "train_no" : "5731"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:10:00",
+          "train_no" : "5733"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:14:00",
+          "train_no" : "5097"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:18:00",
+          "train_no" : "5099"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:31:00",
+          "train_no" : "5101"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:40:00",
+          "train_no" : "5103"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:50:00",
+          "train_no" : "5105"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:11:00",
+          "train_no" : "5107"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:28:00",
+          "train_no" : "5109"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:43:00",
+          "train_no" : "5111"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:48:00",
+          "train_no" : "5113"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:54:00",
+          "train_no" : "5115"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:16:00",
+          "train_no" : "5119"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:21:00",
+          "train_no" : "5121"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:40:00",
+          "train_no" : "5123"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:51:00",
+          "train_no" : "5737"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:55:00",
+          "train_no" : "5125"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:01:00",
+          "train_no" : "5739"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:09:00",
+          "train_no" : "5127"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:16:00",
+          "train_no" : "5129"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:29:00",
+          "train_no" : "5131"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:53:00",
+          "train_no" : "5135"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:11:00",
+          "train_no" : "5139"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:17:00",
+          "train_no" : "5741"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:30:00",
+          "train_no" : "5141"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:46:00",
+          "train_no" : "5143"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:58:00",
+          "train_no" : "5145"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:10:00",
+          "train_no" : "5147"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:13:00",
+          "train_no" : "5743"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:31:00",
+          "train_no" : "5149"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:48:00",
+          "train_no" : "5745"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:10:00",
+          "train_no" : "5153"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:22:00",
+          "train_no" : "5155"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:30:00",
+          "train_no" : "5157"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:46:00",
+          "train_no" : "5159"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:52:00",
+          "train_no" : "5161"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:19:00",
+          "train_no" : "5163"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:10:00",
+          "train_no" : "5167"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "23:05:00",
+          "train_no" : "5175"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-ANGKE",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "23:16:00",
+          "train_no" : "5177"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KPB",
+      "dest_station_name" : "KAMPUNGBANDAN",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "04:21:00",
+          "train_no" : "5701"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:01:00",
+          "train_no" : "5037"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:11:00",
+          "train_no" : "5525"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:12:00",
+          "train_no" : "5719"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:32:00",
+          "train_no" : "5531"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:00:00",
+          "train_no" : "5541"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:46:00",
+          "train_no" : "5545"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:46:00",
+          "train_no" : "5559"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:39:00",
+          "train_no" : "5563"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:11:00",
+          "train_no" : "5565"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:44:00",
+          "train_no" : "5569"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:21:00",
+          "train_no" : "5571"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:59:00",
+          "train_no" : "5137"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:39:00",
+          "train_no" : "5577"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:52:00",
+          "train_no" : "5579"
+        }
+      ]
+    },
+    {
+      "dest_station" : "MRI",
+      "dest_station_name" : "MANGGARAI",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "05:59:30",
+          "train_no" : "5702"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:29:00",
+          "train_no" : "5704"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:37:00",
+          "train_no" : "803-804"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:43:00",
+          "train_no" : "5706"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:53:00",
+          "train_no" : "5708"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:07:00",
+          "train_no" : "807F-808F"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:19:00",
+          "train_no" : "5710"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "07:52:00",
+          "train_no" : "5712"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:07:00",
+          "train_no" : "815-816"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:11:00",
+          "train_no" : "5714"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:21:00",
+          "train_no" : "5716"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:37:00",
+          "train_no" : "819-820"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "08:44:00",
+          "train_no" : "5718"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:04:00",
+          "train_no" : "5720"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:07:00",
+          "train_no" : "823-824"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:11:00",
+          "train_no" : "5722"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:37:00",
+          "train_no" : "827-828"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:41:30",
+          "train_no" : "5724"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "09:46:30",
+          "train_no" : "5726"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:04:30",
+          "train_no" : "5728"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:07:00",
+          "train_no" : "831-832"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:11:00",
+          "train_no" : "5730"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:45:00",
+          "train_no" : "5734"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:57:00",
+          "train_no" : "5736"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:07:00",
+          "train_no" : "839-840"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:37:00",
+          "train_no" : "843-844"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "11:47:00",
+          "train_no" : "5738"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:02:00",
+          "train_no" : "5740"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:07:00",
+          "train_no" : "847-848"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:37:00",
+          "train_no" : "851-852"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "12:42:00",
+          "train_no" : "5742"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:07:00",
+          "train_no" : "855-856"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:23:00",
+          "train_no" : "5744"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "13:37:00",
+          "train_no" : "859-860"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:01:00",
+          "train_no" : "5746"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:07:00",
+          "train_no" : "863-864"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "14:37:00",
+          "train_no" : "867-868"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:07:00",
+          "train_no" : "871-872"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:20:00",
+          "train_no" : "5748"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:37:00",
+          "train_no" : "875-876"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "15:52:00",
+          "train_no" : "5750"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:07:00",
+          "train_no" : "879-880"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:31:30",
+          "train_no" : "5752"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "16:37:00",
+          "train_no" : "883-884"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:01:00",
+          "train_no" : "5754"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:07:00",
+          "train_no" : "887-888"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:27:00",
+          "train_no" : "5756"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:37:00",
+          "train_no" : "891-892"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "17:58:30",
+          "train_no" : "5758"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:07:00",
+          "train_no" : "895-896"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:16:30",
+          "train_no" : "5760"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:33:30",
+          "train_no" : "5762"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:49:30",
+          "train_no" : "5764"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "18:53:30",
+          "train_no" : "5766"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:07:00",
+          "train_no" : "903-904"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:19:00",
+          "train_no" : "5768"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:27:30",
+          "train_no" : "5770"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "19:37:00",
+          "train_no" : "907-908"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:04:30",
+          "train_no" : "5772"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "20:07:00",
+          "train_no" : "911-912"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:07:00",
+          "train_no" : "919-920"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:30:00",
+          "train_no" : "5774"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:37:00",
+          "train_no" : "923-924"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Tangerang",
+          "route" : "DURI-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:56:00",
+          "train_no" : "5776"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:08:00",
+          "train_no" : "927F-928F"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "22:38:00",
+          "train_no" : "931-932"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "23:08:00",
+          "train_no" : "935F-936F"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "23:15:00",
+          "train_no" : "5778"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BANDARASOEKARNOHATTA-MANGGARAI",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "23:38:00",
+          "train_no" : "939-940"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BST",
+      "dest_station_name" : " BANDARASOEKARNOHATTA",
+      "trains" : [
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : " BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BOGOR - BANDARASOEKARNOHATTA",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "06:07:00",
+          "train_no" : "809-810"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : " BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BOGOR - BANDARASOEKARNOHATTA",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "10:07:00",
+          "train_no" : "841-842"
+        },
+        {
+          "color" : "#262262",
+          "dest_station" : "BST",
+          "dest_station_name" : " BANDARASOEKARNOHATTA",
+          "line_name" : "Commuter Line Basoetta",
+          "route" : "BOGOR - BANDARASOEKARNOHATTA",
+          "station_name" : "SUDIRMAN BARU",
+          "time_at_station" : "21:07:00",
+          "train_no" : "929-930"
         }
       ]
     },
     {
       "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG VIA MRI",
+      "dest_station_name" : "CIKARANG",
       "trains" : [
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "05:20:30",
-          "train_no" : "5018C"
+          "time_at_station" : "00:12:00",
+          "train_no" : "5178"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:14:30",
-          "train_no" : "6002C"
+          "time_at_station" : "05:50:00",
+          "train_no" : "5026"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "06:42:30",
-          "train_no" : "6004D"
+          "time_at_station" : "06:58:00",
+          "train_no" : "5032"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "09:26:30",
-          "train_no" : "6016C"
+          "time_at_station" : "07:47:00",
+          "train_no" : "5036"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:41:30",
-          "train_no" : "6020C"
+          "time_at_station" : "09:35:00",
+          "train_no" : "5050"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "10:56:30",
-          "train_no" : "5074C"
+          "time_at_station" : "09:57:00",
+          "train_no" : "5052"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:32:30",
-          "train_no" : "5084D"
+          "time_at_station" : "10:01:00",
+          "train_no" : "5054"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "11:41:30",
-          "train_no" : "6024D"
+          "time_at_station" : "13:19:00",
+          "train_no" : "5086"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "12:32:30",
-          "train_no" : "6028D"
+          "time_at_station" : "14:34:00",
+          "train_no" : "5096"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "13:57:30",
-          "train_no" : "6036D"
+          "time_at_station" : "15:03:00",
+          "train_no" : "5100"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:18:30",
-          "train_no" : "6038C"
+          "time_at_station" : "15:48:00",
+          "train_no" : "5108"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "14:42:30",
-          "train_no" : "5112C"
+          "time_at_station" : "17:46:00",
+          "train_no" : "5128"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "15:31:30",
-          "train_no" : "5122D"
+          "time_at_station" : "19:05:00",
+          "train_no" : "5142"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "16:02:30",
-          "train_no" : "6048C"
+          "time_at_station" : "19:48:00",
+          "train_no" : "5148"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:31:30",
-          "train_no" : "6054C"
+          "time_at_station" : "20:16:00",
+          "train_no" : "5150"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "17:50:30",
-          "train_no" : "6056C"
+          "time_at_station" : "20:31:00",
+          "train_no" : "5152"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "18:41:30",
-          "train_no" : "6060C"
+          "time_at_station" : "21:24:00",
+          "train_no" : "5160"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:29:30",
-          "train_no" : "5158C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "19:59:30",
-          "train_no" : "6066C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:11:30",
-          "train_no" : "5182C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:18:30",
-          "train_no" : "6078C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "22:57:30",
-          "train_no" : "6080C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:20:30",
-          "train_no" : "6082C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "SUDIRMAN BARU",
-          "time_at_station" : "23:49:30",
-          "train_no" : "5194C"
+          "time_at_station" : "23:59:00",
+          "train_no" : "5176"
         }
       ]
     }
   ],
-  "timestamp" : 1794990208
+  "timestamp" : 1796389529
 }

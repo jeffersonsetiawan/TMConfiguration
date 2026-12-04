@@ -1,142 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "TGS",
-      "dest_station_name" : "TIGARAKSA",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "06:11:00",
-          "train_no" : "1620D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "06:34:00",
-          "train_no" : "1624D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "07:35:00",
-          "train_no" : "1636D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "08:16:00",
-          "train_no" : "1644D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "08:56:00",
-          "train_no" : "1652D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "09:34:00",
-          "train_no" : "1660D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "10:17:00",
-          "train_no" : "1668D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:17:00",
-          "train_no" : "1746D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:57:00",
-          "train_no" : "1754D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "18:36:00",
-          "train_no" : "1762D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:56:00",
-          "train_no" : "1776D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:17:00",
-          "train_no" : "1780D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:37:00",
-          "train_no" : "1784D"
-        }
-      ]
-    },
-    {
       "dest_station" : "PRP",
       "dest_station_name" : "PARUNGPANJANG",
       "trains" : [
@@ -147,8 +11,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "00:31:00",
-          "train_no" : "1820D"
+          "time_at_station" : "00:32:00",
+          "train_no" : "1806"
         },
         {
           "color" : "#16812B",
@@ -157,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:14:00",
-          "train_no" : "1632D"
+          "time_at_station" : "07:16:00",
+          "train_no" : "1626F"
         },
         {
           "color" : "#16812B",
@@ -167,8 +31,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:54:00",
-          "train_no" : "1640D"
+          "time_at_station" : "07:56:00",
+          "train_no" : "1634F"
         },
         {
           "color" : "#16812B",
@@ -177,8 +41,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:36:00",
-          "train_no" : "1648D"
+          "time_at_station" : "08:37:00",
+          "train_no" : "1642F"
         },
         {
           "color" : "#16812B",
@@ -187,8 +51,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:15:00",
-          "train_no" : "1656D"
+          "time_at_station" : "09:23:00",
+          "train_no" : "1650"
         },
         {
           "color" : "#16812B",
@@ -197,8 +61,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:58:00",
-          "train_no" : "1664D"
+          "time_at_station" : "10:03:00",
+          "train_no" : "1658F"
         },
         {
           "color" : "#16812B",
@@ -207,8 +71,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "10:38:00",
-          "train_no" : "1672D"
+          "time_at_station" : "10:43:00",
+          "train_no" : "1666"
         },
         {
           "color" : "#16812B",
@@ -217,8 +81,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "11:38:00",
-          "train_no" : "1684D"
+          "time_at_station" : "11:45:00",
+          "train_no" : "1678"
         },
         {
           "color" : "#16812B",
@@ -227,8 +91,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "12:16:00",
-          "train_no" : "1692D"
+          "time_at_station" : "12:29:00",
+          "train_no" : "1684"
         },
         {
           "color" : "#16812B",
@@ -237,8 +101,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "12:43:00",
-          "train_no" : "1696D"
+          "time_at_station" : "12:53:00",
+          "train_no" : "1688"
         },
         {
           "color" : "#16812B",
@@ -247,8 +111,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "13:05:00",
-          "train_no" : "1700D"
+          "time_at_station" : "13:13:00",
+          "train_no" : "1692"
         },
         {
           "color" : "#16812B",
@@ -257,8 +121,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "13:40:00",
-          "train_no" : "1706D"
+          "time_at_station" : "13:45:00",
+          "train_no" : "1696"
         },
         {
           "color" : "#16812B",
@@ -267,8 +131,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "14:20:00",
-          "train_no" : "1714D"
+          "time_at_station" : "14:42:00",
+          "train_no" : "1704"
         },
         {
           "color" : "#16812B",
@@ -277,8 +141,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "14:56:00",
-          "train_no" : "1720D"
+          "time_at_station" : "15:05:00",
+          "train_no" : "1708"
         },
         {
           "color" : "#16812B",
@@ -287,8 +151,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "15:30:00",
-          "train_no" : "1726D"
+          "time_at_station" : "15:26:00",
+          "train_no" : "1712"
         },
         {
           "color" : "#16812B",
@@ -297,8 +161,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "15:56:00",
-          "train_no" : "1730D"
+          "time_at_station" : "15:59:00",
+          "train_no" : "1718"
         },
         {
           "color" : "#16812B",
@@ -306,99 +170,821 @@
           "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "16:25:00",
+          "train_no" : "1722"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "16:46:00",
+          "train_no" : "1726"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "17:26:00",
+          "train_no" : "1734"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:06:00",
+          "train_no" : "1742"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:46:00",
+          "train_no" : "1750"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:06:00",
+          "train_no" : "1754"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:33:00",
+          "train_no" : "1758"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:09:00",
+          "train_no" : "1776"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:31:00",
+          "train_no" : "1780"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "23:14:00",
+          "train_no" : "1796"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "23:55:00",
+          "train_no" : "1802"
+        }
+      ]
+    },
+    {
+      "dest_station" : "TGS",
+      "dest_station_name" : "TIGARAKSA",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "06:10:00",
+          "train_no" : "1614"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "06:36:00",
+          "train_no" : "1618"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "07:36:00",
+          "train_no" : "1630"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "08:16:00",
+          "train_no" : "1638"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "08:57:00",
+          "train_no" : "1646"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "09:43:00",
+          "train_no" : "1654"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "10:23:00",
+          "train_no" : "1662"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "17:06:00",
+          "train_no" : "1730"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "17:46:00",
+          "train_no" : "1738"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:26:00",
+          "train_no" : "1746"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:53:00",
+          "train_no" : "1762"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:13:00",
+          "train_no" : "1766"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:35:00",
+          "train_no" : "1770"
+        }
+      ]
+    },
+    {
+      "dest_station" : "RK",
+      "dest_station_name" : "RANGKASBITUNG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "00:06:00",
+          "train_no" : "1804"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "03:55:00",
+          "train_no" : "1600"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "04:57:00",
+          "train_no" : "1604"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "05:24:00",
+          "train_no" : "1608"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "05:46:00",
+          "train_no" : "1610"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "05:59:00",
+          "train_no" : "1612"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "06:26:00",
+          "train_no" : "1616"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "06:46:00",
+          "train_no" : "1620"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "07:06:00",
+          "train_no" : "1624"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "07:26:00",
+          "train_no" : "1628"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "07:46:00",
+          "train_no" : "1632"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "08:06:00",
+          "train_no" : "1636"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "08:27:00",
+          "train_no" : "1640"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "08:47:00",
+          "train_no" : "1644"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "09:11:00",
+          "train_no" : "1648"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "09:33:00",
+          "train_no" : "1652"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "09:53:00",
+          "train_no" : "1656"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "10:13:00",
+          "train_no" : "1660"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "10:33:00",
+          "train_no" : "1664"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "10:53:00",
+          "train_no" : "1668"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "11:13:00",
+          "train_no" : "1672"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "11:35:00",
+          "train_no" : "1676"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "11:55:00",
+          "train_no" : "1680"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "12:13:00",
+          "train_no" : "1682"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "12:39:00",
+          "train_no" : "1686"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:03:00",
+          "train_no" : "1690"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:28:00",
+          "train_no" : "1694"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:55:00",
+          "train_no" : "1698"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "14:19:00",
+          "train_no" : "1700"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "14:32:00",
+          "train_no" : "1702"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "14:55:00",
+          "train_no" : "1706"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "15:15:00",
+          "train_no" : "1710"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "15:36:00",
+          "train_no" : "1714"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "15:49:00",
+          "train_no" : "1716"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "16:12:00",
+          "train_no" : "1720"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
           "time_at_station" : "16:36:00",
-          "train_no" : "1738D"
+          "train_no" : "1724"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "16:57:00",
-          "train_no" : "1742D"
+          "time_at_station" : "16:56:00",
+          "train_no" : "1728"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "17:37:00",
-          "train_no" : "1750D"
+          "time_at_station" : "17:16:00",
+          "train_no" : "1732"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "17:36:00",
+          "train_no" : "1736"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "17:56:00",
+          "train_no" : "1740"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
           "time_at_station" : "18:17:00",
-          "train_no" : "1758D"
+          "train_no" : "1744"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:36:00",
+          "train_no" : "1748"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
           "time_at_station" : "18:56:00",
-          "train_no" : "1766D"
+          "train_no" : "1752"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "19:17:00",
-          "train_no" : "7100D"
+          "time_at_station" : "19:23:00",
+          "train_no" : "1756"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "19:36:00",
-          "train_no" : "1772D"
+          "time_at_station" : "19:43:00",
+          "train_no" : "1760"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "21:17:00",
-          "train_no" : "1788D"
+          "time_at_station" : "20:03:00",
+          "train_no" : "1764"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "21:39:00",
-          "train_no" : "1796D"
+          "time_at_station" : "20:25:00",
+          "train_no" : "1768"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
+          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
-          "time_at_station" : "23:01:00",
-          "train_no" : "1806D"
+          "time_at_station" : "20:46:00",
+          "train_no" : "1772"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:59:00",
+          "train_no" : "1774"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:19:00",
+          "train_no" : "1778"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:46:00",
+          "train_no" : "1782"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "22:01:00",
+          "train_no" : "1784"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "22:17:00",
+          "train_no" : "1786"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "22:46:00",
+          "train_no" : "1792"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "23:00:00",
+          "train_no" : "1794"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "23:35:00",
+          "train_no" : "1798"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "23:46:00",
+          "train_no" : "1800"
         }
       ]
     },
@@ -413,8 +999,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "04:03:00",
-          "train_no" : "1613D"
+          "time_at_station" : "04:02:00",
+          "train_no" : "1607"
         },
         {
           "color" : "#93ca3e",
@@ -423,48 +1009,48 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "04:24:00",
+          "time_at_station" : "04:21:00",
+          "train_no" : "1609"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "04:35:00",
+          "train_no" : "1611"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "04:47:00",
+          "train_no" : "1613"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "05:04:00",
           "train_no" : "1615"
         },
         {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "04:39:00",
-          "train_no" : "1617D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "04:50:00",
-          "train_no" : "1619D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "05:02:00",
-          "train_no" : "1621D"
-        },
-        {
           "color" : "#93ca3e",
           "dest_station" : "THB",
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "05:12:00",
-          "train_no" : "1623B"
+          "time_at_station" : "05:13:00",
+          "train_no" : "1617"
         },
         {
           "color" : "#16812B",
@@ -473,8 +1059,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "05:21:00",
-          "train_no" : "1625D"
+          "time_at_station" : "05:23:00",
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -483,8 +1069,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "05:31:00",
-          "train_no" : "1627D"
+          "time_at_station" : "05:33:00",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -493,8 +1079,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "05:41:00",
-          "train_no" : "1629D"
+          "time_at_station" : "05:43:00",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -503,8 +1089,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "05:51:00",
-          "train_no" : "1631D"
+          "time_at_station" : "05:53:00",
+          "train_no" : "1625F"
         },
         {
           "color" : "#16812B",
@@ -513,8 +1099,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "06:01:00",
-          "train_no" : "1633D"
+          "time_at_station" : "06:03:00",
+          "train_no" : "1627"
         },
         {
           "color" : "#93ca3e",
@@ -523,8 +1109,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "06:10:00",
-          "train_no" : "1635B"
+          "time_at_station" : "06:12:00",
+          "train_no" : "1629"
         },
         {
           "color" : "#16812B",
@@ -533,8 +1119,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "06:20:00",
-          "train_no" : "1637D"
+          "time_at_station" : "06:23:00",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -543,8 +1129,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "06:31:00",
-          "train_no" : "1639D"
+          "time_at_station" : "06:33:00",
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -553,8 +1139,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "06:44:00",
-          "train_no" : "1641D"
+          "time_at_station" : "06:43:00",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -564,7 +1150,7 @@
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
           "time_at_station" : "06:53:00",
-          "train_no" : "1643D"
+          "train_no" : "1637"
         },
         {
           "color" : "#16812B",
@@ -573,8 +1159,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:02:00",
-          "train_no" : "1645D"
+          "time_at_station" : "07:03:00",
+          "train_no" : "1639"
         },
         {
           "color" : "#93ca3e",
@@ -583,8 +1169,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:14:00",
-          "train_no" : "1647D"
+          "time_at_station" : "07:12:00",
+          "train_no" : "1641F"
         },
         {
           "color" : "#16812B",
@@ -593,8 +1179,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:24:00",
-          "train_no" : "1649D"
+          "time_at_station" : "07:23:00",
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -603,8 +1189,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:33:00",
-          "train_no" : "1651D"
+          "time_at_station" : "07:35:00",
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -613,8 +1199,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:43:00",
-          "train_no" : "1653D"
+          "time_at_station" : "07:49:00",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -623,8 +1209,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "07:53:00",
-          "train_no" : "1655D"
+          "time_at_station" : "08:00:00",
+          "train_no" : "1649"
         },
         {
           "color" : "#16812B",
@@ -633,8 +1219,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:04:00",
-          "train_no" : "1657D"
+          "time_at_station" : "08:10:00",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -643,8 +1229,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:14:00",
-          "train_no" : "1659D"
+          "time_at_station" : "08:20:00",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -653,8 +1239,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:24:00",
-          "train_no" : "1661D"
+          "time_at_station" : "08:30:00",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -663,8 +1249,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:36:00",
-          "train_no" : "1663D"
+          "time_at_station" : "08:40:00",
+          "train_no" : "1657F"
         },
         {
           "color" : "#16812B",
@@ -673,8 +1259,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:45:00",
-          "train_no" : "1665D"
+          "time_at_station" : "08:50:00",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -683,8 +1269,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "08:54:00",
-          "train_no" : "1667D"
+          "time_at_station" : "09:00:00",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -693,8 +1279,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:05:00",
-          "train_no" : "1669D"
+          "time_at_station" : "09:10:00",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -703,8 +1289,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:15:00",
-          "train_no" : "1671D"
+          "time_at_station" : "09:21:00",
+          "train_no" : "1665"
         },
         {
           "color" : "#16812B",
@@ -713,8 +1299,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:24:00",
-          "train_no" : "1673D"
+          "time_at_station" : "09:31:00",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -723,8 +1309,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:36:00",
-          "train_no" : "1675D"
+          "time_at_station" : "09:41:00",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -733,8 +1319,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "09:46:00",
-          "train_no" : "1677D"
+          "time_at_station" : "09:51:00",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -743,8 +1329,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "10:09:00",
-          "train_no" : "1681D"
+          "time_at_station" : "10:13:00",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -753,8 +1339,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "10:18:00",
-          "train_no" : "1683D"
+          "time_at_station" : "10:23:00",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -763,8 +1349,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "10:31:00",
-          "train_no" : "1685D"
+          "time_at_station" : "10:33:00",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -773,8 +1359,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "10:42:00",
-          "train_no" : "1689D"
+          "time_at_station" : "10:51:00",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -783,8 +1369,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "10:54:00",
-          "train_no" : "1691D"
+          "time_at_station" : "11:07:00",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -793,8 +1379,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "11:08:00",
-          "train_no" : "1693D"
+          "time_at_station" : "11:17:00",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -803,8 +1389,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "11:19:00",
-          "train_no" : "1695D"
+          "time_at_station" : "11:31:00",
+          "train_no" : "1687"
         },
         {
           "color" : "#16812B",
@@ -813,8 +1399,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "11:30:00",
-          "train_no" : "1701D"
+          "time_at_station" : "11:41:00",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -823,8 +1409,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "11:43:00",
-          "train_no" : "1699D"
+          "time_at_station" : "11:51:00",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -832,1118 +1418,552 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "12:03:00",
-          "train_no" : "1703D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "12:16:00",
-          "train_no" : "1705D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "12:32:00",
-          "train_no" : "1707D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "12:43:00",
-          "train_no" : "1711D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "12:54:00",
-          "train_no" : "1713D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "13:04:00",
-          "train_no" : "1715D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "13:24:00",
-          "train_no" : "1717D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "13:33:00",
-          "train_no" : "1719D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "13:44:00",
-          "train_no" : "1721D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "13:53:00",
-          "train_no" : "1723D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "14:13:00",
-          "train_no" : "1725D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "14:33:00",
-          "train_no" : "1729D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "14:45:00",
-          "train_no" : "1731D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "15:01:00",
-          "train_no" : "1733D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "15:13:00",
-          "train_no" : "1737D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "15:24:00",
-          "train_no" : "1739D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "15:34:00",
-          "train_no" : "1741D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "15:43:00",
-          "train_no" : "1743D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "15:53:00",
-          "train_no" : "1745D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "16:02:00",
-          "train_no" : "1747D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "16:11:00",
-          "train_no" : "1749D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "16:21:00",
-          "train_no" : "1751D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "16:32:00",
-          "train_no" : "1753D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "16:42:00",
-          "train_no" : "1755D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "16:52:00",
-          "train_no" : "1757D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:03:00",
-          "train_no" : "1759D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:12:00",
-          "train_no" : "1761D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:22:00",
-          "train_no" : "1763D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:34:00",
-          "train_no" : "1765D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:47:00",
-          "train_no" : "1767D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "17:58:00",
-          "train_no" : "1769D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "18:08:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "18:18:00",
-          "train_no" : "1773D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "18:31:00",
-          "train_no" : "1775D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "18:41:00",
-          "train_no" : "1777D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "18:51:00",
-          "train_no" : "1779D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:01:00",
-          "train_no" : "1781D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:11:00",
-          "train_no" : "1783D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:21:00",
-          "train_no" : "1785D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:34:00",
-          "train_no" : "1787D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:43:00",
-          "train_no" : "1789D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "19:53:00",
-          "train_no" : "1791D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:15:00",
-          "train_no" : "1793D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:24:00",
-          "train_no" : "1795D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:33:00",
-          "train_no" : "1797D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:44:00",
-          "train_no" : "1799D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "20:54:00",
-          "train_no" : "7101D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "21:07:00",
-          "train_no" : "1801D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "21:17:00",
-          "train_no" : "1803D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "21:30:00",
-          "train_no" : "1805D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "21:51:00",
-          "train_no" : "1809D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "22:14:00",
-          "train_no" : "1813D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "22:25:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "23:09:00",
-          "train_no" : "1819D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "RK",
-      "dest_station_name" : "RANGKASBITUNG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "03:58:00",
-          "train_no" : "1602D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "04:57:00",
-          "train_no" : "1610D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "05:26:00",
-          "train_no" : "1614D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "05:48:00",
-          "train_no" : "1616D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "06:01:00",
-          "train_no" : "1618D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "06:24:00",
-          "train_no" : "1622D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "06:44:00",
-          "train_no" : "1626D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "07:04:00",
-          "train_no" : "1630D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "07:25:00",
-          "train_no" : "1634D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "07:45:00",
-          "train_no" : "1638D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "08:05:00",
-          "train_no" : "1642D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "08:26:00",
-          "train_no" : "1646D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "08:46:00",
-          "train_no" : "1650D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "09:06:00",
-          "train_no" : "1654D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "09:25:00",
-          "train_no" : "1658D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "09:47:00",
-          "train_no" : "1662D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "10:07:00",
-          "train_no" : "1666D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "10:28:00",
-          "train_no" : "1670D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "10:48:00",
-          "train_no" : "1674D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "11:10:00",
-          "train_no" : "1678D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "11:29:00",
-          "train_no" : "1682D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "11:54:00",
-          "train_no" : "1686D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "SERPONG",
           "time_at_station" : "12:06:00",
-          "train_no" : "1690D"
+          "train_no" : "1693"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "12:30:00",
-          "train_no" : "1694D"
+          "time_at_station" : "12:23:00",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "12:55:00",
-          "train_no" : "1702D"
+          "time_at_station" : "12:33:00",
+          "train_no" : "1697"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "13:26:00",
-          "train_no" : "1704D"
+          "time_at_station" : "12:53:00",
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:09:00",
+          "train_no" : "1701"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:19:00",
+          "train_no" : "1703"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:32:00",
+          "train_no" : "1705"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "13:43:00",
+          "train_no" : "1707"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
           "time_at_station" : "13:53:00",
-          "train_no" : "1708D"
+          "train_no" : "1709"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "14:08:00",
-          "train_no" : "1712D"
+          "time_at_station" : "14:03:00",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "14:30:00",
-          "train_no" : "1716D"
+          "time_at_station" : "14:19:00",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "14:46:00",
-          "train_no" : "1718D"
+          "time_at_station" : "14:36:00",
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "15:07:00",
-          "train_no" : "1722D"
+          "time_at_station" : "14:47:00",
+          "train_no" : "1719"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "15:20:00",
-          "train_no" : "1724D"
+          "time_at_station" : "14:59:00",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "15:44:00",
-          "train_no" : "1728D"
+          "time_at_station" : "15:12:00",
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "16:10:00",
-          "train_no" : "1732D"
+          "time_at_station" : "15:22:00",
+          "train_no" : "1725"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "16:23:00",
-          "train_no" : "1736D"
+          "time_at_station" : "15:32:00",
+          "train_no" : "1727"
         },
         {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "color" : "#93ca3e",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "SERPONG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "16:47:00",
-          "train_no" : "1740D"
+          "time_at_station" : "15:41:00",
+          "train_no" : "1729"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "17:07:00",
-          "train_no" : "1744D"
+          "time_at_station" : "15:50:00",
+          "train_no" : "1731"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "17:27:00",
-          "train_no" : "1748D"
+          "time_at_station" : "16:01:00",
+          "train_no" : "1733"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "17:47:00",
-          "train_no" : "1752D"
+          "time_at_station" : "16:11:00",
+          "train_no" : "1735"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "18:07:00",
-          "train_no" : "1756D"
+          "time_at_station" : "16:21:00",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "18:26:00",
-          "train_no" : "1760D"
+          "time_at_station" : "16:33:00",
+          "train_no" : "1739"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "18:47:00",
-          "train_no" : "1764D"
+          "time_at_station" : "16:43:00",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "19:06:00",
-          "train_no" : "1768D"
+          "time_at_station" : "16:53:00",
+          "train_no" : "1743"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "19:28:00",
-          "train_no" : "1770D"
+          "time_at_station" : "17:03:00",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "19:47:00",
-          "train_no" : "1774D"
+          "time_at_station" : "17:13:00",
+          "train_no" : "1747"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "20:06:00",
-          "train_no" : "1778D"
+          "time_at_station" : "17:23:00",
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "20:26:00",
-          "train_no" : "1782D"
+          "time_at_station" : "17:33:00",
+          "train_no" : "1751"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "20:48:00",
-          "train_no" : "1786D"
+          "time_at_station" : "17:43:00",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "21:02:00",
-          "train_no" : "1790D"
+          "time_at_station" : "18:01:00",
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "21:29:00",
-          "train_no" : "1792D"
+          "time_at_station" : "18:10:00",
+          "train_no" : "1757"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "21:50:00",
-          "train_no" : "1794D"
+          "time_at_station" : "18:21:00",
+          "train_no" : "1759"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:31:00",
+          "train_no" : "1761"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:40:00",
+          "train_no" : "1763"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "18:51:00",
+          "train_no" : "1765"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:01:00",
+          "train_no" : "1767"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:11:00",
+          "train_no" : "1769"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:21:00",
+          "train_no" : "1771"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:31:00",
+          "train_no" : "1773"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:41:00",
+          "train_no" : "1775"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "19:51:00",
+          "train_no" : "1777"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:01:00",
+          "train_no" : "1779"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:11:00",
+          "train_no" : "1781"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:22:00",
+          "train_no" : "1783"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:32:00",
+          "train_no" : "1785"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "20:43:00",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:03:00",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:21:00",
+          "train_no" : "1791"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:31:00",
+          "train_no" : "1793"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "21:47:00",
+          "train_no" : "1795"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "SERPONG",
+          "time_at_station" : "22:07:00",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "SERPONG",
           "time_at_station" : "22:17:00",
-          "train_no" : "1798D"
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "22:35:00",
-          "train_no" : "1802D"
+          "time_at_station" : "22:31:00",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "SERPONG",
-          "time_at_station" : "22:46:00",
-          "train_no" : "1804D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "23:15:00",
-          "train_no" : "1810D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "23:38:00",
-          "train_no" : "1814D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "SERPONG",
-          "time_at_station" : "23:55:00",
-          "train_no" : "1816D"
+          "time_at_station" : "23:06:00",
+          "train_no" : "1805"
         }
       ]
     }
   ],
-  "timestamp" : 1794990207
+  "timestamp" : 1796389526
 }

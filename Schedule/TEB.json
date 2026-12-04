@@ -1,272 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "MRI",
-      "dest_station_name" : "MANGGARAI",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:11:00",
-          "train_no" : "1001"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:41:00",
-          "train_no" : "1003"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:11:00",
-          "train_no" : "1005"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:37:00",
-          "train_no" : "1007"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:03:00",
-          "train_no" : "1009"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:20:00",
-          "train_no" : "1011"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:16:00",
-          "train_no" : "1013A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:46:00",
-          "train_no" : "1015"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:05:00",
-          "train_no" : "1017"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:26:00",
-          "train_no" : "1019"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:10:00",
-          "train_no" : "1021"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:47:00",
-          "train_no" : "1023"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:17:00",
-          "train_no" : "1025"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:22:00",
-          "train_no" : "1027A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:05:00",
-          "train_no" : "1029"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:11:00",
-          "train_no" : "1031"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:34:00",
-          "train_no" : "1033"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:20:00",
-          "train_no" : "1037"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:41:00",
-          "train_no" : "1039"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:28:00",
-          "train_no" : "1043"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:48:00",
-          "train_no" : "1045A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:12:00",
-          "train_no" : "1047"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:27:00",
-          "train_no" : "1049"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:47:00",
-          "train_no" : "1051"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:07:00",
-          "train_no" : "1053"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:35:00",
-          "train_no" : "1055"
-        }
-      ]
-    },
-    {
       "dest_station" : "BOO",
       "dest_station_name" : "BOGOR",
       "trains" : [
@@ -277,1317 +11,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "00:01:00",
-          "train_no" : "1468"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "00:18:00",
-          "train_no" : "1470"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:13:30",
-          "train_no" : "1000"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:30:30",
-          "train_no" : "1002"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:46:00",
-          "train_no" : "1150F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:53:00",
-          "train_no" : "1152"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:57:30",
-          "train_no" : "1004"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:01:00",
-          "train_no" : "1154"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:08:00",
-          "train_no" : "1156A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:16:00",
-          "train_no" : "1158A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:29:30",
-          "train_no" : "1006"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:42:00",
-          "train_no" : "1164"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:51:00",
-          "train_no" : "1166"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:55:00",
-          "train_no" : "1168"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:59:30",
-          "train_no" : "1008"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:03:00",
-          "train_no" : "1170"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:08:00",
-          "train_no" : "1172"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:20:30",
-          "train_no" : "1010"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:24:00",
-          "train_no" : "1176"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:31:00",
-          "train_no" : "1178"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:36:00",
-          "train_no" : "1180"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:41:30",
-          "train_no" : "1012"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:46:00",
-          "train_no" : "1182"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:55:00",
-          "train_no" : "1186"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:02:00",
-          "train_no" : "1188"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:10:00",
-          "train_no" : "1190"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:20:00",
-          "train_no" : "1194"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:40:30",
-          "train_no" : "1014"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:46:00",
-          "train_no" : "1200"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "08:50:00",
-          "train_no" : "1202"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:01:30",
-          "train_no" : "1016"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:06:00",
-          "train_no" : "1206"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:21:00",
-          "train_no" : "1210"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:25:30",
-          "train_no" : "1018"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:28:00",
-          "train_no" : "1212"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:35:00",
-          "train_no" : "1214"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:40:00",
-          "train_no" : "1216"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:49:30",
-          "train_no" : "1020"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:58:00",
-          "train_no" : "1222"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:10:00",
-          "train_no" : "1226"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:22:00",
-          "train_no" : "1230"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:31:30",
-          "train_no" : "1022"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:47:00",
-          "train_no" : "1236"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:51:00",
-          "train_no" : "1238"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:00:00",
-          "train_no" : "1242"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:06:00",
-          "train_no" : "1244"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:15:00",
-          "train_no" : "1248A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:26:00",
-          "train_no" : "1250A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:31:00",
-          "train_no" : "1252A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:52:00",
-          "train_no" : "1260"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "11:59:00",
-          "train_no" : "1262"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:10:00",
-          "train_no" : "1266"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:14:30",
-          "train_no" : "1024"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:19:00",
-          "train_no" : "1268"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:34:30",
-          "train_no" : "1026"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:40:00",
-          "train_no" : "1272"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:50:00",
-          "train_no" : "1276"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "12:55:00",
-          "train_no" : "1278"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:05:00",
-          "train_no" : "1282"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:16:00",
-          "train_no" : "1286"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:24:00",
-          "train_no" : "1290"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:39:30",
-          "train_no" : "1028"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:50:00",
-          "train_no" : "1296"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:01:00",
-          "train_no" : "1300"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:06:00",
-          "train_no" : "1302"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:17:00",
-          "train_no" : "1306"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:21:30",
-          "train_no" : "1030"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:26:00",
-          "train_no" : "1308"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:32:00",
-          "train_no" : "1310"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:37:00",
-          "train_no" : "1312"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:45:00",
-          "train_no" : "1314"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:04:00",
-          "train_no" : "1322"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:08:00",
-          "train_no" : "1324"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:12:00",
-          "train_no" : "1326"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:20:00",
-          "train_no" : "1328"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:24:00",
-          "train_no" : "1330"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:29:30",
-          "train_no" : "1032"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:34:00",
-          "train_no" : "1332"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:39:00",
-          "train_no" : "1334"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:50:00",
-          "train_no" : "1336A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:57:30",
-          "train_no" : "1034"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:02:00",
-          "train_no" : "1340"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:07:00",
-          "train_no" : "1342A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:12:00",
-          "train_no" : "1344A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:19:00",
-          "train_no" : "1346A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:27:00",
-          "train_no" : "1348"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:34:00",
-          "train_no" : "1350"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:38:30",
-          "train_no" : "1038"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:42:00",
-          "train_no" : "1352"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:46:00",
-          "train_no" : "1354"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:57:30",
-          "train_no" : "1040"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:02:00",
-          "train_no" : "1356"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:09:00",
-          "train_no" : "1358"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:19:00",
-          "train_no" : "1360"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:24:00",
-          "train_no" : "1362"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:28:00",
-          "train_no" : "1364"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:33:00",
-          "train_no" : "1366"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:40:00",
-          "train_no" : "1368"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:44:30",
-          "train_no" : "1044"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "17:49:00",
-          "train_no" : "1370"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:01:00",
-          "train_no" : "1374F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:04:30",
-          "train_no" : "1046"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:12:00",
-          "train_no" : "1376"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:17:00",
-          "train_no" : "1378"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:24:00",
-          "train_no" : "1380"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:28:30",
-          "train_no" : "1048"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:32:00",
-          "train_no" : "1382"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:41:00",
-          "train_no" : "1384"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:44:30",
-          "train_no" : "1050"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:48:00",
-          "train_no" : "1386"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:52:00",
-          "train_no" : "1388"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:00:00",
-          "train_no" : "1390"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:03:30",
-          "train_no" : "1052"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:07:00",
-          "train_no" : "1392"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:22:30",
-          "train_no" : "1054"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:28:00",
-          "train_no" : "1396"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:35:00",
-          "train_no" : "1398"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:51:00",
-          "train_no" : "1404"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:55:30",
-          "train_no" : "1056"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:59:00",
-          "train_no" : "1406"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:03:00",
-          "train_no" : "1408"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:13:00",
-          "train_no" : "1410A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:20:00",
-          "train_no" : "1412A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:24:00",
-          "train_no" : "1414A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:30:00",
-          "train_no" : "1416A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:46:00",
-          "train_no" : "1418"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "20:52:00",
-          "train_no" : "1420"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "21:01:00",
-          "train_no" : "1422"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "21:13:00",
-          "train_no" : "1426F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "21:19:00",
-          "train_no" : "1428"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "21:23:00",
-          "train_no" : "1430"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "21:30:00",
+          "time_at_station" : "00:06:30",
           "train_no" : "1432"
         },
         {
@@ -1597,17 +21,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "21:37:00",
-          "train_no" : "1434"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "TEBET",
-          "time_at_station" : "21:47:00",
+          "time_at_station" : "00:25:30",
           "train_no" : "1436"
         },
         {
@@ -1617,8 +31,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "21:56:00",
-          "train_no" : "1438"
+          "time_at_station" : "05:03:30",
+          "train_no" : "1120"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:18:30",
+          "train_no" : "1000"
         },
         {
           "color" : "#E30A16",
@@ -1627,8 +51,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "22:11:00",
-          "train_no" : "1442"
+          "time_at_station" : "05:26:30",
+          "train_no" : "1122"
         },
         {
           "color" : "#E30A16",
@@ -1637,8 +61,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "22:28:00",
-          "train_no" : "1446"
+          "time_at_station" : "05:38:30",
+          "train_no" : "1126"
         },
         {
           "color" : "#E30A16",
@@ -1647,8 +71,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "22:36:00",
-          "train_no" : "1448"
+          "time_at_station" : "05:43:30",
+          "train_no" : "1128"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:48:30",
+          "train_no" : "1002"
         },
         {
           "color" : "#E30A16",
@@ -1657,8 +91,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "22:47:00",
-          "train_no" : "1452"
+          "time_at_station" : "05:59:30",
+          "train_no" : "1132"
         },
         {
           "color" : "#E30A16",
@@ -1667,8 +101,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "23:13:30",
-          "train_no" : "1458"
+          "time_at_station" : "06:04:30",
+          "train_no" : "1134"
         },
         {
           "color" : "#E30A16",
@@ -1677,8 +111,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "23:26:00",
-          "train_no" : "1460"
+          "time_at_station" : "06:10:30",
+          "train_no" : "1138"
         },
         {
           "color" : "#E30A16",
@@ -1687,8 +121,1634 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "TEBET",
-          "time_at_station" : "23:41:00",
-          "train_no" : "1462"
+          "time_at_station" : "06:17:30",
+          "train_no" : "1140"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:26:30",
+          "train_no" : "1142"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:30:30",
+          "train_no" : "1004"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:35:30",
+          "train_no" : "1146"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:47:30",
+          "train_no" : "1150F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:54:30",
+          "train_no" : "1152"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:58:30",
+          "train_no" : "1006"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:03:30",
+          "train_no" : "1154"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:09:30",
+          "train_no" : "1156"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:16:30",
+          "train_no" : "1158"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:19:30",
+          "train_no" : "1008"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:23:30",
+          "train_no" : "1160"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:28:30",
+          "train_no" : "1162"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:36:30",
+          "train_no" : "1164"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:39:30",
+          "train_no" : "1010"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:50:30",
+          "train_no" : "1166"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:58:30",
+          "train_no" : "1170"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:08:30",
+          "train_no" : "1174"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:17:30",
+          "train_no" : "1176F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:26:30",
+          "train_no" : "1012"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:31:30",
+          "train_no" : "1180"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:35:30",
+          "train_no" : "1182"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:39:30",
+          "train_no" : "1184"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:43:30",
+          "train_no" : "1186"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:52:30",
+          "train_no" : "1188"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:08:30",
+          "train_no" : "1014"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:17:30",
+          "train_no" : "1192"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:26:30",
+          "train_no" : "1194"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:34:30",
+          "train_no" : "1198"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:42:30",
+          "train_no" : "1200"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:48:30",
+          "train_no" : "1202"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:51:30",
+          "train_no" : "1016"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:58:30",
+          "train_no" : "1204"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:06:30",
+          "train_no" : "1018"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:10:30",
+          "train_no" : "1206"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:19:30",
+          "train_no" : "1210"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:33:30",
+          "train_no" : "1216"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:41:30",
+          "train_no" : "1218"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:55:30",
+          "train_no" : "1222"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:59:30",
+          "train_no" : "1224"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:13:30",
+          "train_no" : "1226"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:21:30",
+          "train_no" : "1228"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:29:30",
+          "train_no" : "1230F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:40:30",
+          "train_no" : "1234"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:45:30",
+          "train_no" : "1236"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:50:30",
+          "train_no" : "1238"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:58:30",
+          "train_no" : "1240"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:03:30",
+          "train_no" : "1242"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:08:30",
+          "train_no" : "1244"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:23:30",
+          "train_no" : "1246"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:28:30",
+          "train_no" : "1248"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:38:30",
+          "train_no" : "1252"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:43:30",
+          "train_no" : "1020"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:48:30",
+          "train_no" : "1254"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:58:30",
+          "train_no" : "1256"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:04:30",
+          "train_no" : "1258"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:16:30",
+          "train_no" : "1260"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:28:30",
+          "train_no" : "1262"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:38:30",
+          "train_no" : "1264"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:48:30",
+          "train_no" : "1268"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:55:30",
+          "train_no" : "1270"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:03:30",
+          "train_no" : "1022F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:11:30",
+          "train_no" : "1274"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:26:30",
+          "train_no" : "1276"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:31:30",
+          "train_no" : "1278"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:37:30",
+          "train_no" : "1280"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:47:30",
+          "train_no" : "1282"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:52:30",
+          "train_no" : "1284"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:59:30",
+          "train_no" : "1286"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:04:30",
+          "train_no" : "1288"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:09:30",
+          "train_no" : "1024"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:14:30",
+          "train_no" : "1290"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:24:30",
+          "train_no" : "1292"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:34:30",
+          "train_no" : "1026"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:38:30",
+          "train_no" : "1294"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:45:30",
+          "train_no" : "1296"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:48:30",
+          "train_no" : "1028"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:53:30",
+          "train_no" : "1298"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:58:30",
+          "train_no" : "1300"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:04:30",
+          "train_no" : "1302"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:10:30",
+          "train_no" : "1304"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:20:30",
+          "train_no" : "1306"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:33:30",
+          "train_no" : "1030"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:38:30",
+          "train_no" : "1308"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:42:30",
+          "train_no" : "1310"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:50:30",
+          "train_no" : "1312"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:54:30",
+          "train_no" : "1314"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:58:30",
+          "train_no" : "1032"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:04:30",
+          "train_no" : "1316"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:11:30",
+          "train_no" : "1318"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:19:30",
+          "train_no" : "1320"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:31:30",
+          "train_no" : "1034"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:36:30",
+          "train_no" : "1322"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:41:30",
+          "train_no" : "1324"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:49:30",
+          "train_no" : "1326"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:53:00",
+          "train_no" : "1462A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:57:30",
+          "train_no" : "1328"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:01:30",
+          "train_no" : "1036"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:06:30",
+          "train_no" : "1330"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:11:30",
+          "train_no" : "1332"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:16:30",
+          "train_no" : "1334"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:26:30",
+          "train_no" : "1336"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:39:30",
+          "train_no" : "1338"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:43:30",
+          "train_no" : "1340"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:51:30",
+          "train_no" : "1038"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:55:30",
+          "train_no" : "1342"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:00:30",
+          "train_no" : "1344"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:09:30",
+          "train_no" : "1346"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:13:30",
+          "train_no" : "1046A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:17:30",
+          "train_no" : "1348"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:30:30",
+          "train_no" : "1040"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:34:30",
+          "train_no" : "1350F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:39:30",
+          "train_no" : "1354"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:46:30",
+          "train_no" : "1356"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:51:30",
+          "train_no" : "1358"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:59:30",
+          "train_no" : "1360"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:04:30",
+          "train_no" : "1362"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:10:30",
+          "train_no" : "1364"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:17:30",
+          "train_no" : "1042"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:31:30",
+          "train_no" : "1368"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:38:30",
+          "train_no" : "1370"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:42:30",
+          "train_no" : "1044"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:51:30",
+          "train_no" : "1372"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:56:30",
+          "train_no" : "1374"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:02:30",
+          "train_no" : "1376"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:08:30",
+          "train_no" : "1378"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:16:30",
+          "train_no" : "1380"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:22:30",
+          "train_no" : "1384"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:27:30",
+          "train_no" : "1386"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:32:30",
+          "train_no" : "1388"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:52:30",
+          "train_no" : "1394"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:04:30",
+          "train_no" : "1396"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:09:30",
+          "train_no" : "1398"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:23:30",
+          "train_no" : "1402"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:41:30",
+          "train_no" : "1406"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:59:30",
+          "train_no" : "1412"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "23:08:30",
+          "train_no" : "1416"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "23:23:30",
+          "train_no" : "1422"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "23:33:30",
+          "train_no" : "1424"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "TEBET",
+          "time_at_station" : "23:47:30",
+          "train_no" : "1428"
+        }
+      ]
+    },
+    {
+      "dest_station" : "MRI",
+      "dest_station_name" : "MANGGARAI",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:25:00",
+          "train_no" : "1001"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:14:00",
+          "train_no" : "1003"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:37:00",
+          "train_no" : "1005"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:05:00",
+          "train_no" : "1007"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:26:00",
+          "train_no" : "1009"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:06:00",
+          "train_no" : "1011"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:52:00",
+          "train_no" : "1013"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:29:00",
+          "train_no" : "1015"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:48:00",
+          "train_no" : "1017"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:11:00",
+          "train_no" : "1019"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:45:00",
+          "train_no" : "1021F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "14:49:00",
+          "train_no" : "1023"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:13:30",
+          "train_no" : "1025"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:35:00",
+          "train_no" : "1027"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:10:00",
+          "train_no" : "1029"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:40:00",
+          "train_no" : "1031"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:09:00",
+          "train_no" : "1033"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:47:00",
+          "train_no" : "1035"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:29:00",
+          "train_no" : "1037"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:13:00",
+          "train_no" : "1039"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "19:49:00",
+          "train_no" : "1041"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:28:00",
+          "train_no" : "1043"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:23:00",
+          "train_no" : "1045A"
         }
       ]
     },
@@ -1703,8 +1763,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "00:07:00",
-          "train_no" : "1469"
+          "time_at_station" : "00:13:00",
+          "train_no" : "1449"
         },
         {
           "color" : "#E30A16",
@@ -1713,118 +1773,118 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "04:36:00",
+          "time_at_station" : "04:38:00",
+          "train_no" : "1125"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "04:43:00",
+          "train_no" : "1127"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "04:53:00",
+          "train_no" : "1129"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:00:00",
+          "train_no" : "1131"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:05:00",
+          "train_no" : "1133"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:10:00",
+          "train_no" : "1137"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:15:00",
+          "train_no" : "1139"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:20:00",
+          "train_no" : "1143"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:30:00",
+          "train_no" : "1145"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:34:30",
+          "train_no" : "1147"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:40:00",
+          "train_no" : "1149F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "05:45:00",
           "train_no" : "1151"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "04:41:00",
-          "train_no" : "1153F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "04:51:00",
-          "train_no" : "1155"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:01:00",
-          "train_no" : "1157"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:06:00",
-          "train_no" : "1159"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:16:00",
-          "train_no" : "1161"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:21:00",
-          "train_no" : "1163F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:26:00",
-          "train_no" : "1165"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:31:00",
-          "train_no" : "1167"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:36:00",
-          "train_no" : "1169"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:46:00",
-          "train_no" : "1171"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "05:51:00",
-          "train_no" : "1173"
         },
         {
           "color" : "#E30A16",
@@ -1833,7 +1893,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "05:54:00",
+          "time_at_station" : "05:56:00",
           "train_no" : "1501"
         },
         {
@@ -1844,7 +1904,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "06:01:00",
-          "train_no" : "1175"
+          "train_no" : "1155"
         },
         {
           "color" : "#E30A16",
@@ -1853,18 +1913,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:07:00",
-          "train_no" : "1177"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:16:00",
-          "train_no" : "1179"
+          "time_at_station" : "06:07:30",
+          "train_no" : "1157"
         },
         {
           "color" : "#E30A16",
@@ -1873,8 +1923,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:21:00",
-          "train_no" : "1181"
+          "time_at_station" : "06:19:00",
+          "train_no" : "1159"
         },
         {
           "color" : "#E30A16",
@@ -1883,8 +1933,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:28:00",
-          "train_no" : "1183"
+          "time_at_station" : "06:24:00",
+          "train_no" : "1161"
         },
         {
           "color" : "#E30A16",
@@ -1893,8 +1943,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1185"
+          "time_at_station" : "06:31:30",
+          "train_no" : "1163"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "06:41:00",
+          "train_no" : "1165"
         },
         {
           "color" : "#E30A16",
@@ -1903,8 +1963,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:42:00",
-          "train_no" : "1187"
+          "time_at_station" : "06:46:00",
+          "train_no" : "1167"
         },
         {
           "color" : "#E30A16",
@@ -1913,18 +1973,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:48:00",
-          "train_no" : "1189"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "06:52:00",
-          "train_no" : "1191"
+          "time_at_station" : "06:51:00",
+          "train_no" : "1169"
         },
         {
           "color" : "#E30A16",
@@ -1933,7 +1983,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "06:55:00",
+          "time_at_station" : "06:56:00",
           "train_no" : "1503"
         },
         {
@@ -1943,8 +1993,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:07:00",
-          "train_no" : "1193"
+          "time_at_station" : "07:01:00",
+          "train_no" : "1173"
         },
         {
           "color" : "#E30A16",
@@ -1954,7 +2004,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "07:11:00",
-          "train_no" : "1195F"
+          "train_no" : "1175F"
         },
         {
           "color" : "#E30A16",
@@ -1964,7 +2014,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "07:16:00",
-          "train_no" : "1197"
+          "train_no" : "1177"
         },
         {
           "color" : "#E30A16",
@@ -1973,8 +2023,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:25:00",
-          "train_no" : "1199F"
+          "time_at_station" : "07:21:00",
+          "train_no" : "1179"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "07:32:00",
+          "train_no" : "1181"
         },
         {
           "color" : "#E30A16",
@@ -1983,8 +2043,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:36:00",
-          "train_no" : "1203"
+          "time_at_station" : "07:39:00",
+          "train_no" : "1183"
         },
         {
           "color" : "#E30A16",
@@ -1993,8 +2053,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:42:00",
-          "train_no" : "1205"
+          "time_at_station" : "07:44:00",
+          "train_no" : "1185"
         },
         {
           "color" : "#E30A16",
@@ -2003,8 +2063,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:46:00",
-          "train_no" : "1207"
+          "time_at_station" : "07:50:00",
+          "train_no" : "1187"
         },
         {
           "color" : "#E30A16",
@@ -2013,8 +2073,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:53:00",
-          "train_no" : "1209"
+          "time_at_station" : "07:55:00",
+          "train_no" : "1189"
         },
         {
           "color" : "#E30A16",
@@ -2023,7 +2083,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:56:00",
+          "time_at_station" : "08:02:00",
           "train_no" : "1505"
         },
         {
@@ -2033,8 +2093,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:02:00",
-          "train_no" : "1211A"
+          "time_at_station" : "08:12:30",
+          "train_no" : "1191"
         },
         {
           "color" : "#E30A16",
@@ -2043,8 +2103,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:07:00",
-          "train_no" : "1213A"
+          "time_at_station" : "08:17:30",
+          "train_no" : "1193"
         },
         {
           "color" : "#E30A16",
@@ -2053,8 +2113,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:12:00",
-          "train_no" : "1215A"
+          "time_at_station" : "08:22:30",
+          "train_no" : "1195"
         },
         {
           "color" : "#E30A16",
@@ -2063,8 +2123,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:22:00",
-          "train_no" : "1217A"
+          "time_at_station" : "08:27:30",
+          "train_no" : "1197"
         },
         {
           "color" : "#E30A16",
@@ -2073,8 +2133,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:27:00",
-          "train_no" : "1219"
+          "time_at_station" : "08:35:00",
+          "train_no" : "1199"
         },
         {
           "color" : "#E30A16",
@@ -2084,7 +2144,27 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "08:40:00",
-          "train_no" : "1225"
+          "train_no" : "1201"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:45:00",
+          "train_no" : "1203"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:50:00",
+          "train_no" : "1205"
         },
         {
           "color" : "#E30A16",
@@ -2093,7 +2173,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:48:00",
+          "time_at_station" : "08:59:30",
           "train_no" : "1507"
         },
         {
@@ -2103,8 +2183,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:56:00",
-          "train_no" : "1227"
+          "time_at_station" : "09:03:30",
+          "train_no" : "1207F"
         },
         {
           "color" : "#E30A16",
@@ -2113,8 +2193,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:01:00",
-          "train_no" : "1229"
+          "time_at_station" : "09:10:00",
+          "train_no" : "1209"
         },
         {
           "color" : "#E30A16",
@@ -2123,8 +2203,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:11:00",
-          "train_no" : "1231"
+          "time_at_station" : "09:16:00",
+          "train_no" : "1211"
         },
         {
           "color" : "#E30A16",
@@ -2133,8 +2213,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:15:00",
-          "train_no" : "1233"
+          "time_at_station" : "09:24:00",
+          "train_no" : "1213"
         },
         {
           "color" : "#E30A16",
@@ -2143,8 +2223,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:19:00",
-          "train_no" : "1235"
+          "time_at_station" : "09:34:00",
+          "train_no" : "1215"
         },
         {
           "color" : "#E30A16",
@@ -2153,8 +2233,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:36:00",
-          "train_no" : "1239"
+          "time_at_station" : "09:39:00",
+          "train_no" : "1217"
         },
         {
           "color" : "#E30A16",
@@ -2163,8 +2243,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:41:00",
-          "train_no" : "1241"
+          "time_at_station" : "09:44:00",
+          "train_no" : "1219"
         },
         {
           "color" : "#E30A16",
@@ -2173,8 +2253,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:46:00",
-          "train_no" : "1243"
+          "time_at_station" : "09:51:30",
+          "train_no" : "1221"
         },
         {
           "color" : "#E30A16",
@@ -2183,28 +2263,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:50:00",
-          "train_no" : "1245"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "09:55:00",
-          "train_no" : "1247"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:05:00",
-          "train_no" : "1251"
+          "time_at_station" : "09:58:00",
+          "train_no" : "1223"
         },
         {
           "color" : "#E30A16",
@@ -2213,7 +2273,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:13:00",
+          "time_at_station" : "10:07:00",
           "train_no" : "1509"
         },
         {
@@ -2223,8 +2283,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:21:00",
-          "train_no" : "1253"
+          "time_at_station" : "10:12:00",
+          "train_no" : "1225"
         },
         {
           "color" : "#E30A16",
@@ -2233,8 +2293,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:26:00",
-          "train_no" : "1255"
+          "time_at_station" : "10:17:00",
+          "train_no" : "1227"
         },
         {
           "color" : "#E30A16",
@@ -2243,8 +2303,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:50:00",
-          "train_no" : "1263"
+          "time_at_station" : "10:23:00",
+          "train_no" : "1229F"
         },
         {
           "color" : "#E30A16",
@@ -2253,8 +2313,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:55:00",
-          "train_no" : "1265"
+          "time_at_station" : "10:34:00",
+          "train_no" : "1233"
         },
         {
           "color" : "#E30A16",
@@ -2263,8 +2323,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:08:00",
-          "train_no" : "1269"
+          "time_at_station" : "10:40:00",
+          "train_no" : "1235"
         },
         {
           "color" : "#E30A16",
@@ -2273,8 +2333,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:13:00",
-          "train_no" : "1271"
+          "time_at_station" : "10:45:30",
+          "train_no" : "1237"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:52:00",
+          "train_no" : "1239"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:04:00",
+          "train_no" : "1241"
         },
         {
           "color" : "#E30A16",
@@ -2283,7 +2363,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:17:00",
+          "time_at_station" : "11:09:00",
           "train_no" : "1511"
         },
         {
@@ -2293,8 +2373,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:29:00",
-          "train_no" : "1275"
+          "time_at_station" : "11:15:00",
+          "train_no" : "1243"
         },
         {
           "color" : "#E30A16",
@@ -2303,8 +2383,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:39:00",
-          "train_no" : "1279"
+          "time_at_station" : "11:23:30",
+          "train_no" : "1245"
         },
         {
           "color" : "#E30A16",
@@ -2313,8 +2393,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:43:00",
-          "train_no" : "1281"
+          "time_at_station" : "11:28:30",
+          "train_no" : "1247"
         },
         {
           "color" : "#E30A16",
@@ -2323,8 +2403,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "11:57:00",
-          "train_no" : "1285"
+          "time_at_station" : "11:34:00",
+          "train_no" : "1249"
         },
         {
           "color" : "#E30A16",
@@ -2333,8 +2413,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "12:08:00",
-          "train_no" : "1289"
+          "time_at_station" : "11:40:00",
+          "train_no" : "1251"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:50:00",
+          "train_no" : "1253"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "11:56:00",
+          "train_no" : "1255"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:05:00",
+          "train_no" : "1257"
         },
         {
           "color" : "#E30A16",
@@ -2343,7 +2453,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "12:19:00",
+          "time_at_station" : "12:15:30",
           "train_no" : "1513"
         },
         {
@@ -2353,8 +2463,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "12:31:00",
-          "train_no" : "1295"
+          "time_at_station" : "12:21:30",
+          "train_no" : "1259"
         },
         {
           "color" : "#E30A16",
@@ -2363,8 +2473,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "12:40:00",
-          "train_no" : "1299"
+          "time_at_station" : "12:27:30",
+          "train_no" : "1261"
         },
         {
           "color" : "#E30A16",
@@ -2373,8 +2483,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "12:51:00",
-          "train_no" : "1303"
+          "time_at_station" : "12:35:00",
+          "train_no" : "1263"
         },
         {
           "color" : "#E30A16",
@@ -2383,8 +2493,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "12:55:00",
-          "train_no" : "1305"
+          "time_at_station" : "12:47:00",
+          "train_no" : "1267"
         },
         {
           "color" : "#E30A16",
@@ -2393,8 +2503,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "13:06:00",
-          "train_no" : "1309"
+          "time_at_station" : "12:54:30",
+          "train_no" : "1269"
         },
         {
           "color" : "#E30A16",
@@ -2404,27 +2514,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "13:11:00",
-          "train_no" : "1311A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:14:00",
-          "train_no" : "1313"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "13:31:00",
-          "train_no" : "1315A"
+          "train_no" : "1273"
         },
         {
           "color" : "#E30A16",
@@ -2433,8 +2523,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "13:34:00",
-          "train_no" : "1515A"
+          "time_at_station" : "13:16:00",
+          "train_no" : "1515"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:22:00",
+          "train_no" : "1275"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:30:00",
+          "train_no" : "1277"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "13:36:00",
+          "train_no" : "1279"
         },
         {
           "color" : "#E30A16",
@@ -2444,7 +2564,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "13:41:00",
-          "train_no" : "1317A"
+          "train_no" : "1281"
         },
         {
           "color" : "#E30A16",
@@ -2453,8 +2573,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "13:59:00",
-          "train_no" : "1325"
+          "time_at_station" : "13:52:00",
+          "train_no" : "1283"
         },
         {
           "color" : "#E30A16",
@@ -2463,8 +2583,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:14:00",
-          "train_no" : "1329"
+          "time_at_station" : "14:00:00",
+          "train_no" : "1285"
         },
         {
           "color" : "#E30A16",
@@ -2473,8 +2593,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:19:00",
-          "train_no" : "1331"
+          "time_at_station" : "14:05:00",
+          "train_no" : "1287"
         },
         {
           "color" : "#E30A16",
@@ -2483,18 +2603,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:24:00",
-          "train_no" : "1333"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "14:32:00",
-          "train_no" : "1335"
+          "time_at_station" : "14:15:00",
+          "train_no" : "1289"
         },
         {
           "color" : "#E30A16",
@@ -2503,8 +2613,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:39:00",
-          "train_no" : "1337"
+          "time_at_station" : "14:25:00",
+          "train_no" : "1291"
         },
         {
           "color" : "#E30A16",
@@ -2513,7 +2623,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:43:00",
+          "time_at_station" : "14:30:00",
           "train_no" : "1517"
         },
         {
@@ -2523,8 +2633,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:49:00",
-          "train_no" : "1339"
+          "time_at_station" : "14:35:00",
+          "train_no" : "1293"
         },
         {
           "color" : "#E30A16",
@@ -2533,8 +2643,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "14:58:00",
-          "train_no" : "1343"
+          "time_at_station" : "14:40:00",
+          "train_no" : "1295"
         },
         {
           "color" : "#E30A16",
@@ -2543,28 +2653,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "15:02:00",
-          "train_no" : "1345"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:05:00",
-          "train_no" : "1347"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:16:00",
-          "train_no" : "1349"
+          "time_at_station" : "14:45:00",
+          "train_no" : "1297"
         },
         {
           "color" : "#E30A16",
@@ -2573,8 +2663,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "15:23:00",
-          "train_no" : "1351"
+          "time_at_station" : "14:54:30",
+          "train_no" : "1299"
         },
         {
           "color" : "#E30A16",
@@ -2583,18 +2673,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "15:27:00",
-          "train_no" : "1353"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "15:36:00",
-          "train_no" : "1355"
+          "time_at_station" : "15:00:00",
+          "train_no" : "1301"
         },
         {
           "color" : "#E30A16",
@@ -2603,8 +2683,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "15:44:00",
-          "train_no" : "1357"
+          "time_at_station" : "15:09:00",
+          "train_no" : "1303"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:20:00",
+          "train_no" : "1305"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "15:25:00",
+          "train_no" : "1307"
         },
         {
           "color" : "#E30A16",
@@ -2613,7 +2713,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "15:48:00",
+          "time_at_station" : "15:31:00",
           "train_no" : "1519"
         },
         {
@@ -2623,8 +2723,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "15:55:00",
-          "train_no" : "1359"
+          "time_at_station" : "15:40:00",
+          "train_no" : "1309"
         },
         {
           "color" : "#E30A16",
@@ -2633,68 +2733,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "16:01:00",
-          "train_no" : "1361"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:11:00",
-          "train_no" : "1363"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:16:00",
-          "train_no" : "1365"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:27:00",
-          "train_no" : "1367"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:31:00",
-          "train_no" : "1369"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:36:00",
-          "train_no" : "1371"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "16:45:00",
-          "train_no" : "1373"
+          "time_at_station" : "15:45:00",
+          "train_no" : "1311"
         },
         {
           "color" : "#E30A16",
@@ -2703,8 +2743,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "16:52:00",
-          "train_no" : "1377F"
+          "time_at_station" : "15:52:00",
+          "train_no" : "1313"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:00:00",
+          "train_no" : "1315"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:05:00",
+          "train_no" : "1317"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:19:00",
+          "train_no" : "1319"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "16:24:00",
+          "train_no" : "1321"
         },
         {
           "color" : "#E30A16",
@@ -2713,7 +2793,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:00:00",
+          "time_at_station" : "16:31:00",
           "train_no" : "1521"
         },
         {
@@ -2723,8 +2803,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:08:00",
-          "train_no" : "1379"
+          "time_at_station" : "16:36:00",
+          "train_no" : "1323"
         },
         {
           "color" : "#E30A16",
@@ -2733,8 +2813,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:12:00",
-          "train_no" : "1381"
+          "time_at_station" : "16:43:00",
+          "train_no" : "1461A"
         },
         {
           "color" : "#E30A16",
@@ -2743,8 +2823,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:18:00",
-          "train_no" : "1383"
+          "time_at_station" : "16:49:00",
+          "train_no" : "1325"
         },
         {
           "color" : "#E30A16",
@@ -2753,8 +2833,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:23:00",
-          "train_no" : "1385"
+          "time_at_station" : "16:56:00",
+          "train_no" : "1327"
         },
         {
           "color" : "#E30A16",
@@ -2763,8 +2843,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:33:00",
-          "train_no" : "1387"
+          "time_at_station" : "17:00:30",
+          "train_no" : "1329"
         },
         {
           "color" : "#E30A16",
@@ -2773,8 +2853,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:38:00",
-          "train_no" : "1389"
+          "time_at_station" : "17:05:30",
+          "train_no" : "1331"
         },
         {
           "color" : "#E30A16",
@@ -2783,8 +2863,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:42:00",
-          "train_no" : "1391A"
+          "time_at_station" : "17:16:30",
+          "train_no" : "1333"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:22:00",
+          "train_no" : "1335"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:31:00",
+          "train_no" : "1337"
         },
         {
           "color" : "#E30A16",
@@ -2793,7 +2893,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:52:00",
+          "time_at_station" : "17:38:00",
           "train_no" : "1523"
         },
         {
@@ -2803,8 +2903,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "17:58:00",
-          "train_no" : "1393"
+          "time_at_station" : "17:42:00",
+          "train_no" : "1339"
         },
         {
           "color" : "#E30A16",
@@ -2813,8 +2913,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "18:07:00",
-          "train_no" : "1397A"
+          "time_at_station" : "17:53:00",
+          "train_no" : "1341"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "17:59:00",
+          "train_no" : "1343"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:05:00",
+          "train_no" : "1345"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:12:00",
+          "train_no" : "1347"
         },
         {
           "color" : "#E30A16",
@@ -2824,7 +2954,17 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
           "time_at_station" : "18:17:00",
-          "train_no" : "1399"
+          "train_no" : "1349"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "TEBET",
+          "time_at_station" : "18:23:00",
+          "train_no" : "1351F"
         },
         {
           "color" : "#E30A16",
@@ -2833,8 +2973,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "18:22:00",
-          "train_no" : "1401"
+          "time_at_station" : "18:34:00",
+          "train_no" : "1353"
         },
         {
           "color" : "#E30A16",
@@ -2843,38 +2983,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "18:39:00",
-          "train_no" : "1405"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:43:00",
-          "train_no" : "1407"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:52:00",
-          "train_no" : "1409"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "18:57:00",
-          "train_no" : "1411"
+          "time_at_station" : "18:40:00",
+          "train_no" : "1355"
         },
         {
           "color" : "#E30A16",
@@ -2883,7 +2993,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:01:00",
+          "time_at_station" : "18:47:00",
           "train_no" : "1525"
         },
         {
@@ -2893,8 +3003,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:12:00",
-          "train_no" : "1413"
+          "time_at_station" : "18:52:00",
+          "train_no" : "1357"
         },
         {
           "color" : "#E30A16",
@@ -2903,8 +3013,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:18:00",
-          "train_no" : "1415"
+          "time_at_station" : "18:56:00",
+          "train_no" : "1359"
         },
         {
           "color" : "#E30A16",
@@ -2913,8 +3023,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:28:00",
-          "train_no" : "1419"
+          "time_at_station" : "19:02:00",
+          "train_no" : "1361"
         },
         {
           "color" : "#E30A16",
@@ -2923,8 +3033,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:40:00",
-          "train_no" : "1421"
+          "time_at_station" : "19:08:00",
+          "train_no" : "1363"
         },
         {
           "color" : "#E30A16",
@@ -2933,8 +3043,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:48:00",
-          "train_no" : "1423"
+          "time_at_station" : "19:17:30",
+          "train_no" : "1365"
         },
         {
           "color" : "#E30A16",
@@ -2943,8 +3053,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "19:53:00",
-          "train_no" : "1425"
+          "time_at_station" : "19:22:30",
+          "train_no" : "1367"
         },
         {
           "color" : "#E30A16",
@@ -2953,8 +3063,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:05:00",
-          "train_no" : "1429F"
+          "time_at_station" : "19:34:00",
+          "train_no" : "1371"
         },
         {
           "color" : "#E30A16",
@@ -2963,7 +3073,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:13:00",
+          "time_at_station" : "19:39:00",
           "train_no" : "1527"
         },
         {
@@ -2973,8 +3083,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:19:00",
-          "train_no" : "1431"
+          "time_at_station" : "19:46:00",
+          "train_no" : "1373"
         },
         {
           "color" : "#E30A16",
@@ -2983,8 +3093,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:24:00",
-          "train_no" : "1433"
+          "time_at_station" : "19:58:00",
+          "train_no" : "1377"
         },
         {
           "color" : "#E30A16",
@@ -2993,8 +3103,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:30:00",
-          "train_no" : "1435"
+          "time_at_station" : "20:03:00",
+          "train_no" : "1379"
         },
         {
           "color" : "#E30A16",
@@ -3003,8 +3113,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:45:00",
-          "train_no" : "1437"
+          "time_at_station" : "20:13:00",
+          "train_no" : "1383"
         },
         {
           "color" : "#E30A16",
@@ -3013,8 +3123,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "20:53:00",
-          "train_no" : "1439"
+          "time_at_station" : "20:20:00",
+          "train_no" : "1385"
         },
         {
           "color" : "#E30A16",
@@ -3023,8 +3133,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "21:03:00",
-          "train_no" : "1443"
+          "time_at_station" : "20:33:00",
+          "train_no" : "1387"
         },
         {
           "color" : "#E30A16",
@@ -3033,7 +3143,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "21:24:00",
+          "time_at_station" : "20:38:00",
           "train_no" : "1529"
         },
         {
@@ -3043,8 +3153,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "21:30:00",
-          "train_no" : "1447"
+          "time_at_station" : "20:51:30",
+          "train_no" : "1393"
         },
         {
           "color" : "#E30A16",
@@ -3053,8 +3163,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "21:34:00",
-          "train_no" : "1449"
+          "time_at_station" : "21:05:00",
+          "train_no" : "1395"
         },
         {
           "color" : "#E30A16",
@@ -3063,8 +3173,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "21:41:00",
-          "train_no" : "1451"
+          "time_at_station" : "21:10:00",
+          "train_no" : "1397"
         },
         {
           "color" : "#E30A16",
@@ -3073,8 +3183,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "22:03:00",
-          "train_no" : "1455"
+          "time_at_station" : "21:15:00",
+          "train_no" : "1399"
         },
         {
           "color" : "#E30A16",
@@ -3083,8 +3193,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "22:11:00",
-          "train_no" : "1457A"
+          "time_at_station" : "21:20:00",
+          "train_no" : "1401"
         },
         {
           "color" : "#E30A16",
@@ -3093,18 +3203,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "22:20:00",
-          "train_no" : "1459A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "TEBET",
-          "time_at_station" : "22:29:00",
-          "train_no" : "1461A"
+          "time_at_station" : "21:32:00",
+          "train_no" : "1403"
         },
         {
           "color" : "#E30A16",
@@ -3113,7 +3213,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "22:52:00",
+          "time_at_station" : "21:42:00",
           "train_no" : "1531"
         },
         {
@@ -3123,8 +3223,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "22:59:00",
-          "train_no" : "1465"
+          "time_at_station" : "21:52:00",
+          "train_no" : "1409"
         },
         {
           "color" : "#E30A16",
@@ -3133,154 +3233,88 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "23:16:00",
-          "train_no" : "1467"
-        }
-      ]
-    },
-    {
-      "dest_station" : "DP",
-      "dest_station_name" : "DEPOK",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "TEBET",
-          "time_at_station" : "07:16:00",
-          "train_no" : "1174"
+          "time_at_station" : "22:00:00",
+          "train_no" : "1411"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "07:49:30",
-          "train_no" : "1184"
+          "time_at_station" : "22:10:00",
+          "train_no" : "1415"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:15:00",
-          "train_no" : "1192F"
+          "time_at_station" : "22:24:00",
+          "train_no" : "1421"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "08:28:30",
-          "train_no" : "1196F"
+          "time_at_station" : "22:34:30",
+          "train_no" : "1423"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:16:30",
-          "train_no" : "1208F"
+          "time_at_station" : "22:48:00",
+          "train_no" : "1427"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "09:53:30",
-          "train_no" : "1220F"
+          "time_at_station" : "22:54:00",
+          "train_no" : "1533"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:05:30",
-          "train_no" : "1224"
+          "time_at_station" : "23:04:00",
+          "train_no" : "1431"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:14:30",
-          "train_no" : "1228"
+          "time_at_station" : "23:13:00",
+          "train_no" : "1435"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "TEBET",
-          "time_at_station" : "10:26:30",
-          "train_no" : "1232"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "TEBET",
-          "time_at_station" : "10:54:30",
-          "train_no" : "1240"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "TEBET",
-          "time_at_station" : "19:46:30",
-          "train_no" : "1402"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "TEBET",
-          "time_at_station" : "22:41:30",
-          "train_no" : "1450"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "TEBET",
-          "time_at_station" : "23:06:30",
-          "train_no" : "1456"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "TEBET",
-          "time_at_station" : "23:56:00",
-          "train_no" : "1466"
+          "time_at_station" : "23:41:00",
+          "train_no" : "1443"
         }
       ]
     },
@@ -3295,7 +3329,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "05:39:30",
+          "time_at_station" : "05:54:30",
           "train_no" : "1504"
         },
         {
@@ -3305,7 +3339,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "06:36:30",
+          "time_at_station" : "06:39:30",
           "train_no" : "1506"
         },
         {
@@ -3315,7 +3349,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "08:05:30",
+          "time_at_station" : "07:54:30",
           "train_no" : "1508"
         },
         {
@@ -3325,7 +3359,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "09:09:30",
+          "time_at_station" : "09:03:30",
           "train_no" : "1510"
         },
         {
@@ -3335,7 +3369,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "10:01:30",
+          "time_at_station" : "10:03:30",
           "train_no" : "1512"
         },
         {
@@ -3345,7 +3379,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "11:19:30",
+          "time_at_station" : "11:06:30",
           "train_no" : "1514"
         },
         {
@@ -3355,7 +3389,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "12:25:30",
+          "time_at_station" : "12:14:30",
           "train_no" : "1516"
         },
         {
@@ -3365,7 +3399,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "13:34:30",
+          "time_at_station" : "13:21:30",
           "train_no" : "1518"
         },
         {
@@ -3375,7 +3409,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "14:40:30",
+          "time_at_station" : "14:21:30",
           "train_no" : "1520"
         },
         {
@@ -3385,7 +3419,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "15:45:30",
+          "time_at_station" : "15:30:30",
           "train_no" : "1522"
         },
         {
@@ -3395,7 +3429,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "16:52:30",
+          "time_at_station" : "16:27:30",
           "train_no" : "1524"
         },
         {
@@ -3405,7 +3439,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "18:07:30",
+          "time_at_station" : "17:26:30",
           "train_no" : "1526"
         },
         {
@@ -3415,7 +3449,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "19:18:30",
+          "time_at_station" : "18:31:30",
           "train_no" : "1528"
         },
         {
@@ -3425,11 +3459,157 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "TEBET",
-          "time_at_station" : "20:37:30",
+          "time_at_station" : "19:26:30",
           "train_no" : "1530"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "TEBET",
+          "time_at_station" : "20:26:30",
+          "train_no" : "1532"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "TEBET",
+          "time_at_station" : "21:41:30",
+          "train_no" : "1534"
+        }
+      ]
+    },
+    {
+      "dest_station" : "DP",
+      "dest_station_name" : "DEPOK",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:03:30",
+          "train_no" : "1172"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "08:22:30",
+          "train_no" : "1178"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "09:30:30",
+          "train_no" : "1196"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:15:30",
+          "train_no" : "1208F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:23:30",
+          "train_no" : "1212"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:29:30",
+          "train_no" : "1214"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "10:51:00",
+          "train_no" : "1220"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "12:34:30",
+          "train_no" : "1250"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:17:30",
+          "train_no" : "1400"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:31:30",
+          "train_no" : "1404"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "22:51:30",
+          "train_no" : "1410"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "TEBET",
+          "time_at_station" : "23:53:30",
+          "train_no" : "1430"
         }
       ]
     }
   ],
-  "timestamp" : 1794990209
+  "timestamp" : 1796389533
 }

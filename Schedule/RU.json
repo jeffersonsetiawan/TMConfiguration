@@ -12,7 +12,7 @@
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
           "time_at_station" : "06:07:00",
-          "train_no" : "1620D"
+          "train_no" : "1614"
         },
         {
           "color" : "#16812B",
@@ -21,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:30:00",
-          "train_no" : "1624D"
+          "time_at_station" : "06:33:00",
+          "train_no" : "1618"
         },
         {
           "color" : "#16812B",
@@ -31,8 +31,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:31:00",
-          "train_no" : "1636D"
+          "time_at_station" : "07:33:00",
+          "train_no" : "1630"
         },
         {
           "color" : "#16812B",
@@ -41,8 +41,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:12:00",
-          "train_no" : "1644D"
+          "time_at_station" : "08:13:00",
+          "train_no" : "1638"
         },
         {
           "color" : "#16812B",
@@ -51,8 +51,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:52:00",
-          "train_no" : "1652D"
+          "time_at_station" : "08:54:00",
+          "train_no" : "1646"
         },
         {
           "color" : "#16812B",
@@ -61,8 +61,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:30:00",
-          "train_no" : "1660D"
+          "time_at_station" : "09:40:00",
+          "train_no" : "1654"
         },
         {
           "color" : "#16812B",
@@ -71,8 +71,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:13:00",
-          "train_no" : "1668D"
+          "time_at_station" : "10:20:00",
+          "train_no" : "1662"
         },
         {
           "color" : "#16812B",
@@ -81,8 +81,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:12:00",
-          "train_no" : "1746D"
+          "time_at_station" : "17:03:00",
+          "train_no" : "1730"
         },
         {
           "color" : "#16812B",
@@ -91,8 +91,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:52:00",
-          "train_no" : "1754D"
+          "time_at_station" : "17:43:00",
+          "train_no" : "1738"
         },
         {
           "color" : "#16812B",
@@ -101,8 +101,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:31:00",
-          "train_no" : "1762D"
+          "time_at_station" : "18:23:00",
+          "train_no" : "1746"
         },
         {
           "color" : "#16812B",
@@ -111,8 +111,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:52:00",
-          "train_no" : "1776D"
+          "time_at_station" : "19:50:00",
+          "train_no" : "1762"
         },
         {
           "color" : "#16812B",
@@ -121,8 +121,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:12:00",
-          "train_no" : "1780D"
+          "time_at_station" : "20:10:00",
+          "train_no" : "1766"
         },
         {
           "color" : "#16812B",
@@ -132,1239 +132,7 @@
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "RAWA BUNTU",
           "time_at_station" : "20:32:00",
-          "train_no" : "1784D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "PRP",
-      "dest_station_name" : "PARUNGPANJANG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "00:26:00",
-          "train_no" : "1820D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:10:00",
-          "train_no" : "1632D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:50:00",
-          "train_no" : "1640D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:32:00",
-          "train_no" : "1648D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:11:00",
-          "train_no" : "1656D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:54:00",
-          "train_no" : "1664D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:34:00",
-          "train_no" : "1672D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:34:00",
-          "train_no" : "1684D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:12:00",
-          "train_no" : "1692D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:39:00",
-          "train_no" : "1696D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:01:00",
-          "train_no" : "1700D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:36:00",
-          "train_no" : "1706D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:16:00",
-          "train_no" : "1714D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:51:00",
-          "train_no" : "1720D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:26:00",
-          "train_no" : "1726D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:51:00",
-          "train_no" : "1730D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:31:00",
-          "train_no" : "1738D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:52:00",
-          "train_no" : "1742D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:32:00",
-          "train_no" : "1750D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:12:00",
-          "train_no" : "1758D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:51:00",
-          "train_no" : "1766D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:12:00",
-          "train_no" : "7100D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:31:00",
-          "train_no" : "1772D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:11:00",
-          "train_no" : "1788D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:35:00",
-          "train_no" : "1796D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:57:00",
-          "train_no" : "1806D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "THB",
-      "dest_station_name" : "TANAHABANG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "04:06:00",
-          "train_no" : "1613D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "04:27:30",
-          "train_no" : "1615"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "04:42:00",
-          "train_no" : "1617D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "04:53:00",
-          "train_no" : "1619D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:05:00",
-          "train_no" : "1621D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:15:00",
-          "train_no" : "1623B"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:24:00",
-          "train_no" : "1625D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:34:00",
-          "train_no" : "1627D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:44:00",
-          "train_no" : "1629D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:54:00",
-          "train_no" : "1631D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:04:00",
-          "train_no" : "1633D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:13:30",
-          "train_no" : "1635B"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:23:00",
-          "train_no" : "1637D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:34:00",
-          "train_no" : "1639D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:47:00",
-          "train_no" : "1641D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:56:00",
-          "train_no" : "1643D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:05:00",
-          "train_no" : "1645D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:17:30",
-          "train_no" : "1647D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:27:00",
-          "train_no" : "1649D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:36:00",
-          "train_no" : "1651D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:46:00",
-          "train_no" : "1653D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:56:00",
-          "train_no" : "1655D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:07:00",
-          "train_no" : "1657D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:17:00",
-          "train_no" : "1659D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:27:00",
-          "train_no" : "1661D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:39:00",
-          "train_no" : "1663D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:48:00",
-          "train_no" : "1665D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:57:00",
-          "train_no" : "1667D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:08:00",
-          "train_no" : "1669D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:18:00",
-          "train_no" : "1671D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:27:00",
-          "train_no" : "1673D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:39:00",
-          "train_no" : "1675D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:49:00",
-          "train_no" : "1677D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:12:00",
-          "train_no" : "1681D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:21:00",
-          "train_no" : "1683D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:34:00",
-          "train_no" : "1685D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:45:00",
-          "train_no" : "1689D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:57:00",
-          "train_no" : "1691D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:11:00",
-          "train_no" : "1693D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:22:00",
-          "train_no" : "1695D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:33:00",
-          "train_no" : "1701D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:46:00",
-          "train_no" : "1699D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:06:00",
-          "train_no" : "1703D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:19:00",
-          "train_no" : "1705D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:35:00",
-          "train_no" : "1707D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:46:00",
-          "train_no" : "1711D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:57:00",
-          "train_no" : "1713D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:07:00",
-          "train_no" : "1715D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:27:00",
-          "train_no" : "1717D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:36:00",
-          "train_no" : "1719D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:47:00",
-          "train_no" : "1721D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:56:00",
-          "train_no" : "1723D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:16:00",
-          "train_no" : "1725D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:36:00",
-          "train_no" : "1729D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:48:00",
-          "train_no" : "1731D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:04:00",
-          "train_no" : "1733D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:16:00",
-          "train_no" : "1737D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:27:00",
-          "train_no" : "1739D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:37:00",
-          "train_no" : "1741D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:46:30",
-          "train_no" : "1743D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:56:00",
-          "train_no" : "1745D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:05:00",
-          "train_no" : "1747D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:14:00",
-          "train_no" : "1749D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:24:00",
-          "train_no" : "1751D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:35:00",
-          "train_no" : "1753D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:45:00",
-          "train_no" : "1755D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:55:00",
-          "train_no" : "1757D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1759D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:15:00",
-          "train_no" : "1761D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:25:00",
-          "train_no" : "1763D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:37:00",
-          "train_no" : "1765D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:50:00",
-          "train_no" : "1767D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:01:00",
-          "train_no" : "1769D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:11:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:21:00",
-          "train_no" : "1773D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:34:00",
-          "train_no" : "1775D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:44:00",
-          "train_no" : "1777D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:54:00",
-          "train_no" : "1779D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:04:00",
-          "train_no" : "1781D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:14:00",
-          "train_no" : "1783D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:24:00",
-          "train_no" : "1785D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:37:00",
-          "train_no" : "1787D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:46:00",
-          "train_no" : "1789D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:56:00",
-          "train_no" : "1791D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:18:00",
-          "train_no" : "1793D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:27:00",
-          "train_no" : "1795D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:36:00",
-          "train_no" : "1797D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:47:00",
-          "train_no" : "1799D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:57:00",
-          "train_no" : "7101D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:10:00",
-          "train_no" : "1801D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:20:00",
-          "train_no" : "1803D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:33:00",
-          "train_no" : "1805D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:54:00",
-          "train_no" : "1809D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:17:00",
-          "train_no" : "1813D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:28:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "23:12:00",
-          "train_no" : "1819D"
+          "train_no" : "1770"
         }
       ]
     },
@@ -1379,8 +147,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:22:00",
-          "train_no" : "1614D"
+          "time_at_station" : "00:03:00",
+          "train_no" : "1804"
         },
         {
           "color" : "#16812B",
@@ -1389,8 +157,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:44:00",
-          "train_no" : "1616D"
+          "time_at_station" : "05:21:00",
+          "train_no" : "1608"
         },
         {
           "color" : "#16812B",
@@ -1399,8 +167,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "05:57:00",
-          "train_no" : "1618D"
+          "time_at_station" : "05:43:00",
+          "train_no" : "1610"
         },
         {
           "color" : "#16812B",
@@ -1409,8 +177,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:20:00",
-          "train_no" : "1622D"
+          "time_at_station" : "05:56:00",
+          "train_no" : "1612"
         },
         {
           "color" : "#16812B",
@@ -1419,8 +187,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:40:00",
-          "train_no" : "1626D"
+          "time_at_station" : "06:23:00",
+          "train_no" : "1616"
         },
         {
           "color" : "#16812B",
@@ -1429,8 +197,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:00:00",
-          "train_no" : "1630D"
+          "time_at_station" : "06:43:00",
+          "train_no" : "1620"
         },
         {
           "color" : "#16812B",
@@ -1439,8 +207,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:21:00",
-          "train_no" : "1634D"
+          "time_at_station" : "07:03:00",
+          "train_no" : "1624"
         },
         {
           "color" : "#16812B",
@@ -1449,8 +217,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "07:41:00",
-          "train_no" : "1638D"
+          "time_at_station" : "07:23:00",
+          "train_no" : "1628"
         },
         {
           "color" : "#16812B",
@@ -1459,8 +227,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:01:00",
-          "train_no" : "1642D"
+          "time_at_station" : "07:43:00",
+          "train_no" : "1632"
         },
         {
           "color" : "#16812B",
@@ -1469,8 +237,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:22:00",
-          "train_no" : "1646D"
+          "time_at_station" : "08:03:00",
+          "train_no" : "1636"
         },
         {
           "color" : "#16812B",
@@ -1479,8 +247,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "08:42:00",
-          "train_no" : "1650D"
+          "time_at_station" : "08:24:00",
+          "train_no" : "1640"
         },
         {
           "color" : "#16812B",
@@ -1489,8 +257,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:02:00",
-          "train_no" : "1654D"
+          "time_at_station" : "08:44:00",
+          "train_no" : "1644"
         },
         {
           "color" : "#16812B",
@@ -1499,8 +267,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:21:00",
-          "train_no" : "1658D"
+          "time_at_station" : "09:08:00",
+          "train_no" : "1648"
         },
         {
           "color" : "#16812B",
@@ -1509,8 +277,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "09:43:00",
-          "train_no" : "1662D"
+          "time_at_station" : "09:30:00",
+          "train_no" : "1652"
         },
         {
           "color" : "#16812B",
@@ -1519,8 +287,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:03:00",
-          "train_no" : "1666D"
+          "time_at_station" : "09:50:00",
+          "train_no" : "1656"
         },
         {
           "color" : "#16812B",
@@ -1529,8 +297,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:24:00",
-          "train_no" : "1670D"
+          "time_at_station" : "10:10:00",
+          "train_no" : "1660"
         },
         {
           "color" : "#16812B",
@@ -1539,8 +307,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "10:44:00",
-          "train_no" : "1674D"
+          "time_at_station" : "10:30:00",
+          "train_no" : "1664"
         },
         {
           "color" : "#16812B",
@@ -1549,8 +317,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:05:00",
-          "train_no" : "1678D"
+          "time_at_station" : "10:50:00",
+          "train_no" : "1668"
         },
         {
           "color" : "#16812B",
@@ -1559,8 +327,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:25:00",
-          "train_no" : "1682D"
+          "time_at_station" : "11:10:00",
+          "train_no" : "1672"
         },
         {
           "color" : "#16812B",
@@ -1569,8 +337,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "11:50:00",
-          "train_no" : "1686D"
+          "time_at_station" : "11:32:00",
+          "train_no" : "1676"
         },
         {
           "color" : "#16812B",
@@ -1579,8 +347,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "12:02:00",
-          "train_no" : "1690D"
+          "time_at_station" : "11:52:00",
+          "train_no" : "1680"
         },
         {
           "color" : "#16812B",
@@ -1588,339 +356,615 @@
           "dest_station_name" : "RANGKASBITUNG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "12:10:00",
+          "train_no" : "1682"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "12:36:00",
+          "train_no" : "1686"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:00:00",
+          "train_no" : "1690"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:25:00",
+          "train_no" : "1694"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:52:00",
+          "train_no" : "1698"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:16:00",
+          "train_no" : "1700"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:29:00",
+          "train_no" : "1702"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:52:00",
+          "train_no" : "1706"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:12:00",
+          "train_no" : "1710"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:33:00",
+          "train_no" : "1714"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:46:00",
+          "train_no" : "1716"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:09:00",
+          "train_no" : "1720"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:33:00",
+          "train_no" : "1724"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:53:00",
+          "train_no" : "1728"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:13:00",
+          "train_no" : "1732"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:33:00",
+          "train_no" : "1736"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:53:00",
+          "train_no" : "1740"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:14:00",
+          "train_no" : "1744"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:33:00",
+          "train_no" : "1748"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:53:00",
+          "train_no" : "1752"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:20:00",
+          "train_no" : "1756"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:40:00",
+          "train_no" : "1760"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:00:00",
+          "train_no" : "1764"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:22:00",
+          "train_no" : "1768"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:43:00",
+          "train_no" : "1772"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:56:00",
+          "train_no" : "1774"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:16:00",
+          "train_no" : "1778"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:43:00",
+          "train_no" : "1782"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:58:00",
+          "train_no" : "1784"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "22:14:00",
+          "train_no" : "1786"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "22:43:00",
+          "train_no" : "1792"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "22:57:00",
+          "train_no" : "1794"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "23:32:00",
+          "train_no" : "1798"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "23:43:00",
+          "train_no" : "1800"
+        }
+      ]
+    },
+    {
+      "dest_station" : "PRP",
+      "dest_station_name" : "PARUNGPANJANG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "00:29:00",
+          "train_no" : "1806"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:13:00",
+          "train_no" : "1626F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:53:00",
+          "train_no" : "1634F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:34:00",
+          "train_no" : "1642F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:20:00",
+          "train_no" : "1650"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "10:00:00",
+          "train_no" : "1658F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "10:40:00",
+          "train_no" : "1666"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "11:42:00",
+          "train_no" : "1678"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
           "time_at_station" : "12:26:00",
-          "train_no" : "1694D"
+          "train_no" : "1684"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
           "time_at_station" : "12:50:00",
-          "train_no" : "1702D"
+          "train_no" : "1688"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:22:00",
-          "train_no" : "1704D"
+          "time_at_station" : "13:10:00",
+          "train_no" : "1692"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "13:49:00",
-          "train_no" : "1708D"
+          "time_at_station" : "13:42:00",
+          "train_no" : "1696"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:03:00",
-          "train_no" : "1712D"
+          "time_at_station" : "14:39:00",
+          "train_no" : "1704"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:26:00",
-          "train_no" : "1716D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "14:41:00",
-          "train_no" : "1718D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
           "time_at_station" : "15:02:00",
-          "train_no" : "1722D"
+          "train_no" : "1708"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:16:00",
-          "train_no" : "1724D"
+          "time_at_station" : "15:23:00",
+          "train_no" : "1712"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "15:39:00",
-          "train_no" : "1728D"
+          "time_at_station" : "15:56:00",
+          "train_no" : "1718"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:05:00",
-          "train_no" : "1732D"
+          "time_at_station" : "16:22:00",
+          "train_no" : "1722"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:18:00",
-          "train_no" : "1736D"
+          "time_at_station" : "16:43:00",
+          "train_no" : "1726"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "16:42:00",
-          "train_no" : "1740D"
+          "time_at_station" : "17:23:00",
+          "train_no" : "1734"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:02:00",
-          "train_no" : "1744D"
+          "time_at_station" : "18:03:00",
+          "train_no" : "1742"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:22:00",
-          "train_no" : "1748D"
+          "time_at_station" : "18:43:00",
+          "train_no" : "1750"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "17:42:00",
-          "train_no" : "1752D"
+          "time_at_station" : "19:03:00",
+          "train_no" : "1754"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:02:00",
-          "train_no" : "1756D"
+          "time_at_station" : "19:30:00",
+          "train_no" : "1758"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:21:00",
-          "train_no" : "1760D"
+          "time_at_station" : "21:06:00",
+          "train_no" : "1776"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "18:42:00",
-          "train_no" : "1764D"
+          "time_at_station" : "21:28:00",
+          "train_no" : "1780"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:01:00",
-          "train_no" : "1768D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:23:00",
-          "train_no" : "1770D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "19:42:00",
-          "train_no" : "1774D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:02:00",
-          "train_no" : "1778D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:21:00",
-          "train_no" : "1782D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:44:00",
-          "train_no" : "1786D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "20:57:00",
-          "train_no" : "1790D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:24:00",
-          "train_no" : "1792D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "21:46:00",
-          "train_no" : "1794D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:12:00",
-          "train_no" : "1798D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:30:00",
-          "train_no" : "1802D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:41:00",
-          "train_no" : "1804D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
           "time_at_station" : "23:11:00",
-          "train_no" : "1810D"
+          "train_no" : "1796"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "23:33:00",
-          "train_no" : "1814D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "RAWA BUNTU",
-          "time_at_station" : "23:51:00",
-          "train_no" : "1816D"
+          "time_at_station" : "23:52:00",
+          "train_no" : "1802"
         }
       ]
     },
@@ -1935,8 +979,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-SERPONG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "06:50:00",
-          "train_no" : "1628D"
+          "time_at_station" : "06:52:30",
+          "train_no" : "1622F"
         },
         {
           "color" : "#93ca3e",
@@ -1945,11 +989,987 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-SERPONG",
           "station_name" : "RAWA BUNTU",
-          "time_at_station" : "22:01:00",
-          "train_no" : "1800A"
+          "time_at_station" : "22:28:00",
+          "train_no" : "1788"
+        }
+      ]
+    },
+    {
+      "dest_station" : "THB",
+      "dest_station_name" : "TANAHABANG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "04:05:00",
+          "train_no" : "1607"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "04:24:00",
+          "train_no" : "1609"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "04:38:00",
+          "train_no" : "1611"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "04:50:00",
+          "train_no" : "1613"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "05:06:00",
+          "train_no" : "1615"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "05:16:00",
+          "train_no" : "1617"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "05:26:00",
+          "train_no" : "1619"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "05:36:00",
+          "train_no" : "1621F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "05:46:00",
+          "train_no" : "1623"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "05:56:00",
+          "train_no" : "1625F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "06:06:00",
+          "train_no" : "1627"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "06:15:00",
+          "train_no" : "1629"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "06:26:00",
+          "train_no" : "1631"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "06:36:00",
+          "train_no" : "1633F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "06:46:00",
+          "train_no" : "1635"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "06:56:00",
+          "train_no" : "1637"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:06:00",
+          "train_no" : "1639"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:15:00",
+          "train_no" : "1641F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:26:00",
+          "train_no" : "1643"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:38:00",
+          "train_no" : "1645"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "07:52:00",
+          "train_no" : "1647"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:03:00",
+          "train_no" : "1649"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:13:00",
+          "train_no" : "1651"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:23:00",
+          "train_no" : "1653"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:33:00",
+          "train_no" : "1655"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:43:00",
+          "train_no" : "1657F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "08:53:00",
+          "train_no" : "1659"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:03:00",
+          "train_no" : "1661"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:13:00",
+          "train_no" : "1663"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:24:00",
+          "train_no" : "1665"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:34:00",
+          "train_no" : "1667"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:44:00",
+          "train_no" : "1669"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "09:54:00",
+          "train_no" : "1671"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "10:16:00",
+          "train_no" : "1675"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "10:26:00",
+          "train_no" : "1677"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "10:36:00",
+          "train_no" : "1679"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "10:54:00",
+          "train_no" : "1681"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "11:10:00",
+          "train_no" : "1683"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "11:20:00",
+          "train_no" : "1685"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "11:34:00",
+          "train_no" : "1687"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "11:44:00",
+          "train_no" : "1689"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "11:54:00",
+          "train_no" : "1691"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "12:09:00",
+          "train_no" : "1693"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "12:26:00",
+          "train_no" : "1695"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "12:36:00",
+          "train_no" : "1697"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "12:56:00",
+          "train_no" : "1699"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:12:00",
+          "train_no" : "1701"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:22:00",
+          "train_no" : "1703"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:35:00",
+          "train_no" : "1705"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:46:00",
+          "train_no" : "1707"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "13:56:00",
+          "train_no" : "1709"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:06:00",
+          "train_no" : "1713"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:22:00",
+          "train_no" : "1715"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:39:00",
+          "train_no" : "1717"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "14:50:00",
+          "train_no" : "1719"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:02:00",
+          "train_no" : "1721"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:15:00",
+          "train_no" : "1723"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:25:00",
+          "train_no" : "1725"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:35:00",
+          "train_no" : "1727"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:44:00",
+          "train_no" : "1729"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "15:53:00",
+          "train_no" : "1731"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:04:00",
+          "train_no" : "1733"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:14:00",
+          "train_no" : "1735"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:24:00",
+          "train_no" : "1737"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:36:00",
+          "train_no" : "1739"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:46:00",
+          "train_no" : "1741"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "16:56:00",
+          "train_no" : "1743"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:06:00",
+          "train_no" : "1745"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:16:00",
+          "train_no" : "1747"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:26:00",
+          "train_no" : "1749"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:36:00",
+          "train_no" : "1751"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "17:46:00",
+          "train_no" : "1753"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:04:00",
+          "train_no" : "1755"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:12:30",
+          "train_no" : "1757"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:24:00",
+          "train_no" : "1759"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:34:00",
+          "train_no" : "1761"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:42:30",
+          "train_no" : "1763"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "18:54:00",
+          "train_no" : "1765"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:04:00",
+          "train_no" : "1767"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:14:00",
+          "train_no" : "1769"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:24:00",
+          "train_no" : "1771"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:34:00",
+          "train_no" : "1773"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:44:00",
+          "train_no" : "1775"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "19:54:00",
+          "train_no" : "1777"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:04:00",
+          "train_no" : "1779"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:14:00",
+          "train_no" : "1781"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:25:00",
+          "train_no" : "1783"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:35:00",
+          "train_no" : "1785"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "20:46:00",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:06:00",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:24:00",
+          "train_no" : "1791"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:34:00",
+          "train_no" : "1793"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "21:50:00",
+          "train_no" : "1795"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "22:10:00",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "22:20:00",
+          "train_no" : "1801"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "22:34:00",
+          "train_no" : "1803"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "RAWA BUNTU",
+          "time_at_station" : "23:09:00",
+          "train_no" : "1805"
         }
       ]
     }
   ],
-  "timestamp" : 1794990206
+  "timestamp" : 1796389523
 }

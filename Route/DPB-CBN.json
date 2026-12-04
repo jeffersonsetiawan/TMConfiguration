@@ -38,7 +38,7 @@
         "line" : 21,
         "station_id" : "PDRG",
         "station_name" : "Pondok Rajeg",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -48,7 +48,7 @@
         "line" : 21,
         "station_id" : "CBN",
         "station_name" : "Cibinong",
-        "time" : 9,
+        "time" : 6,
         "transit" : false
       }
     ]

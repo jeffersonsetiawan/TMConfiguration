@@ -11,8 +11,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "00:08:30",
-          "train_no" : "6085A"
+          "time_at_station" : "00:14:30",
+          "train_no" : "6093"
         },
         {
           "color" : "#0084D8",
@@ -21,600 +21,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "21:16:00",
-          "train_no" : "6075"
+          "time_at_station" : "21:38:30",
+          "train_no" : "6089"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "JAKK",
           "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-JAKARTAKOTA",
+          "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "23:09:30",
-          "train_no" : "6083"
-        }
-      ]
-    },
-    {
-      "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "04:41:30",
-          "train_no" : "5500A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "05:49:30",
-          "train_no" : "5504"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "07:00:00",
-          "train_no" : "5510A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "07:45:00",
-          "train_no" : "5514B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "09:04:00",
-          "train_no" : "5520A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "09:23:00",
-          "train_no" : "5522B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "09:38:00",
-          "train_no" : "5524A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "10:01:00",
-          "train_no" : "5526A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "11:25:00",
-          "train_no" : "5532A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "12:36:00",
-          "train_no" : "5538A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "14:40:00",
-          "train_no" : "5546A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "15:55:00",
-          "train_no" : "5552A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "18:37:00",
-          "train_no" : "5562A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "19:08:00",
-          "train_no" : "5564B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:03:00",
-          "train_no" : "5568B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "21:04:00",
-          "train_no" : "5576A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "21:29:00",
-          "train_no" : "5578B"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KPB",
-      "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "05:28:00",
-          "train_no" : "6001A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "05:53:00",
-          "train_no" : "6003A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "06:26:00",
-          "train_no" : "6005A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "06:53:00",
-          "train_no" : "6007A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "07:22:00",
-          "train_no" : "6009A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "07:42:00",
-          "train_no" : "6011A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "08:22:00",
-          "train_no" : "6013A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "08:41:00",
-          "train_no" : "6015A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "09:22:00",
-          "train_no" : "6017A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "09:55:00",
-          "train_no" : "6019A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "10:20:00",
-          "train_no" : "6021A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "10:53:00",
-          "train_no" : "6023B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "11:16:00",
-          "train_no" : "6025E"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "11:50:00",
-          "train_no" : "6027A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "12:14:00",
-          "train_no" : "6029A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "12:49:00",
-          "train_no" : "6031A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "12:57:00",
-          "train_no" : "6033A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "13:16:00",
-          "train_no" : "6035D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "13:32:00",
-          "train_no" : "6037A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "14:05:00",
-          "train_no" : "6039A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "14:25:00",
-          "train_no" : "6041B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "14:53:00",
-          "train_no" : "6043B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "15:02:00",
-          "train_no" : "6045A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "15:21:00",
-          "train_no" : "6047B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "15:55:00",
-          "train_no" : "6049B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "16:21:00",
-          "train_no" : "6051A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "16:46:00",
-          "train_no" : "6053A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "17:06:00",
-          "train_no" : "6055A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "17:25:00",
-          "train_no" : "6057A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "17:53:00",
-          "train_no" : "6059B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "18:09:00",
-          "train_no" : "6061A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "18:41:00",
-          "train_no" : "6063A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "19:13:00",
-          "train_no" : "6065A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "19:39:30",
-          "train_no" : "6067B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:00:00",
-          "train_no" : "6069A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:28:30",
-          "train_no" : "6071B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:40:00",
-          "train_no" : "6073A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "21:32:00",
-          "train_no" : "6077A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "22:07:00",
-          "train_no" : "6079A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "PONDOK JATI",
-          "time_at_station" : "22:36:00",
-          "train_no" : "6081A"
+          "time_at_station" : "23:16:30",
+          "train_no" : "6091"
         }
       ]
     },
@@ -629,7 +47,7 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "JAKARTAKOTA-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "05:33:30",
+          "time_at_station" : "05:20:30",
           "train_no" : "5502"
         },
         {
@@ -639,8 +57,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "06:11:00",
-          "train_no" : "5506A"
+          "time_at_station" : "06:15:00",
+          "train_no" : "5508"
         },
         {
           "color" : "#0084D8",
@@ -649,8 +67,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "06:29:00",
-          "train_no" : "5508A"
+          "time_at_station" : "06:55:00",
+          "train_no" : "5512"
         },
         {
           "color" : "#0084D8",
@@ -659,8 +77,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "07:25:00",
-          "train_no" : "5512A"
+          "time_at_station" : "07:18:30",
+          "train_no" : "5514"
         },
         {
           "color" : "#0084D8",
@@ -669,8 +87,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "08:06:00",
-          "train_no" : "5516A"
+          "time_at_station" : "07:31:00",
+          "train_no" : "5516"
         },
         {
           "color" : "#0084D8",
@@ -679,8 +97,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "08:29:00",
-          "train_no" : "5518A"
+          "time_at_station" : "07:56:30",
+          "train_no" : "5520"
         },
         {
           "color" : "#0084D8",
@@ -689,8 +107,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "10:26:00",
-          "train_no" : "5528A"
+          "time_at_station" : "08:13:30",
+          "train_no" : "5522"
         },
         {
           "color" : "#0084D8",
@@ -699,8 +117,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "11:01:00",
-          "train_no" : "5530A"
+          "time_at_station" : "08:53:00",
+          "train_no" : "5526"
         },
         {
           "color" : "#0084D8",
@@ -709,8 +127,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "11:41:00",
-          "train_no" : "5534A"
+          "time_at_station" : "09:14:00",
+          "train_no" : "5528"
         },
         {
           "color" : "#0084D8",
@@ -719,8 +137,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "12:01:00",
-          "train_no" : "5536A"
+          "time_at_station" : "09:43:00",
+          "train_no" : "5530"
         },
         {
           "color" : "#0084D8",
@@ -729,8 +147,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "13:03:00",
-          "train_no" : "5540A"
+          "time_at_station" : "10:19:00",
+          "train_no" : "5532"
         },
         {
           "color" : "#0084D8",
@@ -739,8 +157,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "13:28:00",
-          "train_no" : "5542B"
+          "time_at_station" : "10:28:00",
+          "train_no" : "5534"
         },
         {
           "color" : "#0084D8",
@@ -749,8 +167,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "14:01:00",
-          "train_no" : "5544A"
+          "time_at_station" : "11:14:00",
+          "train_no" : "5540"
         },
         {
           "color" : "#0084D8",
@@ -759,8 +177,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "15:08:00",
-          "train_no" : "5548A"
+          "time_at_station" : "11:45:00",
+          "train_no" : "5542"
         },
         {
           "color" : "#0084D8",
@@ -769,8 +187,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "15:34:00",
-          "train_no" : "5550A"
+          "time_at_station" : "12:31:30",
+          "train_no" : "5546"
         },
         {
           "color" : "#0084D8",
@@ -779,8 +197,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "16:24:00",
-          "train_no" : "5554A"
+          "time_at_station" : "12:56:30",
+          "train_no" : "5548"
         },
         {
           "color" : "#0084D8",
@@ -789,8 +207,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "16:57:00",
-          "train_no" : "5556A"
+          "time_at_station" : "13:37:30",
+          "train_no" : "5550"
         },
         {
           "color" : "#0084D8",
@@ -799,8 +217,58 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "17:29:00",
-          "train_no" : "5558A"
+          "time_at_station" : "14:16:30",
+          "train_no" : "5554"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "14:40:00",
+          "train_no" : "5556"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "15:11:00",
+          "train_no" : "5558"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "16:23:00",
+          "train_no" : "5564"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "16:56:00",
+          "train_no" : "5566"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "17:13:00",
+          "train_no" : "5568"
         },
         {
           "color" : "#0084D8",
@@ -810,7 +278,7 @@
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
           "time_at_station" : "18:05:00",
-          "train_no" : "5560A"
+          "train_no" : "5572"
         },
         {
           "color" : "#0084D8",
@@ -819,8 +287,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "19:40:00",
-          "train_no" : "5566B"
+          "time_at_station" : "19:08:00",
+          "train_no" : "5576"
         },
         {
           "color" : "#0084D8",
@@ -829,8 +297,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:24:00",
-          "train_no" : "5570A"
+          "time_at_station" : "19:23:00",
+          "train_no" : "5578"
         },
         {
           "color" : "#0084D8",
@@ -839,8 +307,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:39:00",
-          "train_no" : "5572A"
+          "time_at_station" : "19:38:00",
+          "train_no" : "5580"
         },
         {
           "color" : "#0084D8",
@@ -849,8 +317,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "20:54:00",
-          "train_no" : "5574A"
+          "time_at_station" : "20:04:30",
+          "train_no" : "5582"
         },
         {
           "color" : "#0084D8",
@@ -859,8 +327,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "22:05:00",
-          "train_no" : "5580A"
+          "time_at_station" : "20:26:00",
+          "train_no" : "5584"
         },
         {
           "color" : "#0084D8",
@@ -869,8 +337,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "22:34:00",
-          "train_no" : "5582A"
+          "time_at_station" : "20:42:00",
+          "train_no" : "5586"
         },
         {
           "color" : "#0084D8",
@@ -879,11 +347,633 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "PONDOK JATI",
-          "time_at_station" : "22:59:00",
-          "train_no" : "5584A"
+          "time_at_station" : "22:32:00",
+          "train_no" : "5594"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KPB",
+      "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "05:32:30",
+          "train_no" : "6001"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "05:47:30",
+          "train_no" : "6003"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "06:02:30",
+          "train_no" : "6005"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "06:09:30",
+          "train_no" : "6007"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "06:29:30",
+          "train_no" : "6009"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "06:57:30",
+          "train_no" : "6011"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "07:36:30",
+          "train_no" : "6013"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "07:58:30",
+          "train_no" : "6015"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "08:06:30",
+          "train_no" : "6017"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "08:35:30",
+          "train_no" : "6019"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "09:07:30",
+          "train_no" : "6021"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "09:33:30",
+          "train_no" : "6023"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "10:07:30",
+          "train_no" : "6025"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "10:29:30",
+          "train_no" : "6027"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "10:53:30",
+          "train_no" : "6029"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "11:19:30",
+          "train_no" : "6031"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "11:38:30",
+          "train_no" : "6033"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "12:27:30",
+          "train_no" : "6035"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "12:54:30",
+          "train_no" : "6037"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "13:27:30",
+          "train_no" : "6039"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "14:00:30",
+          "train_no" : "6041"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "14:31:30",
+          "train_no" : "6043"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "14:56:30",
+          "train_no" : "6045"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "15:07:30",
+          "train_no" : "6047"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "15:27:30",
+          "train_no" : "6049"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "15:57:30",
+          "train_no" : "6051"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "16:24:30",
+          "train_no" : "6053"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "16:47:30",
+          "train_no" : "6055"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "17:11:30",
+          "train_no" : "6057"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "17:21:30",
+          "train_no" : "6059"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "17:37:30",
+          "train_no" : "6061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "18:04:30",
+          "train_no" : "6063"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "18:26:30",
+          "train_no" : "6065"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "18:38:30",
+          "train_no" : "6067"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "18:46:30",
+          "train_no" : "6069"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "19:08:30",
+          "train_no" : "6071"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "19:38:30",
+          "train_no" : "6073"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "20:09:30",
+          "train_no" : "6075"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "20:43:30",
+          "train_no" : "6077"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "21:03:30",
+          "train_no" : "6079"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "21:50:30",
+          "train_no" : "6081"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "22:02:30",
+          "train_no" : "6083"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "22:24:30",
+          "train_no" : "6085"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "22:33:30",
+          "train_no" : "6087"
+        }
+      ]
+    },
+    {
+      "dest_station" : "CKR",
+      "dest_station_name" : "CIKARANG",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "JAKARTAKOTA-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "04:45:00",
+          "train_no" : "5500"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "JAKARTAKOTA-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "05:46:30",
+          "train_no" : "5504"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "05:54:30",
+          "train_no" : "5506"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "06:42:00",
+          "train_no" : "5510"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "07:39:30",
+          "train_no" : "5518"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "08:34:00",
+          "train_no" : "5524"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "10:39:00",
+          "train_no" : "5538"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "12:06:00",
+          "train_no" : "5544"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "13:59:30",
+          "train_no" : "5552"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "15:28:30",
+          "train_no" : "5560"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "15:44:30",
+          "train_no" : "5562"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "17:29:00",
+          "train_no" : "5570"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "18:29:30",
+          "train_no" : "5574"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "21:03:00",
+          "train_no" : "5588"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "21:23:00",
+          "train_no" : "5590"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "21:54:00",
+          "train_no" : "5592"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "PONDOK JATI",
+          "time_at_station" : "22:45:00",
+          "train_no" : "5596"
         }
       ]
     }
   ],
-  "timestamp" : 1794990203
+  "timestamp" : 1796389516
 }

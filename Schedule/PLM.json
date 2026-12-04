@@ -11,8 +11,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "05:42:00",
-          "train_no" : "1620D"
+          "time_at_station" : "05:40:00",
+          "train_no" : "1614"
         },
         {
           "color" : "#16812B",
@@ -21,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:05:00",
-          "train_no" : "1624D"
+          "time_at_station" : "06:06:00",
+          "train_no" : "1618"
         },
         {
           "color" : "#16812B",
@@ -32,7 +32,7 @@
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
           "time_at_station" : "07:06:00",
-          "train_no" : "1636D"
+          "train_no" : "1630"
         },
         {
           "color" : "#16812B",
@@ -41,8 +41,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "07:47:00",
-          "train_no" : "1644D"
+          "time_at_station" : "07:46:00",
+          "train_no" : "1638"
         },
         {
           "color" : "#16812B",
@@ -52,7 +52,7 @@
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
           "time_at_station" : "08:27:00",
-          "train_no" : "1652D"
+          "train_no" : "1646"
         },
         {
           "color" : "#16812B",
@@ -61,8 +61,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:05:00",
-          "train_no" : "1660D"
+          "time_at_station" : "09:13:00",
+          "train_no" : "1654"
         },
         {
           "color" : "#16812B",
@@ -71,8 +71,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:48:00",
-          "train_no" : "1668D"
+          "time_at_station" : "09:53:00",
+          "train_no" : "1662"
         },
         {
           "color" : "#16812B",
@@ -81,8 +81,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:46:00",
-          "train_no" : "1746D"
+          "time_at_station" : "16:36:00",
+          "train_no" : "1730"
         },
         {
           "color" : "#16812B",
@@ -91,8 +91,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:26:00",
-          "train_no" : "1754D"
+          "time_at_station" : "17:16:00",
+          "train_no" : "1738"
         },
         {
           "color" : "#16812B",
@@ -101,8 +101,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "18:05:00",
-          "train_no" : "1762D"
+          "time_at_station" : "17:56:00",
+          "train_no" : "1746"
         },
         {
           "color" : "#16812B",
@@ -111,8 +111,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "19:25:00",
-          "train_no" : "1776D"
+          "time_at_station" : "19:23:00",
+          "train_no" : "1762"
         },
         {
           "color" : "#16812B",
@@ -121,8 +121,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "19:46:00",
-          "train_no" : "1780D"
+          "time_at_station" : "19:43:00",
+          "train_no" : "1766"
         },
         {
           "color" : "#16812B",
@@ -131,274 +131,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:06:00",
-          "train_no" : "1784D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "PRP",
-      "dest_station_name" : "PARUNGPANJANG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "00:01:00",
-          "train_no" : "1820D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "06:45:00",
-          "train_no" : "1632D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "07:25:00",
-          "train_no" : "1640D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "08:07:00",
-          "train_no" : "1648D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "08:46:00",
-          "train_no" : "1656D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "09:29:00",
-          "train_no" : "1664D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "10:09:00",
-          "train_no" : "1672D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "11:09:00",
-          "train_no" : "1684D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "11:46:00",
-          "train_no" : "1692D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "12:14:00",
-          "train_no" : "1696D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "12:36:00",
-          "train_no" : "1700D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "13:09:00",
-          "train_no" : "1706D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "13:51:00",
-          "train_no" : "1714D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "14:26:00",
-          "train_no" : "1720D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "15:01:00",
-          "train_no" : "1726D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "15:26:00",
-          "train_no" : "1730D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "16:05:00",
-          "train_no" : "1738D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "16:26:00",
-          "train_no" : "1742D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1750D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "17:47:00",
-          "train_no" : "1758D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "18:26:00",
-          "train_no" : "1766D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "18:46:00",
-          "train_no" : "7100D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "19:05:00",
-          "train_no" : "1772D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "20:45:00",
-          "train_no" : "1788D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "21:10:00",
-          "train_no" : "1796D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-PARUNGPANJANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "22:32:00",
-          "train_no" : "1806D"
+          "time_at_station" : "20:05:00",
+          "train_no" : "1770"
         }
       ]
     },
@@ -414,7 +148,7 @@
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "04:32:00",
-          "train_no" : "1613D"
+          "train_no" : "1607"
         },
         {
           "color" : "#93ca3e",
@@ -423,48 +157,48 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "04:54:00",
+          "time_at_station" : "04:52:00",
+          "train_no" : "1609"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "05:05:00",
+          "train_no" : "1611"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "05:17:00",
+          "train_no" : "1613"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "05:34:00",
           "train_no" : "1615"
         },
         {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "05:09:00",
-          "train_no" : "1617D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "05:19:00",
-          "train_no" : "1619D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "05:31:00",
-          "train_no" : "1621D"
-        },
-        {
           "color" : "#93ca3e",
           "dest_station" : "THB",
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "05:42:00",
-          "train_no" : "1623B"
+          "time_at_station" : "05:44:00",
+          "train_no" : "1617"
         },
         {
           "color" : "#16812B",
@@ -473,8 +207,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "05:52:00",
-          "train_no" : "1625D"
+          "time_at_station" : "05:53:00",
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -483,8 +217,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:02:00",
-          "train_no" : "1627D"
+          "time_at_station" : "06:04:00",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -493,8 +227,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:11:00",
-          "train_no" : "1629D"
+          "time_at_station" : "06:13:00",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -503,8 +237,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:22:00",
-          "train_no" : "1631D"
+          "time_at_station" : "06:23:00",
+          "train_no" : "1625F"
         },
         {
           "color" : "#16812B",
@@ -513,8 +247,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:32:00",
-          "train_no" : "1633D"
+          "time_at_station" : "06:33:00",
+          "train_no" : "1627"
         },
         {
           "color" : "#93ca3e",
@@ -523,8 +257,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:42:00",
-          "train_no" : "1635B"
+          "time_at_station" : "06:43:00",
+          "train_no" : "1629"
         },
         {
           "color" : "#16812B",
@@ -533,8 +267,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:51:00",
-          "train_no" : "1637D"
+          "time_at_station" : "06:53:00",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -543,8 +277,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "07:01:00",
-          "train_no" : "1639D"
+          "time_at_station" : "07:03:00",
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -553,8 +287,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "07:14:00",
-          "train_no" : "1641D"
+          "time_at_station" : "07:13:00",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -564,7 +298,7 @@
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "07:23:00",
-          "train_no" : "1643D"
+          "train_no" : "1637"
         },
         {
           "color" : "#16812B",
@@ -573,8 +307,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "07:35:00",
-          "train_no" : "1645D"
+          "time_at_station" : "07:33:00",
+          "train_no" : "1639"
         },
         {
           "color" : "#93ca3e",
@@ -583,8 +317,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "07:45:00",
-          "train_no" : "1647D"
+          "time_at_station" : "07:42:00",
+          "train_no" : "1641F"
         },
         {
           "color" : "#16812B",
@@ -594,7 +328,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "07:53:00",
-          "train_no" : "1649D"
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -604,7 +338,7 @@
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "08:05:00",
-          "train_no" : "1651D"
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -613,8 +347,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:15:00",
-          "train_no" : "1653D"
+          "time_at_station" : "08:19:00",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -623,8 +357,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:24:00",
-          "train_no" : "1655D"
+          "time_at_station" : "08:31:00",
+          "train_no" : "1649"
         },
         {
           "color" : "#16812B",
@@ -633,8 +367,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:34:00",
-          "train_no" : "1657D"
+          "time_at_station" : "08:40:00",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -643,8 +377,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:44:00",
-          "train_no" : "1659D"
+          "time_at_station" : "08:50:00",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -653,8 +387,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:53:00",
-          "train_no" : "1661D"
+          "time_at_station" : "09:01:00",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -663,8 +397,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:06:00",
-          "train_no" : "1663D"
+          "time_at_station" : "09:10:00",
+          "train_no" : "1657F"
         },
         {
           "color" : "#16812B",
@@ -673,8 +407,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:15:00",
-          "train_no" : "1665D"
+          "time_at_station" : "09:20:00",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -683,8 +417,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:23:00",
-          "train_no" : "1667D"
+          "time_at_station" : "09:31:00",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -693,8 +427,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:36:00",
-          "train_no" : "1669D"
+          "time_at_station" : "09:40:00",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -703,8 +437,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:46:00",
-          "train_no" : "1671D"
+          "time_at_station" : "09:51:00",
+          "train_no" : "1665"
         },
         {
           "color" : "#16812B",
@@ -713,8 +447,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:53:00",
-          "train_no" : "1673D"
+          "time_at_station" : "10:01:00",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -723,8 +457,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "10:06:00",
-          "train_no" : "1675D"
+          "time_at_station" : "10:11:00",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -733,8 +467,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "10:16:00",
-          "train_no" : "1677D"
+          "time_at_station" : "10:21:00",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -743,8 +477,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "10:38:00",
-          "train_no" : "1681D"
+          "time_at_station" : "10:43:00",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -753,8 +487,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "10:47:00",
-          "train_no" : "1683D"
+          "time_at_station" : "10:53:00",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -763,8 +497,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:01:00",
-          "train_no" : "1685D"
+          "time_at_station" : "11:03:00",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -773,8 +507,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:12:00",
-          "train_no" : "1689D"
+          "time_at_station" : "11:21:00",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -783,8 +517,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:23:00",
-          "train_no" : "1691D"
+          "time_at_station" : "11:37:00",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -793,8 +527,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:38:00",
-          "train_no" : "1693D"
+          "time_at_station" : "11:47:00",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -803,8 +537,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:48:00",
-          "train_no" : "1695D"
+          "time_at_station" : "12:01:00",
+          "train_no" : "1687"
         },
         {
           "color" : "#16812B",
@@ -813,8 +547,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:02:00",
-          "train_no" : "1701D"
+          "time_at_station" : "12:11:00",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -823,8 +557,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:13:00",
-          "train_no" : "1699D"
+          "time_at_station" : "12:21:00",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -833,8 +567,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:32:00",
-          "train_no" : "1703D"
+          "time_at_station" : "12:36:00",
+          "train_no" : "1693"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "12:53:00",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
@@ -843,8 +587,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:45:00",
-          "train_no" : "1705D"
+          "time_at_station" : "13:03:00",
+          "train_no" : "1697"
         },
         {
           "color" : "#16812B",
@@ -852,39 +596,9 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "13:01:00",
-          "train_no" : "1707D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "13:12:00",
-          "train_no" : "1711D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "13:23:00",
-          "train_no" : "1713D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "13:34:00",
-          "train_no" : "1715D"
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
@@ -893,8 +607,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "13:53:00",
-          "train_no" : "1717D"
+          "time_at_station" : "13:39:00",
+          "train_no" : "1701"
         },
         {
           "color" : "#16812B",
@@ -902,9 +616,29 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "13:49:00",
+          "train_no" : "1703"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "14:02:00",
-          "train_no" : "1719D"
+          "train_no" : "1705"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "14:13:00",
+          "train_no" : "1707"
         },
         {
           "color" : "#16812B",
@@ -913,8 +647,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:14:00",
-          "train_no" : "1721D"
+          "time_at_station" : "14:23:00",
+          "train_no" : "1709"
         },
         {
           "color" : "#16812B",
@@ -923,8 +657,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:22:00",
-          "train_no" : "1723D"
+          "time_at_station" : "14:33:00",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
@@ -933,8 +667,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:44:00",
-          "train_no" : "1725D"
+          "time_at_station" : "14:49:00",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
@@ -943,8 +677,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:02:00",
-          "train_no" : "1729D"
+          "time_at_station" : "15:06:00",
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
@@ -953,8 +687,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1731D"
+          "time_at_station" : "15:17:00",
+          "train_no" : "1719"
         },
         {
           "color" : "#16812B",
@@ -963,8 +697,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:32:00",
-          "train_no" : "1733D"
+          "time_at_station" : "15:31:00",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
@@ -974,7 +708,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "15:42:00",
-          "train_no" : "1737D"
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
@@ -983,8 +717,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:53:00",
-          "train_no" : "1739D"
+          "time_at_station" : "15:52:00",
+          "train_no" : "1725"
         },
         {
           "color" : "#16812B",
@@ -993,8 +727,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:03:00",
-          "train_no" : "1741D"
+          "time_at_station" : "16:02:00",
+          "train_no" : "1727"
         },
         {
           "color" : "#93ca3e",
@@ -1003,18 +737,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:14:00",
-          "train_no" : "1743D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "16:23:00",
-          "train_no" : "1745D"
+          "time_at_station" : "16:12:00",
+          "train_no" : "1729"
         },
         {
           "color" : "#16812B",
@@ -1023,8 +747,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:32:00",
-          "train_no" : "1747D"
+          "time_at_station" : "16:20:00",
+          "train_no" : "1731"
         },
         {
           "color" : "#16812B",
@@ -1032,19 +756,19 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "16:31:00",
+          "train_no" : "1733"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "16:41:00",
-          "train_no" : "1749D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "16:50:00",
-          "train_no" : "1751D"
+          "train_no" : "1735"
         },
         {
           "color" : "#16812B",
@@ -1053,8 +777,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:02:00",
-          "train_no" : "1753D"
+          "time_at_station" : "16:51:00",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
@@ -1063,8 +787,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:11:00",
-          "train_no" : "1755D"
+          "time_at_station" : "17:03:00",
+          "train_no" : "1739"
         },
         {
           "color" : "#16812B",
@@ -1073,8 +797,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:21:00",
-          "train_no" : "1757D"
+          "time_at_station" : "17:14:00",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
@@ -1083,8 +807,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:35:00",
-          "train_no" : "1759D"
+          "time_at_station" : "17:23:00",
+          "train_no" : "1743"
         },
         {
           "color" : "#16812B",
@@ -1093,8 +817,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:42:00",
-          "train_no" : "1761D"
+          "time_at_station" : "17:33:00",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
@@ -1102,19 +826,19 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "17:43:00",
+          "train_no" : "1747"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "17:53:00",
-          "train_no" : "1763D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "18:04:00",
-          "train_no" : "1765D"
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
@@ -1123,8 +847,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "18:19:00",
-          "train_no" : "1767D"
+          "time_at_station" : "18:04:00",
+          "train_no" : "1751"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "18:13:00",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
@@ -1134,17 +868,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "18:31:00",
-          "train_no" : "1769D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "18:38:00",
-          "train_no" : "1771D"
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
@@ -1153,8 +877,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "18:47:00",
-          "train_no" : "1773D"
+          "time_at_station" : "18:40:00",
+          "train_no" : "1757"
         },
         {
           "color" : "#16812B",
@@ -1162,19 +886,19 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "18:51:00",
+          "train_no" : "1759"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "19:01:00",
-          "train_no" : "1775D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "19:10:00",
-          "train_no" : "1777D"
+          "train_no" : "1761"
         },
         {
           "color" : "#16812B",
@@ -1183,8 +907,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "19:20:00",
-          "train_no" : "1779D"
+          "time_at_station" : "19:09:00",
+          "train_no" : "1763"
         },
         {
           "color" : "#16812B",
@@ -1192,19 +916,19 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "19:21:00",
+          "train_no" : "1765"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "19:31:00",
-          "train_no" : "1781D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "19:40:00",
-          "train_no" : "1783D"
+          "train_no" : "1767"
         },
         {
           "color" : "#16812B",
@@ -1213,8 +937,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "19:50:00",
-          "train_no" : "1785D"
+          "time_at_station" : "19:41:00",
+          "train_no" : "1769"
         },
         {
           "color" : "#16812B",
@@ -1223,8 +947,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:03:00",
-          "train_no" : "1787D"
+          "time_at_station" : "19:51:00",
+          "train_no" : "1771"
         },
         {
           "color" : "#16812B",
@@ -1233,8 +957,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:12:00",
-          "train_no" : "1789D"
+          "time_at_station" : "20:01:00",
+          "train_no" : "1773"
         },
         {
           "color" : "#16812B",
@@ -1243,8 +967,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:24:00",
-          "train_no" : "1791D"
+          "time_at_station" : "20:11:00",
+          "train_no" : "1775"
         },
         {
           "color" : "#16812B",
@@ -1253,8 +977,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:46:00",
-          "train_no" : "1793D"
+          "time_at_station" : "20:21:00",
+          "train_no" : "1777"
         },
         {
           "color" : "#16812B",
@@ -1263,8 +987,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:53:00",
-          "train_no" : "1795D"
+          "time_at_station" : "20:31:00",
+          "train_no" : "1779"
         },
         {
           "color" : "#16812B",
@@ -1273,8 +997,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:03:00",
-          "train_no" : "1797D"
+          "time_at_station" : "20:41:00",
+          "train_no" : "1781"
         },
         {
           "color" : "#16812B",
@@ -1283,8 +1007,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:15:00",
-          "train_no" : "1799D"
+          "time_at_station" : "20:52:00",
+          "train_no" : "1783"
         },
         {
           "color" : "#16812B",
@@ -1293,8 +1017,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:23:00",
-          "train_no" : "7101D"
+          "time_at_station" : "21:02:00",
+          "train_no" : "1785"
         },
         {
           "color" : "#16812B",
@@ -1303,8 +1027,28 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:39:00",
-          "train_no" : "1801D"
+          "time_at_station" : "21:13:00",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "21:33:00",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "21:51:00",
+          "train_no" : "1791"
         },
         {
           "color" : "#16812B",
@@ -1312,19 +1056,9 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "21:47:00",
-          "train_no" : "1803D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
           "time_at_station" : "22:01:00",
-          "train_no" : "1805D"
+          "train_no" : "1793"
         },
         {
           "color" : "#16812B",
@@ -1333,8 +1067,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "22:20:00",
-          "train_no" : "1809D"
+          "time_at_station" : "22:17:00",
+          "train_no" : "1795"
         },
         {
           "color" : "#16812B",
@@ -1343,8 +1077,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "22:43:00",
-          "train_no" : "1813D"
+          "time_at_station" : "22:37:00",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "22:47:00",
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
@@ -1353,8 +1097,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "22:54:00",
-          "train_no" : "1815D"
+          "time_at_station" : "23:01:00",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
@@ -1363,8 +1107,284 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "23:38:00",
-          "train_no" : "1819D"
+          "time_at_station" : "23:36:00",
+          "train_no" : "1805"
+        }
+      ]
+    },
+    {
+      "dest_station" : "PRP",
+      "dest_station_name" : "PARUNGPANJANG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "00:02:00",
+          "train_no" : "1806"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "06:46:00",
+          "train_no" : "1626F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "07:26:00",
+          "train_no" : "1634F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "08:07:00",
+          "train_no" : "1642F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "08:53:00",
+          "train_no" : "1650"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "09:33:00",
+          "train_no" : "1658F"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "10:13:00",
+          "train_no" : "1666"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "11:15:00",
+          "train_no" : "1678"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "11:59:00",
+          "train_no" : "1684"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "12:23:00",
+          "train_no" : "1688"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "12:43:00",
+          "train_no" : "1692"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "13:15:00",
+          "train_no" : "1696"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "14:12:00",
+          "train_no" : "1704"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "14:35:00",
+          "train_no" : "1708"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "14:56:00",
+          "train_no" : "1712"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "15:29:00",
+          "train_no" : "1718"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "15:55:00",
+          "train_no" : "1722"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "16:16:00",
+          "train_no" : "1726"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "16:56:00",
+          "train_no" : "1734"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "17:36:00",
+          "train_no" : "1742"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "18:16:00",
+          "train_no" : "1750"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "18:36:00",
+          "train_no" : "1754"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "19:03:00",
+          "train_no" : "1758"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "20:39:00",
+          "train_no" : "1776"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "21:01:00",
+          "train_no" : "1780"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "22:44:00",
+          "train_no" : "1796"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "23:25:00",
+          "train_no" : "1802"
         }
       ]
     },
@@ -1379,8 +1399,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "04:57:00",
-          "train_no" : "1614D"
+          "time_at_station" : "04:54:00",
+          "train_no" : "1608"
         },
         {
           "color" : "#16812B",
@@ -1389,8 +1409,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "05:19:00",
-          "train_no" : "1616D"
+          "time_at_station" : "05:16:00",
+          "train_no" : "1610"
         },
         {
           "color" : "#16812B",
@@ -1399,8 +1419,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "05:32:00",
-          "train_no" : "1618D"
+          "time_at_station" : "05:29:00",
+          "train_no" : "1612"
         },
         {
           "color" : "#16812B",
@@ -1409,8 +1429,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "05:55:00",
-          "train_no" : "1622D"
+          "time_at_station" : "05:56:00",
+          "train_no" : "1616"
         },
         {
           "color" : "#16812B",
@@ -1419,8 +1439,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:15:00",
-          "train_no" : "1626D"
+          "time_at_station" : "06:16:00",
+          "train_no" : "1620"
         },
         {
           "color" : "#16812B",
@@ -1429,8 +1449,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:35:00",
-          "train_no" : "1630D"
+          "time_at_station" : "06:36:00",
+          "train_no" : "1624"
         },
         {
           "color" : "#16812B",
@@ -1440,7 +1460,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "06:56:00",
-          "train_no" : "1634D"
+          "train_no" : "1628"
         },
         {
           "color" : "#16812B",
@@ -1450,7 +1470,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "07:16:00",
-          "train_no" : "1638D"
+          "train_no" : "1632"
         },
         {
           "color" : "#16812B",
@@ -1460,7 +1480,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "07:36:00",
-          "train_no" : "1642D"
+          "train_no" : "1636"
         },
         {
           "color" : "#16812B",
@@ -1470,7 +1490,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "07:57:00",
-          "train_no" : "1646D"
+          "train_no" : "1640"
         },
         {
           "color" : "#16812B",
@@ -1480,7 +1500,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "08:17:00",
-          "train_no" : "1650D"
+          "train_no" : "1644"
         },
         {
           "color" : "#16812B",
@@ -1489,8 +1509,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:37:00",
-          "train_no" : "1654D"
+          "time_at_station" : "08:41:00",
+          "train_no" : "1648"
         },
         {
           "color" : "#16812B",
@@ -1499,8 +1519,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "08:56:00",
-          "train_no" : "1658D"
+          "time_at_station" : "09:03:00",
+          "train_no" : "1652"
         },
         {
           "color" : "#16812B",
@@ -1509,8 +1529,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:18:00",
-          "train_no" : "1662D"
+          "time_at_station" : "09:23:00",
+          "train_no" : "1656"
         },
         {
           "color" : "#16812B",
@@ -1519,8 +1539,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:38:00",
-          "train_no" : "1666D"
+          "time_at_station" : "09:43:00",
+          "train_no" : "1660"
         },
         {
           "color" : "#16812B",
@@ -1529,8 +1549,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "09:59:00",
-          "train_no" : "1670D"
+          "time_at_station" : "10:03:00",
+          "train_no" : "1664"
         },
         {
           "color" : "#16812B",
@@ -1539,8 +1559,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "10:19:00",
-          "train_no" : "1674D"
+          "time_at_station" : "10:23:00",
+          "train_no" : "1668"
         },
         {
           "color" : "#16812B",
@@ -1549,8 +1569,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "10:40:00",
-          "train_no" : "1678D"
+          "time_at_station" : "10:43:00",
+          "train_no" : "1672"
         },
         {
           "color" : "#16812B",
@@ -1559,8 +1579,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:00:00",
-          "train_no" : "1682D"
+          "time_at_station" : "11:05:00",
+          "train_no" : "1676"
         },
         {
           "color" : "#16812B",
@@ -1570,7 +1590,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "11:25:00",
-          "train_no" : "1686D"
+          "train_no" : "1680"
         },
         {
           "color" : "#16812B",
@@ -1579,8 +1599,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "11:37:00",
-          "train_no" : "1690D"
+          "time_at_station" : "11:43:00",
+          "train_no" : "1682"
         },
         {
           "color" : "#16812B",
@@ -1589,8 +1609,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:01:00",
-          "train_no" : "1694D"
+          "time_at_station" : "12:09:00",
+          "train_no" : "1686"
         },
         {
           "color" : "#16812B",
@@ -1599,8 +1619,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:25:00",
-          "train_no" : "1702D"
+          "time_at_station" : "12:33:00",
+          "train_no" : "1690"
         },
         {
           "color" : "#16812B",
@@ -1609,8 +1629,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "12:57:00",
-          "train_no" : "1704D"
+          "time_at_station" : "12:58:00",
+          "train_no" : "1694"
         },
         {
           "color" : "#16812B",
@@ -1619,8 +1639,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "13:24:00",
-          "train_no" : "1708D"
+          "time_at_station" : "13:25:00",
+          "train_no" : "1698"
         },
         {
           "color" : "#16812B",
@@ -1629,8 +1649,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "13:37:00",
-          "train_no" : "1712D"
+          "time_at_station" : "13:49:00",
+          "train_no" : "1700"
         },
         {
           "color" : "#16812B",
@@ -1639,8 +1659,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:01:00",
-          "train_no" : "1716D"
+          "time_at_station" : "14:02:00",
+          "train_no" : "1702"
         },
         {
           "color" : "#16812B",
@@ -1649,8 +1669,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:16:00",
-          "train_no" : "1718D"
+          "time_at_station" : "14:25:00",
+          "train_no" : "1706"
         },
         {
           "color" : "#16812B",
@@ -1659,8 +1679,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:37:00",
-          "train_no" : "1722D"
+          "time_at_station" : "14:45:00",
+          "train_no" : "1710"
         },
         {
           "color" : "#16812B",
@@ -1669,8 +1689,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "14:51:00",
-          "train_no" : "1724D"
+          "time_at_station" : "15:06:00",
+          "train_no" : "1714"
         },
         {
           "color" : "#16812B",
@@ -1679,8 +1699,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1728D"
+          "time_at_station" : "15:19:00",
+          "train_no" : "1716"
         },
         {
           "color" : "#16812B",
@@ -1689,8 +1709,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:39:00",
-          "train_no" : "1732D"
+          "time_at_station" : "15:42:00",
+          "train_no" : "1720"
         },
         {
           "color" : "#16812B",
@@ -1699,8 +1719,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "15:52:00",
-          "train_no" : "1736D"
+          "time_at_station" : "16:06:00",
+          "train_no" : "1724"
         },
         {
           "color" : "#16812B",
@@ -1709,8 +1729,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:16:00",
-          "train_no" : "1740D"
+          "time_at_station" : "16:26:00",
+          "train_no" : "1728"
         },
         {
           "color" : "#16812B",
@@ -1719,8 +1739,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:36:00",
-          "train_no" : "1744D"
+          "time_at_station" : "16:46:00",
+          "train_no" : "1732"
         },
         {
           "color" : "#16812B",
@@ -1729,8 +1749,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "16:56:00",
-          "train_no" : "1748D"
+          "time_at_station" : "17:06:00",
+          "train_no" : "1736"
         },
         {
           "color" : "#16812B",
@@ -1739,8 +1759,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:16:00",
-          "train_no" : "1752D"
+          "time_at_station" : "17:26:00",
+          "train_no" : "1740"
         },
         {
           "color" : "#16812B",
@@ -1749,8 +1769,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:36:00",
-          "train_no" : "1756D"
+          "time_at_station" : "17:47:00",
+          "train_no" : "1744"
         },
         {
           "color" : "#16812B",
@@ -1759,8 +1779,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "17:55:00",
-          "train_no" : "1760D"
+          "time_at_station" : "18:06:00",
+          "train_no" : "1748"
         },
         {
           "color" : "#16812B",
@@ -1769,8 +1789,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "18:16:00",
-          "train_no" : "1764D"
+          "time_at_station" : "18:26:00",
+          "train_no" : "1752"
         },
         {
           "color" : "#16812B",
@@ -1779,8 +1799,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "18:35:00",
-          "train_no" : "1768D"
+          "time_at_station" : "18:53:00",
+          "train_no" : "1756"
         },
         {
           "color" : "#16812B",
@@ -1789,8 +1809,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "18:57:00",
-          "train_no" : "1770D"
+          "time_at_station" : "19:13:00",
+          "train_no" : "1760"
         },
         {
           "color" : "#16812B",
@@ -1799,18 +1819,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "19:16:00",
-          "train_no" : "1774D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "PALMERAH",
-          "time_at_station" : "19:35:00",
-          "train_no" : "1778D"
+          "time_at_station" : "19:33:00",
+          "train_no" : "1764"
         },
         {
           "color" : "#16812B",
@@ -1820,7 +1830,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "19:55:00",
-          "train_no" : "1782D"
+          "train_no" : "1768"
         },
         {
           "color" : "#16812B",
@@ -1829,8 +1839,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:18:00",
-          "train_no" : "1786D"
+          "time_at_station" : "20:16:00",
+          "train_no" : "1772"
         },
         {
           "color" : "#16812B",
@@ -1839,8 +1849,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:31:00",
-          "train_no" : "1790D"
+          "time_at_station" : "20:29:00",
+          "train_no" : "1774"
         },
         {
           "color" : "#16812B",
@@ -1849,8 +1859,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "20:58:00",
-          "train_no" : "1792D"
+          "time_at_station" : "20:49:00",
+          "train_no" : "1778"
         },
         {
           "color" : "#16812B",
@@ -1859,8 +1869,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:21:00",
-          "train_no" : "1794D"
+          "time_at_station" : "21:16:00",
+          "train_no" : "1782"
         },
         {
           "color" : "#16812B",
@@ -1869,8 +1879,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:46:00",
-          "train_no" : "1798D"
+          "time_at_station" : "21:31:00",
+          "train_no" : "1784"
         },
         {
           "color" : "#16812B",
@@ -1879,8 +1889,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "22:05:00",
-          "train_no" : "1802D"
+          "time_at_station" : "21:47:00",
+          "train_no" : "1786"
         },
         {
           "color" : "#16812B",
@@ -1890,7 +1900,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
           "time_at_station" : "22:16:00",
-          "train_no" : "1804D"
+          "train_no" : "1792"
         },
         {
           "color" : "#16812B",
@@ -1899,8 +1909,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "22:46:00",
-          "train_no" : "1810D"
+          "time_at_station" : "22:30:00",
+          "train_no" : "1794"
         },
         {
           "color" : "#16812B",
@@ -1909,8 +1919,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "23:08:00",
-          "train_no" : "1814D"
+          "time_at_station" : "23:05:00",
+          "train_no" : "1798"
         },
         {
           "color" : "#16812B",
@@ -1919,8 +1929,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "23:26:00",
-          "train_no" : "1816D"
+          "time_at_station" : "23:16:00",
+          "train_no" : "1800"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "PALMERAH",
+          "time_at_station" : "23:36:00",
+          "train_no" : "1804"
         }
       ]
     },
@@ -1935,8 +1955,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-SERPONG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "06:25:00",
-          "train_no" : "1628D"
+          "time_at_station" : "06:26:00",
+          "train_no" : "1622F"
         },
         {
           "color" : "#93ca3e",
@@ -1945,11 +1965,11 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-SERPONG",
           "station_name" : "PALMERAH",
-          "time_at_station" : "21:36:00",
-          "train_no" : "1800A"
+          "time_at_station" : "22:02:00",
+          "train_no" : "1788"
         }
       ]
     }
   ],
-  "timestamp" : 1794990202
+  "timestamp" : 1796389513
 }

@@ -38,7 +38,7 @@
         "line" : 3,
         "station_id" : "CKY",
         "station_name" : "Cikoya",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -68,7 +68,7 @@
         "line" : 3,
         "station_id" : "RK",
         "station_name" : "Rangkasbitung",
-        "time" : 11,
+        "time" : 12,
         "transit" : false
       }
     ]

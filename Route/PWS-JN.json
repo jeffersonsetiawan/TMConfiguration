@@ -18,7 +18,7 @@
         "line" : 7,
         "station_id" : "GW",
         "station_name" : "Gawok",
-        "time" : 8,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 7,
         "station_id" : "DL",
         "station_name" : "Delanggu",
-        "time" : 6,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -78,7 +78,7 @@
         "line" : 7,
         "station_id" : "MGW",
         "station_name" : "Maguwo",
-        "time" : 8,
+        "time" : 9,
         "transit" : false
       },
       {
@@ -108,7 +108,7 @@
         "line" : 7,
         "station_id" : "WT",
         "station_name" : "Wates",
-        "time" : 25,
+        "time" : 26,
         "transit" : false
       },
       {

@@ -92,9 +92,6 @@
   "AC-JAY" : [
     "JAKK"
   ],
-  "AC-JIS" : [
-    "TPK"
-  ],
   "AC-JMU" : [
     "JAKK"
   ],
@@ -251,557 +248,395 @@
   "AK-AC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-BJD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-BKS" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-BKST" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-BOI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-BOO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-BPR" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-BUA" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-CBN" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CIT" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "AK-CJT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CKI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CKR" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "AK-CKY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CLT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CSK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CTA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CTR" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-CUK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-CW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-DAR" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-DP" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-DPB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-DRN" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-DU" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-GDD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-GRG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-GST" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-JAKK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-JAY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-JIS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-JMU" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-JNG" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-JTK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-JUA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-KBY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-KDS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-KLD" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-KLDB" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-KMO" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-KMT" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-KPB" : [
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-KRI" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-LNA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-MGB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-MJ" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-MRI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-MTR" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-NMO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PDJ" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PDRG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PLM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-POC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-POK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-PRP" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PSE" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-PSG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PSM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-PSMB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-RJW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-RK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-RU" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-RW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-SDM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-SRP" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-SUD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-SUDB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-SW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TB" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "AK-TEB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TEJ" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TGS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-THB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-THI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TKO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TLM" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "AK-TNG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TNT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-TPK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-UI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "AK-UP" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "BBN-CE" : [
     "PL"
@@ -1275,10 +1110,7 @@
     "MRI"
   ],
   "BKS-CSK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-CTA" : [
     "AK",
@@ -1287,10 +1119,7 @@
     "MRI"
   ],
   "BKS-CTR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-CUK" : [
     "AK",
@@ -1301,14 +1130,10 @@
   "BKS-CW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-DAR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-DP" : [
     "AK",
@@ -1319,13 +1144,11 @@
   "BKS-DPB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-DRN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-DU" : [
@@ -1337,14 +1160,10 @@
   "BKS-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-GRG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-GST" : [
     "AK",
@@ -1355,13 +1174,11 @@
   "BKS-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-JIS" : [
@@ -1391,14 +1208,10 @@
   "BKS-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-KBY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-KDS" : [
     "AK",
@@ -1420,12 +1233,14 @@
   ],
   "BKS-KMO" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "BKS-KMT" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -1451,7 +1266,6 @@
   "BKS-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-MJ" : [
@@ -1475,14 +1289,10 @@
   "BKS-NMO" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-PDJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-PDRG" : [
     "AK",
@@ -1497,15 +1307,11 @@
     "MRI"
   ],
   "BKS-PLM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-POC" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-POK" : [
@@ -1535,13 +1341,11 @@
   "BKS-PSM" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-PSMB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-RJW" : [
@@ -1563,10 +1367,7 @@
     "MRI"
   ],
   "BKS-RW" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-SDM" : [
     "AK",
@@ -1575,10 +1376,7 @@
     "MRI"
   ],
   "BKS-SRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-SUD" : [
     "AK",
@@ -1588,14 +1386,11 @@
   ],
   "BKS-SUDB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BKS-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-TB" : [
@@ -1609,10 +1404,7 @@
     "MRI"
   ],
   "BKS-TEJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-TGS" : [
     "AK",
@@ -1622,21 +1414,13 @@
   ],
   "BKS-THB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BKS-THI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-TKO" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKS-TLM" : [
     "CKR"
@@ -1650,7 +1434,6 @@
   "BKS-TNT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKS-TPK" : [
@@ -1668,7 +1451,6 @@
   "BKS-UP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-AC" : [
@@ -1686,7 +1468,6 @@
   "BKST-BJD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-BKS" : [
@@ -1708,10 +1489,7 @@
     "MRI"
   ],
   "BKST-BPR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-BUA" : [
     "AK",
@@ -1722,7 +1500,6 @@
   "BKST-CBN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-CC" : [
@@ -1774,10 +1551,7 @@
     "MRI"
   ],
   "BKST-CTR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-CUK" : [
     "AK",
@@ -1792,15 +1566,11 @@
     "MRI"
   ],
   "BKST-DAR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-DP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-DPB" : [
@@ -1812,19 +1582,15 @@
   "BKST-DRN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-DU" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BKST-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-GRG" : [
@@ -1835,6 +1601,7 @@
   ],
   "BKST-GST" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -1842,13 +1609,11 @@
   "BKST-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-JIS" : [
@@ -1870,15 +1635,11 @@
     "MRI"
   ],
   "BKST-JTK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-KBY" : [
@@ -1888,10 +1649,7 @@
     "MRI"
   ],
   "BKST-KDS" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-KLD" : [
     "AK",
@@ -1932,20 +1690,15 @@
   "BKST-LNA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-MJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-MRI" : [
     "AK",
@@ -1966,22 +1719,15 @@
     "MRI"
   ],
   "BKST-PDJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-PDRG" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-PI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-PLM" : [
     "AK",
@@ -1992,20 +1738,17 @@
   "BKST-POC" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-POK" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "BKST-PRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-PSE" : [
     "AK",
@@ -2028,7 +1771,6 @@
   "BKST-PSMB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-RJW" : [
@@ -2044,16 +1786,10 @@
     "MRI"
   ],
   "BKST-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-RW" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-SDM" : [
     "AK",
@@ -2062,10 +1798,7 @@
     "MRI"
   ],
   "BKST-SRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-SUD" : [
     "AK",
@@ -2082,7 +1815,6 @@
   "BKST-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-TB" : [
@@ -2092,7 +1824,6 @@
   "BKST-TEB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-TEJ" : [
@@ -2102,10 +1833,7 @@
     "MRI"
   ],
   "BKST-TGS" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-THB" : [
     "AK",
@@ -2129,15 +1857,11 @@
     "CKR"
   ],
   "BKST-TNG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BKST-TNT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-TPK" : [
@@ -2149,263 +1873,309 @@
   "BKST-UI" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BKST-UP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BOI-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-BJD" : [
-    "DU"
+    "MRI"
   ],
   "BOI-BKS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-BOO" : [
-    "DU"
+    "MRI"
   ],
   "BOI-BPR" : [
+    "BST",
     "TNG"
   ],
   "BOI-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-CBN" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CC" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CIT" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-CKI" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CKR" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-CLT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-CSK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-CTA" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-CUK" : [
-    "DU"
+    "MRI"
   ],
   "BOI-CW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-DAR" : [
-    "DU"
+    "MRI"
   ],
   "BOI-DP" : [
-    "DU"
+    "MRI"
   ],
   "BOI-DPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-DRN" : [
-    "DU"
+    "MRI"
   ],
   "BOI-DU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-GDD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-GST" : [
-    "DU"
+    "MRI"
   ],
   "BOI-JAKK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-JAY" : [
-    "DU"
+    "MRI"
   ],
   "BOI-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-JMU" : [
-    "DU"
+    "MRI"
   ],
   "BOI-JNG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-JTK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-JUA" : [
-    "DU"
+    "MRI"
   ],
   "BOI-KBY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-KDS" : [
+    "BST",
     "TNG"
   ],
   "BOI-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-KLDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-KMT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-KPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-KRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-LNA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-MGB" : [
-    "DU"
+    "MRI"
   ],
   "BOI-MJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-MRI" : [
-    "DU"
+    "MRI"
   ],
   "BOI-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-NMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-PDJ" : [
-    "DU"
+    "MRI"
   ],
   "BOI-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-PI" : [
+    "BST",
     "TNG"
   ],
   "BOI-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-POC" : [
-    "DU"
+    "MRI"
   ],
   "BOI-POK" : [
-    "DU"
+    "MRI"
   ],
   "BOI-PRP" : [
-    "DU"
+    "MRI"
   ],
   "BOI-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-PSG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-PSM" : [
-    "DU"
+    "MRI"
   ],
   "BOI-PSMB" : [
-    "DU"
+    "MRI"
   ],
   "BOI-RJW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-RK" : [
-    "DU"
+    "MRI"
   ],
   "BOI-RU" : [
-    "DU"
+    "MRI"
   ],
   "BOI-RW" : [
+    "BST",
     "TNG"
   ],
   "BOI-SDM" : [
-    "DU"
+    "MRI"
   ],
   "BOI-SRP" : [
-    "DU"
+    "MRI"
   ],
   "BOI-SUD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-SUDB" : [
-    "DU"
+    "MRI"
   ],
   "BOI-SW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-TB" : [
-    "DU"
+    "MRI"
   ],
   "BOI-TEB" : [
-    "DU"
+    "MRI"
   ],
   "BOI-TEJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-TGS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-THB" : [
-    "DU"
+    "MRI"
   ],
   "BOI-THI" : [
     "TNG"
   ],
   "BOI-TKO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-TLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-TNG" : [
     "TNG"
   ],
   "BOI-TNT" : [
-    "DU"
+    "MRI"
   ],
   "BOI-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-UI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOI-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BOO-AC" : [
     "JAKK",
@@ -2433,8 +2203,12 @@
     "MRI"
   ],
   "BOO-BPR" : [
+    "BST",
     "JAKK",
     "MRI"
+  ],
+  "BOO-BST" : [
+    "BST"
   ],
   "BOO-BUA" : [
     "JAKK",
@@ -2505,6 +2279,7 @@
     "MRI"
   ],
   "BOO-DPB" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -2513,6 +2288,7 @@
     "MRI"
   ],
   "BOO-DU" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -2601,6 +2377,7 @@
     "MRI"
   ],
   "BOO-MRI" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -2671,6 +2448,7 @@
     "MRI"
   ],
   "BOO-RW" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -2687,6 +2465,7 @@
     "MRI"
   ],
   "BOO-SUDB" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -2747,253 +2526,318 @@
     "MRI"
   ],
   "BPR-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-BJD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-BKS" : [
-    "DU"
+    "MRI"
   ],
   "BPR-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-BOI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-BOO" : [
-    "DU"
+    "BOO",
+    "MRI"
+  ],
+  "BPR-BST" : [
+    "BST",
+    "BST"
   ],
   "BPR-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CC" : [
-    "DU"
+    "MRI"
   ],
   "BPR-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CKI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CKY" : [
-    "DU"
+    "MRI"
   ],
   "BPR-CLT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CSK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CTA" : [
-    "DU"
+    "MRI"
   ],
   "BPR-CTR" : [
-    "DU"
+    "MRI"
   ],
   "BPR-CUK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-CW" : [
-    "DU"
+    "MRI"
   ],
   "BPR-DAR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-DPB" : [
-    "DU"
+    "BOO",
+    "MRI"
   ],
   "BPR-DRN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-DU" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "BPR-GDD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-GST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-JAKK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-JAY" : [
-    "DU"
+    "MRI"
   ],
   "BPR-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-JMU" : [
-    "DU"
+    "MRI"
   ],
   "BPR-JNG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-JTK" : [
-    "DU"
+    "MRI"
   ],
   "BPR-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-KBY" : [
-    "DU"
+    "MRI"
   ],
   "BPR-KDS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-KLDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-KMT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-KPB" : [
-    "DU"
+    "MRI"
   ],
   "BPR-KRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-LNA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-MGB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-MJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-MRI" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "BPR-MTR" : [
-    "DU"
+    "MRI"
   ],
   "BPR-NMO" : [
-    "DU"
+    "MRI"
   ],
   "BPR-PDJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PLM" : [
-    "DU"
+    "MRI"
   ],
   "BPR-POC" : [
-    "DU"
+    "MRI"
   ],
   "BPR-POK" : [
-    "DU"
+    "MRI"
   ],
   "BPR-PRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PSG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-PSMB" : [
-    "DU"
+    "MRI"
   ],
   "BPR-RJW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-RK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-RU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-RW" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "BPR-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-SRP" : [
-    "DU"
+    "MRI"
   ],
   "BPR-SUD" : [
-    "DU"
+    "MRI"
   ],
   "BPR-SUDB" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "BPR-SW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-TB" : [
-    "DU"
+    "MRI"
   ],
   "BPR-TEB" : [
-    "DU"
+    "MRI"
   ],
   "BPR-TEJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-TGS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-THB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-THI" : [
     "TNG"
   ],
   "BPR-TKO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-TLM" : [
-    "DU"
+    "MRI"
   ],
   "BPR-TNG" : [
     "TNG"
   ],
   "BPR-TNT" : [
-    "DU"
+    "MRI"
   ],
   "BPR-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BPR-UI" : [
-    "DU"
+    "MRI"
   ],
   "BPR-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "BUA-AC" : [
     "AK",
@@ -3003,14 +2847,11 @@
   ],
   "BUA-AK" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BUA-BJD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-BKS" : [
@@ -3035,31 +2876,21 @@
     "MRI"
   ],
   "BUA-BPR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-CBN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-CC" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-CIT" : [
     "CKR"
   ],
   "BUA-CJT" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-CKI" : [
     "AK",
@@ -3071,10 +2902,7 @@
     "CKR"
   ],
   "BUA-CKY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-CLT" : [
     "AK",
@@ -3083,22 +2911,15 @@
     "MRI"
   ],
   "BUA-CSK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-CTA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-CTR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-CUK" : [
     "BKS",
@@ -3112,21 +2933,16 @@
     "MRI"
   ],
   "BUA-DAR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-DP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-DPB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-DRN" : [
@@ -3137,24 +2953,20 @@
   ],
   "BUA-DU" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BUA-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-GRG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-GST" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -3162,13 +2974,11 @@
   "BUA-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-JIS" : [
@@ -3198,14 +3008,10 @@
   "BUA-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-KBY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-KDS" : [
     "AK",
@@ -3256,14 +3062,10 @@
   "BUA-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-MJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-MRI" : [
     "AK",
@@ -3292,38 +3094,29 @@
   "BUA-PDRG" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-PI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-PLM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-POC" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-POK" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "BUA-PRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-PSE" : [
     "AK",
@@ -3332,10 +3125,7 @@
     "MRI"
   ],
   "BUA-PSG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-PSM" : [
     "AK",
@@ -3356,28 +3146,16 @@
     "MRI"
   ],
   "BUA-RK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-RW" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-SDM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-SRP" : [
     "AK",
@@ -3393,14 +3171,11 @@
   ],
   "BUA-SUDB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BUA-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-TB" : [
@@ -3410,14 +3185,10 @@
   "BUA-TEB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "BUA-TEJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-TGS" : [
     "AK",
@@ -3427,21 +3198,13 @@
   ],
   "BUA-THB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "BUA-THI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-TKO" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "BUA-TLM" : [
     "CKR"
@@ -3473,7 +3236,6 @@
   "BUA-UP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CBN-AC" : [
@@ -3528,6 +3290,7 @@
     "JAKK"
   ],
   "CBN-CTA" : [
+    "DP",
     "JAKK"
   ],
   "CBN-CTR" : [
@@ -3543,6 +3306,7 @@
     "JAKK"
   ],
   "CBN-DP" : [
+    "DP",
     "JAKK"
   ],
   "CBN-DPB" : [
@@ -3630,6 +3394,7 @@
     "JAKK"
   ],
   "CBN-PDRG" : [
+    "DP",
     "JAKK"
   ],
   "CBN-PI" : [
@@ -4047,7 +3812,6 @@
   "CIT-BJD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-BKS" : [
@@ -4071,14 +3835,10 @@
   "CIT-BOO" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-BPR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-BUA" : [
     "AK",
@@ -4089,7 +3849,6 @@
   "CIT-CBN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-CC" : [
@@ -4107,22 +3866,17 @@
   "CIT-CKI" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-CKR" : [
     "CKR"
   ],
   "CIT-CKY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-CLT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-CSK" : [
@@ -4134,7 +3888,6 @@
   "CIT-CTA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-CTR" : [
@@ -4152,7 +3905,6 @@
   "CIT-CW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-DAR" : [
@@ -4188,17 +3940,14 @@
   "CIT-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-GRG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-GST" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -4206,13 +3955,11 @@
   "CIT-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-JIS" : [
@@ -4222,10 +3969,7 @@
     "MRI"
   ],
   "CIT-JMU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-JNG" : [
     "AK",
@@ -4234,28 +3978,18 @@
     "MRI"
   ],
   "CIT-JTK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-KBY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-KDS" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-KLD" : [
     "AK",
@@ -4271,6 +4005,7 @@
   ],
   "CIT-KMO" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -4302,7 +4037,6 @@
   "CIT-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-MJ" : [
@@ -4326,14 +4060,10 @@
   "CIT-NMO" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-PDJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-PDRG" : [
     "AK",
@@ -4342,10 +4072,7 @@
     "MRI"
   ],
   "CIT-PI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-PLM" : [
     "AK",
@@ -4361,6 +4088,7 @@
   ],
   "CIT-POK" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -4378,10 +4106,7 @@
     "MRI"
   ],
   "CIT-PSG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-PSM" : [
     "AK",
@@ -4392,7 +4117,6 @@
   "CIT-PSMB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-RJW" : [
@@ -4408,16 +4132,10 @@
     "MRI"
   ],
   "CIT-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-RW" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-SDM" : [
     "AK",
@@ -4426,27 +4144,19 @@
     "MRI"
   ],
   "CIT-SRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CIT-SUD" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CIT-SUDB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CIT-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CIT-TB" : [
@@ -4475,9 +4185,7 @@
   ],
   "CIT-THB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CIT-THI" : [
     "AK",
@@ -4804,7 +4512,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-BKST" : [
@@ -4817,8 +4524,6 @@
   "CKI-BOI" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-BOO" : [
@@ -4828,8 +4533,6 @@
   "CKI-BPR" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-BUA" : [
@@ -4868,7 +4571,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-CKY" : [
@@ -4885,8 +4587,6 @@
   "CKI-CSK" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-CTA" : [
@@ -4905,7 +4605,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-CW" : [
@@ -4917,8 +4616,6 @@
   "CKI-DAR" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-DP" : [
@@ -4942,15 +4639,12 @@
   "CKI-DU" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-GDD" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-GRG" : [
@@ -4964,21 +4658,18 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-JAKK" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-JAY" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "CKI-JIS" : [
@@ -5490,7 +5181,6 @@
   "CKR-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-GRG" : [
@@ -5508,13 +5198,11 @@
   "CKR-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-JIS" : [
@@ -5544,7 +5232,6 @@
   "CKR-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-KBY" : [
@@ -5604,7 +5291,6 @@
   "CKR-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-MJ" : [
@@ -5640,25 +5326,17 @@
   "CKR-PDRG" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-PI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-PLM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-POC" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-POK" : [
@@ -5668,10 +5346,7 @@
     "MRI"
   ],
   "CKR-PRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-PSE" : [
     "AK",
@@ -5688,7 +5363,6 @@
   "CKR-PSM" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-PSMB" : [
@@ -5704,16 +5378,10 @@
     "MRI"
   ],
   "CKR-RK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-RW" : [
     "AK",
@@ -5722,10 +5390,7 @@
     "MRI"
   ],
   "CKR-SDM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-SRP" : [
     "AK",
@@ -5741,14 +5406,11 @@
   ],
   "CKR-SUDB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CKR-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-TB" : [
@@ -5760,38 +5422,23 @@
   "CKR-TEB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-TEJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-TGS" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-THB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CKR-THI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-TKO" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CKR-TLM" : [
     "AK",
@@ -5808,7 +5455,6 @@
   "CKR-TNT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-TPK" : [
@@ -5820,7 +5466,6 @@
   "CKR-UI" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CKR-UP" : [
@@ -7312,22 +6957,15 @@
     "TB"
   ],
   "CUK-BOI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-BOO" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-BPR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-BUA" : [
     "AK",
@@ -7359,22 +6997,17 @@
   "CUK-CKI" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-CKR" : [
     "CKR"
   ],
   "CUK-CKY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-CLT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-CSK" : [
@@ -7386,31 +7019,22 @@
   "CUK-CTA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-CTR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-CW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-DAR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-DP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-DPB" : [
@@ -7427,21 +7051,15 @@
   ],
   "CUK-DU" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CUK-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-GRG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-GST" : [
     "AK",
@@ -7452,13 +7070,11 @@
   "CUK-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-JIS" : [
@@ -7468,10 +7084,7 @@
     "MRI"
   ],
   "CUK-JMU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-JNG" : [
     "AK",
@@ -7488,7 +7101,6 @@
   "CUK-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-KBY" : [
@@ -7498,10 +7110,7 @@
     "MRI"
   ],
   "CUK-KDS" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-KLD" : [
     "AK",
@@ -7523,6 +7132,8 @@
   ],
   "CUK-KMT" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -7541,20 +7152,15 @@
   "CUK-LNA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-MJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-MRI" : [
     "AK",
@@ -7583,7 +7189,6 @@
   "CUK-PDRG" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-PI" : [
@@ -7593,10 +7198,7 @@
     "MRI"
   ],
   "CUK-PLM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-POC" : [
     "AK",
@@ -7606,6 +7208,8 @@
   ],
   "CUK-POK" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -7618,20 +7222,18 @@
   ],
   "CUK-PSE" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "CUK-PSG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-PSM" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-PSMB" : [
@@ -7647,51 +7249,31 @@
     "MRI"
   ],
   "CUK-RK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-RW" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-SDM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-SRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "CUK-SUD" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CUK-SUDB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "CUK-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-TB" : [
@@ -7701,7 +7283,6 @@
   "CUK-TEB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-TEJ" : [
@@ -7746,7 +7327,6 @@
   "CUK-TNT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "CUK-TPK" : [
@@ -8419,7 +7999,6 @@
     "MRI"
   ],
   "DP-BJD" : [
-    "BJD",
     "BOO"
   ],
   "DP-BKS" : [
@@ -8480,7 +8059,6 @@
     "MRI"
   ],
   "DP-CTA" : [
-    "BJD",
     "BOO",
     "NMO"
   ],
@@ -8765,8 +8343,12 @@
     "BOO"
   ],
   "DPB-BPR" : [
+    "BST",
     "JAKK",
     "MRI"
+  ],
+  "DPB-BST" : [
+    "BST"
   ],
   "DPB-BUA" : [
     "JAKK",
@@ -8836,6 +8418,7 @@
     "MRI"
   ],
   "DPB-DU" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -8924,6 +8507,7 @@
     "MRI"
   ],
   "DPB-MRI" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -8990,6 +8574,7 @@
     "MRI"
   ],
   "DPB-RW" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -9006,6 +8591,7 @@
     "MRI"
   ],
   "DPB-SUDB" : [
+    "BST",
     "JAKK",
     "MRI"
   ],
@@ -9403,519 +8989,462 @@
   "DU-AC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-AK" : [
     "AK",
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-BJD" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-BKS" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-BKST" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-BOI" : [
+    "BST",
     "TNG"
   ],
   "DU-BOO" : [
+    "AK",
     "BKS",
+    "BOO",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-BPR" : [
+    "BST",
     "TNG"
+  ],
+  "DU-BST" : [
+    "BST",
+    "BST"
   ],
   "DU-BUA" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-CBN" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CC" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CIT" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "DU-CJT" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CKI" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CKR" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "DU-CKY" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CLT" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CSK" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CTA" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CTR" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-CUK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-CW" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-DAR" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-DP" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-DPB" : [
+    "AK",
     "BKS",
+    "BOO",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-DRN" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-GDD" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-GRG" : [
+    "BST",
     "TNG"
   ],
   "DU-GST" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-JAKK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-JAY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-JIS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-JMU" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-JNG" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-JTK" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-JUA" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-KBY" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-KDS" : [
+    "BST",
     "TNG"
   ],
   "DU-KLD" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-KLDB" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-KMO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-KMT" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-KPB" : [
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-KRI" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-LNA" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-MGB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-MJ" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-MRI" : [
+    "AK",
     "BKS",
+    "BOO",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-MTR" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-NMO" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-PDJ" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-PDRG" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-PI" : [
+    "BST",
     "TNG"
   ],
   "DU-PLM" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-POC" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-POK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-PRP" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-PSE" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-PSG" : [
+    "BST",
     "TNG"
   ],
   "DU-PSM" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-PSMB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-RJW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-RK" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-RU" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-RW" : [
+    "BST",
     "TNG"
   ],
   "DU-SDM" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-SRP" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-SUD" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-SUDB" : [
+    "AK",
     "BKS",
+    "BOO",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-SW" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-TB" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "DU-TEB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-TEJ" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-TGS" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-THB" : [
+    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-THI" : [
     "TNG"
   ],
   "DU-TKO" : [
+    "BST",
     "TNG"
   ],
   "DU-TLM" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "DU-TNG" : [
     "TNG"
   ],
   "DU-TNT" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-TPK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-UI" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "DU-UP" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "GDD-AC" : [
     "BOO",
@@ -10467,253 +9996,334 @@
     "NMO"
   ],
   "GRG-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-BJD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-BKS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-BOI" : [
+    "BST",
     "TNG"
   ],
   "GRG-BOO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-BPR" : [
+    "BST",
     "TNG"
   ],
   "GRG-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CKI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CLT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CSK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CTA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CUK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-CW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-DAR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-DPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-DRN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-DU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-GDD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-GST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JAKK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JAY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JMU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JNG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JTK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KBY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KDS" : [
+    "BST",
     "TNG"
   ],
   "GRG-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KLDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KMT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-KRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-LNA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-MGB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-MJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-MRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-NMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PDJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PI" : [
+    "BST",
     "TNG"
   ],
   "GRG-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-POC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-POK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PSG" : [
+    "BST",
     "TNG"
   ],
   "GRG-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-PSMB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-RJW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-RK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-RU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-RW" : [
+    "BST",
     "TNG"
   ],
   "GRG-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-SRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-SUD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-SUDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-SW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-TB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-TEB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-TEJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-TGS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-THB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-THI" : [
     "TNG"
   ],
   "GRG-TKO" : [
+    "BST",
     "TNG"
   ],
   "GRG-TLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-TNG" : [
     "TNG"
   ],
   "GRG-TNT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-UI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GRG-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "GST-AC" : [
     "BKS",
@@ -11266,14 +10876,12 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-BJD" : [
     "BKS",
     "BOO",
-    "CKR",
-    "TPK"
+    "CKR"
   ],
   "JAKK-BKS" : [
     "BKS",
@@ -11281,8 +10889,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-BKST" : [
     "BKS",
@@ -11290,8 +10897,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-BOI" : [
     "BKS",
@@ -11299,14 +10905,12 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-BOO" : [
     "BKS",
     "BOO",
-    "CKR",
-    "TPK"
+    "CKR"
   ],
   "JAKK-BPR" : [
     "BKS",
@@ -11314,8 +10918,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-BUA" : [
     "BKS",
@@ -11323,14 +10926,12 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CBN" : [
     "BKS",
     "CKR",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CC" : [
     "BKS",
@@ -11338,8 +10939,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CIT" : [
     "BKS",
@@ -11347,8 +10947,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CJT" : [
     "BKS",
@@ -11356,8 +10955,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CKI" : [
     "BKS",
@@ -11365,8 +10963,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CKR" : [
     "BKS",
@@ -11374,8 +10971,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CKY" : [
     "BKS",
@@ -11383,14 +10979,12 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CLT" : [
     "BKS",
     "BOO",
-    "CKR",
-    "TPK"
+    "CKR"
   ],
   "JAKK-CSK" : [
     "BKS",
@@ -11398,15 +10992,13 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CTA" : [
     "BKS",
     "BOO",
     "CKR",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CTR" : [
     "BKS",
@@ -11414,8 +11006,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CUK" : [
     "BKS",
@@ -11423,16 +11014,14 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-CW" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-DAR" : [
     "BKS",
@@ -11440,32 +11029,28 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-DP" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-DPB" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-DRN" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-DU" : [
     "BKS",
@@ -11473,8 +11058,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-GDD" : [
     "BKS",
@@ -11482,8 +11066,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-GRG" : [
     "BKS",
@@ -11491,8 +11074,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-GST" : [
     "BKS",
@@ -11500,8 +11082,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-JAY" : [
     "BKS",
@@ -11509,15 +11090,13 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-JIS" : [
     "BOO",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-JMU" : [
     "BKS",
@@ -11525,8 +11104,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-JNG" : [
     "BKS",
@@ -11534,8 +11112,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-JTK" : [
     "BKS",
@@ -11543,8 +11120,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-JUA" : [
     "BKS",
@@ -11552,8 +11128,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KBY" : [
     "BKS",
@@ -11561,8 +11136,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KDS" : [
     "BKS",
@@ -11570,8 +11144,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KLD" : [
     "BKS",
@@ -11579,8 +11152,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KLDB" : [
     "BKS",
@@ -11588,8 +11160,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KMO" : [
     "BKS",
@@ -11597,8 +11168,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KMT" : [
     "BKS",
@@ -11606,8 +11176,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-KPB" : [
     "BKS",
@@ -11624,16 +11193,14 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-LNA" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-MGB" : [
     "BKS",
@@ -11641,8 +11208,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-MJ" : [
     "BKS",
@@ -11650,8 +11216,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-MRI" : [
     "BKS",
@@ -11659,8 +11224,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-MTR" : [
     "BKS",
@@ -11668,14 +11232,12 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-NMO" : [
     "BKS",
     "CKR",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PDJ" : [
     "BKS",
@@ -11683,14 +11245,12 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PDRG" : [
     "BKS",
     "CKR",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PI" : [
     "BKS",
@@ -11698,8 +11258,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PLM" : [
     "BKS",
@@ -11707,16 +11266,14 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-POC" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-POK" : [
     "BKS",
@@ -11724,8 +11281,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PRP" : [
     "BKS",
@@ -11733,8 +11289,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PSE" : [
     "BKS",
@@ -11742,8 +11297,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PSG" : [
     "BKS",
@@ -11751,24 +11305,21 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PSM" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-PSMB" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-RJW" : [
     "BKS",
@@ -11784,8 +11335,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-RU" : [
     "BKS",
@@ -11793,8 +11343,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-RW" : [
     "BKS",
@@ -11802,8 +11351,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-SDM" : [
     "BKS",
@@ -11811,8 +11359,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-SRP" : [
     "BKS",
@@ -11820,8 +11367,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-SUD" : [
     "BKS",
@@ -11829,8 +11375,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-SUDB" : [
     "BKS",
@@ -11838,8 +11383,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-SW" : [
     "BKS",
@@ -11847,8 +11391,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TB" : [
     "BKS",
@@ -11856,16 +11399,14 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TEB" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TEJ" : [
     "BKS",
@@ -11873,8 +11414,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TGS" : [
     "BKS",
@@ -11882,8 +11422,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-THB" : [
     "BKS",
@@ -11891,8 +11430,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-THI" : [
     "BKS",
@@ -11900,8 +11438,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TKO" : [
     "BKS",
@@ -11909,8 +11446,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TLM" : [
     "BKS",
@@ -11918,8 +11454,7 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TNG" : [
     "BKS",
@@ -11927,16 +11462,14 @@
     "CKR",
     "DP",
     "MRI",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TNT" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-TPK" : [
     "BOO",
@@ -11950,16 +11483,14 @@
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAKK-UP" : [
     "BKS",
     "BOO",
     "CKR",
     "DP",
-    "NMO",
-    "TPK"
+    "NMO"
   ],
   "JAY-AC" : [
     "BOO",
@@ -12750,9 +12281,6 @@
   "JIS-TNT" : [
     "JAKK"
   ],
-  "JIS-TPK" : [
-    "TPK"
-  ],
   "JIS-UI" : [
     "JAKK"
   ],
@@ -13041,10 +12569,14 @@
   "JN-GW" : [
     "YK"
   ],
+  "JN-KM" : [
+    "KM"
+  ],
   "JN-KT" : [
     "YK"
   ],
   "JN-KTA" : [
+    "KM",
     "KTA"
   ],
   "JN-LPN" : [
@@ -13056,13 +12588,22 @@
   "JN-PL" : [
     "YK"
   ],
+  "JN-PTN" : [
+    "YK"
+  ],
   "JN-PWS" : [
+    "YK"
+  ],
+  "JN-RWL" : [
     "YK"
   ],
   "JN-SK" : [
     "YK"
   ],
   "JN-SLO" : [
+    "YK"
+  ],
+  "JN-STL" : [
     "YK"
   ],
   "JN-SWT" : [
@@ -13231,7 +12772,6 @@
   "JNG-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "JNG-GRG" : [
@@ -13242,6 +12782,8 @@
   ],
   "JNG-GST" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -13249,13 +12791,11 @@
   "JNG-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "JNG-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "JNG-JIS" : [
@@ -13279,7 +12819,6 @@
   "JNG-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "JNG-KBY" : [
@@ -13306,12 +12845,16 @@
   ],
   "JNG-KMO" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "JNG-KMT" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -13336,7 +12879,6 @@
   "JNG-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "JNG-MJ" : [
@@ -13395,6 +12937,8 @@
   ],
   "JNG-POK" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -13407,6 +12951,8 @@
   ],
   "JNG-PSE" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -13480,7 +13026,6 @@
   "JNG-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "JNG-TB" : [
@@ -14640,253 +14185,334 @@
     "THB"
   ],
   "KDS-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-BJD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-BKS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-BOI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-BOO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-BPR" : [
+    "BST",
     "TNG"
   ],
   "KDS-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CKI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CLT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CSK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CTA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CUK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-CW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-DAR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-DPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-DRN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-DU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-GDD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-GST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JAKK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JAY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JMU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JNG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JTK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KBY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KLDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KMT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-KRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-LNA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-MGB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-MJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-MRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-NMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PDJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PI" : [
+    "BST",
     "TNG"
   ],
   "KDS-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-POC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-POK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PSG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-PSMB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-RJW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-RK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-RU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-RW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-SRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-SUD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-SUDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-SW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TEB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TEJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TGS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-THB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-THI" : [
     "TNG"
   ],
   "KDS-TKO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TNG" : [
     "TNG"
   ],
   "KDS-TNT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-UI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KDS-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "KLD-AC" : [
     "AK",
@@ -15042,7 +14668,6 @@
   "KLD-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLD-GRG" : [
@@ -15053,6 +14678,8 @@
   ],
   "KLD-GST" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15060,13 +14687,11 @@
   "KLD-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLD-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLD-JIS" : [
@@ -15096,7 +14721,6 @@
   "KLD-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLD-KBY" : [
@@ -15118,12 +14742,16 @@
   ],
   "KLD-KMO" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "KLD-KMT" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15148,7 +14776,6 @@
   "KLD-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLD-MJ" : [
@@ -15207,6 +14834,8 @@
   ],
   "KLD-POK" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15219,6 +14848,8 @@
   ],
   "KLD-PSE" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15292,7 +14923,6 @@
   "KLD-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLD-TB" : [
@@ -15523,7 +15153,6 @@
   "KLDB-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLDB-GRG" : [
@@ -15534,6 +15163,8 @@
   ],
   "KLDB-GST" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15541,13 +15172,11 @@
   "KLDB-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLDB-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLDB-JIS" : [
@@ -15577,7 +15206,6 @@
   "KLDB-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLDB-KBY" : [
@@ -15600,12 +15228,16 @@
   ],
   "KLDB-KMO" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "KLDB-KMT" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15630,7 +15262,6 @@
   "KLDB-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLDB-MJ" : [
@@ -15689,6 +15320,8 @@
   ],
   "KLDB-POK" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15701,6 +15334,8 @@
   ],
   "KLDB-PSE" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -15774,7 +15409,6 @@
   "KLDB-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KLDB-TB" : [
@@ -16315,8 +15949,7 @@
   "KMO-TNG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMO-TNT" : [
     "BKS",
@@ -16333,8 +15966,7 @@
   "KMO-UI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMO-UP" : [
     "BKS",
@@ -16363,19 +15995,15 @@
   "KMT-BKS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-BKST" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-BOI" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-BOO" : [
     "BKS",
@@ -16385,32 +16013,25 @@
   ],
   "KMT-BPR" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-BUA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-CBN" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-CC" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-CIT" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-CJT" : [
     "BKS",
@@ -16421,8 +16042,7 @@
   "KMT-CKI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-CKR" : [
     "CKR",
@@ -16450,14 +16070,11 @@
   "KMT-CTA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-CTR" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-CUK" : [
     "BKS",
@@ -16473,21 +16090,17 @@
   ],
   "KMT-DAR" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-DP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-DPB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-DRN" : [
     "BKS",
@@ -16504,8 +16117,7 @@
   "KMT-GDD" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-GRG" : [
     "BKS",
@@ -16537,15 +16149,12 @@
   ],
   "KMT-JMU" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-JNG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-JTK" : [
     "BKS",
@@ -16556,20 +16165,15 @@
   "KMT-JUA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-KBY" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-KDS" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-KLD" : [
     "BKS",
@@ -16580,8 +16184,7 @@
   "KMT-KLDB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-KMO" : [
     "BKS",
@@ -16621,8 +16224,7 @@
   "KMT-MRI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-MTR" : [
     "BKS",
@@ -16633,8 +16235,7 @@
   "KMT-NMO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-PDJ" : [
     "BKS",
@@ -16650,21 +16251,16 @@
   ],
   "KMT-PI" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-PLM" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-POC" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-POK" : [
     "BKS",
@@ -16674,9 +16270,7 @@
   ],
   "KMT-PRP" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-PSE" : [
     "BKS",
@@ -16686,9 +16280,7 @@
   ],
   "KMT-PSG" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-PSM" : [
     "BKS",
@@ -16716,9 +16308,7 @@
   ],
   "KMT-RU" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-RW" : [
     "BKS",
@@ -16734,9 +16324,7 @@
   ],
   "KMT-SRP" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-SUD" : [
     "BKS",
@@ -16747,8 +16335,7 @@
   "KMT-SUDB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-SW" : [
     "BKS",
@@ -16757,14 +16344,12 @@
   ],
   "KMT-TB" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-TEB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-TEJ" : [
     "BKS",
@@ -16774,9 +16359,7 @@
   ],
   "KMT-TGS" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-THB" : [
     "BKS",
@@ -16792,14 +16375,11 @@
   ],
   "KMT-TKO" : [
     "BKS",
-    "CKR",
-    "JAKK",
-    "KPB"
+    "CKR"
   ],
   "KMT-TLM" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-TNG" : [
     "BKS",
@@ -16810,8 +16390,7 @@
   "KMT-TNT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "KMT-TPK" : [
     "BKS",
@@ -16838,67 +16417,51 @@
     "BKS",
     "CKR",
     "JAKK",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "KPB-BJD" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-BKS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-BKST" : [
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-BOI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-BOO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-BPR" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-BUA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-CBN" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CC" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CIT" : [
     "CKR",
@@ -16907,16 +16470,12 @@
   "KPB-CJT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CKI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CKR" : [
     "CKR",
@@ -16925,418 +16484,311 @@
   "KPB-CKY" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CLT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CSK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CTA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CTR" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-CUK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-CW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-DAR" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-DP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-DPB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-DRN" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-DU" : [
     "BKS",
     "CKR",
     "JAKK",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "KPB-GDD" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-GRG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-GST" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-JAKK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-JAY" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
-  ],
-  "KPB-JIS" : [
-    "TPK"
+    "JAKK"
   ],
   "KPB-JMU" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-JNG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-JTK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-JUA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-KBY" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-KDS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-KLD" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-KLDB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-KMO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-KMT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-KRI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-LNA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-MGB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-MJ" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-MRI" : [
     "BKS",
     "CKR",
     "JAKK",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "KPB-MTR" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-NMO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PDJ" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PDRG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PLM" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-POC" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-POK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-PRP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PSE" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-PSG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PSM" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-PSMB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-RJW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-RK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-RU" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-RW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-SDM" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-SRP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-SUD" : [
     "BKS",
     "CKR",
     "JAKK",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "KPB-SUDB" : [
     "BKS",
     "CKR",
     "JAKK",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "KPB-SW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TB" : [
     "CKR",
-    "JAKK",
-    "TB"
+    "JAKK"
   ],
   "KPB-TEB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TEJ" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TGS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-THB" : [
     "BKS",
     "CKR",
     "JAKK",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "KPB-THI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TKO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TLM" : [
     "CKR",
@@ -17345,16 +16797,12 @@
   "KPB-TNG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TNT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-TPK" : [
     "TPK"
@@ -17362,16 +16810,12 @@
   "KPB-UI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KPB-UP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "MRI",
-    "TB"
+    "JAKK"
   ],
   "KRI-AC" : [
     "AK",
@@ -17381,14 +16825,11 @@
   ],
   "KRI-AK" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "KRI-BJD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-BKS" : [
@@ -17413,10 +16854,7 @@
     "MRI"
   ],
   "KRI-BPR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-BUA" : [
     "AK",
@@ -17427,7 +16865,6 @@
   "KRI-CBN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-CC" : [
@@ -17440,10 +16877,7 @@
     "CKR"
   ],
   "KRI-CJT" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-CKI" : [
     "AK",
@@ -17455,10 +16889,7 @@
     "CKR"
   ],
   "KRI-CKY" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-CLT" : [
     "AK",
@@ -17467,10 +16898,7 @@
     "MRI"
   ],
   "KRI-CSK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-CTA" : [
     "AK",
@@ -17479,10 +16907,7 @@
     "MRI"
   ],
   "KRI-CTR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-CUK" : [
     "AK",
@@ -17505,7 +16930,6 @@
   "KRI-DP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-DPB" : [
@@ -17522,14 +16946,11 @@
   ],
   "KRI-DU" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "KRI-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-GRG" : [
@@ -17540,6 +16961,8 @@
   ],
   "KRI-GST" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -17547,13 +16970,11 @@
   "KRI-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-JIS" : [
@@ -17563,10 +16984,7 @@
     "MRI"
   ],
   "KRI-JMU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-JNG" : [
     "AK",
@@ -17575,15 +16993,11 @@
     "MRI"
   ],
   "KRI-JTK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-KBY" : [
@@ -17593,10 +17007,7 @@
     "MRI"
   ],
   "KRI-KDS" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-KLD" : [
     "AK",
@@ -17637,7 +17048,6 @@
   "KRI-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-MJ" : [
@@ -17661,19 +17071,14 @@
   "KRI-NMO" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-PDJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-PDRG" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-PI" : [
@@ -17683,10 +17088,7 @@
     "MRI"
   ],
   "KRI-PLM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-POC" : [
     "AK",
@@ -17696,6 +17098,8 @@
   ],
   "KRI-POK" : [
     "AK",
+    "BKS",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -17721,13 +17125,11 @@
   "KRI-PSM" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-PSMB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-RJW" : [
@@ -17743,10 +17145,7 @@
     "MRI"
   ],
   "KRI-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-RW" : [
     "AK",
@@ -17755,10 +17154,7 @@
     "MRI"
   ],
   "KRI-SDM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-SRP" : [
     "AK",
@@ -17768,9 +17164,7 @@
   ],
   "KRI-SUD" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "KRI-SUDB" : [
     "AK",
@@ -17781,7 +17175,6 @@
   "KRI-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KRI-TB" : [
@@ -17795,10 +17188,7 @@
     "MRI"
   ],
   "KRI-TEJ" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-TGS" : [
     "AK",
@@ -17808,9 +17198,7 @@
   ],
   "KRI-THB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "KRI-THI" : [
     "AK",
@@ -17828,10 +17216,7 @@
     "CKR"
   ],
   "KRI-TNG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "KRI-TNT" : [
     "AK",
@@ -17854,7 +17239,6 @@
   "KRI-UP" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "KT-BBN" : [
@@ -17920,6 +17304,9 @@
   "KTA-JN" : [
     "YK"
   ],
+  "KTA-KM" : [
+    "KM"
+  ],
   "KTA-KT" : [
     "YK"
   ],
@@ -17932,13 +17319,22 @@
   "KTA-PL" : [
     "YK"
   ],
+  "KTA-PTN" : [
+    "YK"
+  ],
   "KTA-PWS" : [
+    "YK"
+  ],
+  "KTA-RWL" : [
     "YK"
   ],
   "KTA-SK" : [
     "YK"
   ],
   "KTA-SLO" : [
+    "YK"
+  ],
+  "KTA-STL" : [
     "YK"
   ],
   "KTA-SWT" : [
@@ -18354,14 +17750,12 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-BKST" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-BOI" : [
@@ -18378,15 +17772,12 @@
   "MGB-BPR" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-BUA" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-CBN" : [
@@ -18397,7 +17788,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-CIT" : [
@@ -18411,7 +17801,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-CKI" : [
@@ -18425,7 +17814,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-CKY" : [
@@ -18443,7 +17831,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-CTA" : [
@@ -18455,7 +17842,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-CUK" : [
@@ -18499,8 +17885,6 @@
   "MGB-DU" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-GDD" : [
@@ -18513,15 +17897,12 @@
   "MGB-GRG" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-GST" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-JAKK" : [
@@ -18535,7 +17916,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-JIS" : [
@@ -18549,7 +17929,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-JNG" : [
@@ -18563,7 +17942,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-JUA" : [
@@ -18598,7 +17976,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-KMO" : [
@@ -18612,7 +17989,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-KPB" : [
@@ -18626,7 +18002,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-LNA" : [
@@ -18639,14 +18014,12 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-MRI" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-MTR" : [
@@ -18674,8 +18047,6 @@
   "MGB-PI" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-PLM" : [
@@ -18695,7 +18066,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-PRP" : [
@@ -18709,14 +18079,11 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-PSG" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-PSM" : [
@@ -18742,7 +18109,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-RU" : [
@@ -18770,7 +18136,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-SUD" : [
@@ -18784,21 +18149,18 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-SW" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-TB" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-TEB" : [
@@ -18825,35 +18187,27 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-THI" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-TKO" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-TLM" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-TNG" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "MGB-TNT" : [
@@ -19197,17 +18551,14 @@
   "MRI-AC" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-AK" : [
     "AK",
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
-    "TB"
+    "KPB"
   ],
   "MRI-BJD" : [
     "BOO"
@@ -19216,41 +18567,33 @@
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-BKST" : [
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-BOI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST"
   ],
   "MRI-BOO" : [
     "BOO"
   ],
   "MRI-BPR" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
+  ],
+  "MRI-BST" : [
+    "BST",
+    "BST"
   ],
   "MRI-BUA" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-CBN" : [
@@ -19259,58 +18602,50 @@
   "MRI-CC" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-CIT" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "MRI-CJT" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-CKI" : [
     "BKS",
+    "BOO",
     "CKR",
+    "DP",
     "JAKK",
-    "KPB",
-    "TB"
+    "NMO"
   ],
   "MRI-CKR" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "MRI-CKY" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-CLT" : [
     "BOO"
   ],
   "MRI-CSK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-CTA" : [
     "BOO",
@@ -19319,17 +18654,15 @@
   "MRI-CTR" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-CUK" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-CW" : [
@@ -19339,12 +18672,8 @@
   ],
   "MRI-DAR" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-DP" : [
     "BOO",
@@ -19364,146 +18693,113 @@
   "MRI-DU" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
     "JAKK",
-    "KPB",
-    "TB"
+    "KPB"
   ],
   "MRI-GDD" : [
     "BKS",
+    "BOO",
     "CKR",
+    "DP",
     "JAKK",
-    "KPB",
-    "TB"
+    "NMO"
   ],
   "MRI-GRG" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST"
   ],
   "MRI-GST" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-JAKK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-JAY" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-JIS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-JMU" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-JNG" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-JTK" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-JUA" : [
     "BKS",
+    "BOO",
     "CKR",
+    "DP",
     "JAKK",
-    "KPB",
-    "TB"
+    "NMO"
   ],
   "MRI-KBY" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-KDS" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-KLD" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-KLDB" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-KMO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-KMT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-KPB" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
-    "TB"
+    "KPB"
   ],
   "MRI-KRI" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-LNA" : [
@@ -19513,25 +18809,21 @@
   ],
   "MRI-MGB" : [
     "BKS",
+    "BOO",
     "CKR",
+    "DP",
     "JAKK",
-    "KPB",
-    "TB"
+    "NMO"
   ],
   "MRI-MJ" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-MTR" : [
     "BKS",
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-NMO" : [
@@ -19539,33 +18831,25 @@
   ],
   "MRI-PDJ" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-PDRG" : [
     "NMO"
   ],
   "MRI-PI" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-PLM" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-POC" : [
     "BOO",
@@ -19575,34 +18859,26 @@
   "MRI-POK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-PRP" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-PSE" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-PSG" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-PSM" : [
     "BOO",
@@ -19617,84 +18893,57 @@
   "MRI-RJW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-RK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-RU" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-RW" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST"
   ],
   "MRI-SDM" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-SRP" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-SUD" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "KPB"
   ],
   "MRI-SUDB" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "KPB"
   ],
   "MRI-SW" : [
     "BKS",
+    "BOO",
     "CKR",
+    "DP",
     "JAKK",
-    "KPB",
-    "TB"
+    "NMO"
   ],
   "MRI-TB" : [
     "CKR",
     "JAKK",
-    "KPB",
     "TB"
   ],
   "MRI-TEB" : [
@@ -19704,62 +18953,41 @@
   ],
   "MRI-TEJ" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST",
+    "DU"
   ],
   "MRI-TGS" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-THB" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "KPB"
   ],
   "MRI-THI" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-TKO" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-TLM" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "MRI-TNG" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "JAKK",
-    "KPB",
-    "TB"
+    "BST"
   ],
   "MRI-TNT" : [
     "BOO",
@@ -19769,9 +18997,7 @@
   "MRI-TPK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB",
-    "TB"
+    "JAKK"
   ],
   "MRI-UI" : [
     "BOO",
@@ -19787,38 +19013,28 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-AK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "MTR-BJD" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-BKS" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
   "MTR-BKST" : [
     "AK",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -19826,31 +19042,24 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-BOO" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-BPR" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-BUA" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -19858,91 +19067,64 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CC" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-CIT" : [
     "AK",
     "CKR",
-    "KPB",
     "MRI"
   ],
   "MTR-CJT" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CKI" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CKR" : [
     "AK",
     "CKR",
-    "KPB",
     "MRI"
   ],
   "MTR-CKY" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-CLT" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CSK" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CTA" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CTR" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-CUK" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -19950,111 +19132,79 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-DAR" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-DP" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-DPB" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-DRN" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-DU" : [
     "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "MTR-GDD" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-GRG" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-GST" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-JAKK" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-JAY" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-JIS" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-JMU" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-JNG" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -20062,39 +19212,27 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-JUA" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-KBY" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-KDS" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-KLD" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -20102,7 +19240,6 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -20110,31 +19247,25 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-KMT" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-KPB" : [
     "AK",
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-KRI" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -20142,206 +19273,134 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-MGB" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-MJ" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-MRI" : [
     "AK",
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-NMO" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-PDJ" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-PDRG" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-PI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-PLM" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-POC" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-POK" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-PRP" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-PSE" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-PSG" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-PSM" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-PSMB" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-RJW" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-RK" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-RU" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-RW" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-SDM" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-SRP" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-SUD" : [
     "AK",
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-SUDB" : [
     "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "MTR-SW" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-TB" : [
     "AK",
     "CKR",
-    "KPB",
     "MRI",
     "TB"
   ],
@@ -20349,95 +19408,64 @@
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-TEJ" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-TGS" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-THB" : [
     "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "MTR-THI" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-TKO" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "AK"
   ],
   "MTR-TLM" : [
     "AK",
     "CKR",
-    "KPB",
     "MRI"
   ],
   "MTR-TNG" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-TNT" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-TPK" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-UI" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "MTR-UP" : [
     "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "NMO-AC" : [
     "JAKK"
@@ -20467,6 +19495,7 @@
     "JAKK"
   ],
   "NMO-CBN" : [
+    "DP",
     "JAKK"
   ],
   "NMO-CC" : [
@@ -20494,6 +19523,7 @@
     "JAKK"
   ],
   "NMO-CTA" : [
+    "DP",
     "JAKK"
   ],
   "NMO-CTR" : [
@@ -20509,6 +19539,7 @@
     "JAKK"
   ],
   "NMO-DP" : [
+    "DP",
     "JAKK"
   ],
   "NMO-DPB" : [
@@ -20593,6 +19624,7 @@
     "JAKK"
   ],
   "NMO-PDRG" : [
+    "DP",
     "JAKK"
   ],
   "NMO-PI" : [
@@ -21016,6 +20048,7 @@
     "JAKK"
   ],
   "PDRG-CTA" : [
+    "DP",
     "JAKK"
   ],
   "PDRG-CTR" : [
@@ -21031,6 +20064,7 @@
     "JAKK"
   ],
   "PDRG-DP" : [
+    "DP",
     "JAKK"
   ],
   "PDRG-DPB" : [
@@ -21211,253 +20245,334 @@
     "JAKK"
   ],
   "PI-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-BJD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-BKS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-BOI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-BOO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-BPR" : [
+    "BST",
     "TNG"
   ],
   "PI-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CKI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CLT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CSK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CTA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CUK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-CW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-DAR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-DPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-DRN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-DU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-GDD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-GST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JAKK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JAY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JMU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JNG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JTK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KBY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KDS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KLDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KMT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-KRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-LNA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-MGB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-MJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-MRI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-NMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PDJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-POC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-POK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PSG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-PSMB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-RJW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-RK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-RU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-RW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-SRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-SUD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-SUDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-SW" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TEB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TEJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TGS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-THB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-THI" : [
     "TNG"
   ],
   "PI-TKO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TNG" : [
     "TNG"
   ],
   "PI-TNT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-UI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PI-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PL-BBN" : [
     "YK"
@@ -21465,14 +20580,40 @@
   "PL-CE" : [
     "YK"
   ],
+  "PL-CRB" : [
+    "CRB"
+  ],
   "PL-DL" : [
     "YK"
+  ],
+  "PL-GG" : [
+    "MN",
+    "CRB"
   ],
   "PL-GW" : [
     "YK"
   ],
   "PL-JN" : [
     "YK"
+  ],
+  "PL-KDB" : [
+    "MN",
+    "CRB"
+  ],
+  "PL-KDO" : [
+    "SMO"
+  ],
+  "PL-KG" : [
+    "MN",
+    "CRB"
+  ],
+  "PL-KMR" : [
+    "MN",
+    "CRB"
+  ],
+  "PL-KRO" : [
+    "MN",
+    "CRB"
   ],
   "PL-KT" : [
     "YK"
@@ -21483,23 +20624,55 @@
   "PL-LPN" : [
     "YK"
   ],
+  "PL-MAG" : [
+    "MN",
+    "CRB"
+  ],
+  "PL-MAS" : [
+    "MN",
+    "CRB"
+  ],
   "PL-MGW" : [
     "YK"
+  ],
+  "PL-MN" : [
+    "MN",
+    "CRB"
+  ],
+  "PL-NGW" : [
+    "MN",
+    "CRB"
   ],
   "PL-PWS" : [
     "YK"
   ],
   "PL-SK" : [
+    "SK",
+    "SLO",
+    "SMO",
     "YK"
   ],
   "PL-SLO" : [
+    "SLO",
+    "SMO",
     "YK"
+  ],
+  "PL-SMO" : [
+    "SMO"
+  ],
+  "PL-SR" : [
+    "MN",
+    "CRB"
   ],
   "PL-SWT" : [
     "YK"
   ],
   "PL-WJ" : [
     "YK"
+  ],
+  "PL-WK" : [
+    "MN",
+    "CRB"
   ],
   "PL-WT" : [
     "YK"
@@ -23351,253 +22524,301 @@
     "KPB"
   ],
   "PSG-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-BJD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-BKS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-BOI" : [
+    "BST",
     "TNG"
   ],
   "PSG-BOO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-BPR" : [
+    "BST",
     "TNG"
   ],
   "PSG-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CKI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CLT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CSK" : [
-    "DU"
+    "MRI"
   ],
   "PSG-CTA" : [
-    "DU"
+    "MRI"
   ],
   "PSG-CTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-CUK" : [
-    "DU"
+    "MRI"
   ],
   "PSG-CW" : [
-    "DU"
+    "MRI"
   ],
   "PSG-DAR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-DPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-DRN" : [
-    "DU"
+    "MRI"
   ],
   "PSG-DU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-GDD" : [
-    "DU"
+    "MRI"
   ],
   "PSG-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-GST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-JAKK" : [
-    "DU"
+    "MRI"
   ],
   "PSG-JAY" : [
-    "DU"
+    "MRI"
   ],
   "PSG-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-JMU" : [
-    "DU"
+    "MRI"
   ],
   "PSG-JNG" : [
-    "DU"
+    "MRI"
   ],
   "PSG-JTK" : [
-    "DU"
+    "MRI"
   ],
   "PSG-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-KBY" : [
-    "DU"
+    "MRI"
   ],
   "PSG-KDS" : [
+    "BST",
     "TNG"
   ],
   "PSG-KLD" : [
-    "DU"
+    "MRI"
   ],
   "PSG-KLDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-KMO" : [
-    "DU"
+    "MRI"
   ],
   "PSG-KMT" : [
-    "DU"
+    "MRI"
   ],
   "PSG-KPB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-KRI" : [
-    "DU"
+    "MRI"
   ],
   "PSG-LNA" : [
-    "DU"
+    "MRI"
   ],
   "PSG-MGB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-MJ" : [
-    "DU"
+    "MRI"
   ],
   "PSG-MRI" : [
-    "DU"
+    "MRI"
   ],
   "PSG-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-NMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-PDJ" : [
-    "DU"
+    "MRI"
   ],
   "PSG-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-PI" : [
+    "BST",
     "TNG"
   ],
   "PSG-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-POC" : [
-    "DU"
+    "MRI"
   ],
   "PSG-POK" : [
-    "DU"
+    "MRI"
   ],
   "PSG-PRP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-PSE" : [
-    "DU"
+    "MRI"
   ],
   "PSG-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-PSMB" : [
-    "DU"
+    "MRI"
   ],
   "PSG-RJW" : [
-    "DU"
+    "MRI"
   ],
   "PSG-RK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-RU" : [
-    "DU"
+    "MRI"
   ],
   "PSG-RW" : [
+    "BST",
     "TNG"
   ],
   "PSG-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-SRP" : [
-    "DU"
+    "MRI"
   ],
   "PSG-SUD" : [
-    "DU"
+    "MRI"
   ],
   "PSG-SUDB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-SW" : [
-    "DU"
+    "MRI"
   ],
   "PSG-TB" : [
-    "DU"
+    "MRI"
   ],
   "PSG-TEB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-TEJ" : [
-    "DU"
+    "MRI"
   ],
   "PSG-TGS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-THB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-THI" : [
     "TNG"
   ],
   "PSG-TKO" : [
+    "BST",
     "TNG"
   ],
   "PSG-TLM" : [
-    "DU"
+    "MRI"
   ],
   "PSG-TNG" : [
     "TNG"
   ],
   "PSG-TNT" : [
-    "DU"
+    "MRI"
   ],
   "PSG-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-UI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSG-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "PSM-AC" : [
     "JAKK",
@@ -24340,8 +23561,7 @@
   ],
   "RJW-BKST" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-BOI" : [
     "BKS",
@@ -24358,8 +23578,7 @@
   "RJW-BPR" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-BUA" : [
     "BKS",
@@ -24370,14 +23589,12 @@
   "RJW-CBN" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-CC" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-CIT" : [
     "CKR",
@@ -24393,13 +23610,11 @@
   "RJW-CKI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-CKR" : [
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-CKY" : [
     "BKS",
@@ -24416,8 +23631,7 @@
   "RJW-CSK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-CTA" : [
     "BKS",
@@ -24440,8 +23654,7 @@
   "RJW-CW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-DAR" : [
     "BKS",
@@ -24452,14 +23665,12 @@
   "RJW-DP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-DPB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-DRN" : [
     "BKS",
@@ -24488,14 +23699,12 @@
   "RJW-GST" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-JAKK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-JAY" : [
     "BKS",
@@ -24512,26 +23721,22 @@
   "RJW-JMU" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-JNG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-JTK" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-JUA" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-KBY" : [
     "BKS",
@@ -24542,20 +23747,17 @@
   "RJW-KDS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-KLD" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-KLDB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-KMO" : [
     "BKS",
@@ -24566,8 +23768,7 @@
   "RJW-KMT" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-KPB" : [
     "BKS",
@@ -24578,8 +23779,7 @@
   "RJW-KRI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-LNA" : [
     "BKS",
@@ -24596,14 +23796,12 @@
   "RJW-MJ" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-MRI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-MTR" : [
     "BKS",
@@ -24614,14 +23812,12 @@
   "RJW-NMO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-PDJ" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-PDRG" : [
     "BKS",
@@ -24644,8 +23840,7 @@
   "RJW-POC" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-POK" : [
     "BKS",
@@ -24662,14 +23857,12 @@
   "RJW-PSE" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-PSG" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-PSM" : [
     "BKS",
@@ -24698,14 +23891,12 @@
   "RJW-RW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-SDM" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-SRP" : [
     "BKS",
@@ -24728,8 +23919,7 @@
   "RJW-SW" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-TB" : [
     "CKR",
@@ -24739,8 +23929,7 @@
   "RJW-TEB" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-TEJ" : [
     "BKS",
@@ -24751,8 +23940,7 @@
   "RJW-TGS" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-THB" : [
     "BKS",
@@ -24769,8 +23957,7 @@
   "RJW-TKO" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-TLM" : [
     "CKR",
@@ -24798,14 +23985,12 @@
   "RJW-UI" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RJW-UP" : [
     "BKS",
     "CKR",
-    "JAKK",
-    "KPB"
+    "JAKK"
   ],
   "RK-AC" : [
     "THB"
@@ -25341,253 +24526,310 @@
     "THB"
   ],
   "RW-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-BJD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-BKS" : [
-    "DU"
+    "MRI"
   ],
   "RW-BKST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-BOI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-BOO" : [
-    "DU"
+    "BOO",
+    "MRI"
   ],
   "RW-BPR" : [
+    "BST",
     "TNG"
   ],
+  "RW-BST" : [
+    "BST"
+  ],
   "RW-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CJT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CKI" : [
-    "DU"
+    "MRI"
   ],
   "RW-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CLT" : [
-    "DU"
+    "MRI"
   ],
   "RW-CSK" : [
-    "DU"
+    "MRI"
   ],
   "RW-CTA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CTR" : [
-    "DU"
+    "MRI"
   ],
   "RW-CUK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-CW" : [
-    "DU"
+    "MRI"
   ],
   "RW-DAR" : [
-    "DU"
+    "MRI"
   ],
   "RW-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-DPB" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "RW-DRN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-DU" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "RW-GDD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-GST" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-JAKK" : [
-    "DU"
+    "MRI"
   ],
   "RW-JAY" : [
-    "DU"
+    "MRI"
   ],
   "RW-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-JMU" : [
-    "DU"
+    "MRI"
   ],
   "RW-JNG" : [
-    "DU"
+    "MRI"
   ],
   "RW-JTK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-KBY" : [
-    "DU"
+    "MRI"
   ],
   "RW-KDS" : [
+    "BST",
     "TNG"
   ],
   "RW-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-KLDB" : [
-    "DU"
+    "MRI"
   ],
   "RW-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-KMT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-KPB" : [
-    "DU"
+    "MRI"
   ],
   "RW-KRI" : [
-    "DU"
+    "MRI"
   ],
   "RW-LNA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-MGB" : [
-    "DU"
+    "MRI"
   ],
   "RW-MJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-MRI" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "RW-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-NMO" : [
-    "DU"
+    "MRI"
   ],
   "RW-PDJ" : [
-    "DU"
+    "MRI"
   ],
   "RW-PDRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-PI" : [
+    "BST",
     "TNG"
   ],
   "RW-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-POC" : [
-    "DU"
+    "MRI"
   ],
   "RW-POK" : [
-    "DU"
+    "MRI"
   ],
   "RW-PRP" : [
-    "DU"
+    "MRI"
   ],
   "RW-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-PSG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-PSMB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-RJW" : [
-    "DU"
+    "MRI"
   ],
   "RW-RK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-RU" : [
-    "DU"
+    "MRI"
   ],
   "RW-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-SRP" : [
-    "DU"
+    "MRI"
   ],
   "RW-SUD" : [
-    "DU"
+    "MRI"
   ],
   "RW-SUDB" : [
-    "DU"
+    "BOO",
+    "DU",
+    "MRI"
   ],
   "RW-SW" : [
-    "DU"
+    "MRI"
   ],
   "RW-TB" : [
-    "DU"
+    "MRI"
   ],
   "RW-TEB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-TEJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-TGS" : [
-    "DU"
+    "MRI"
   ],
   "RW-THB" : [
-    "DU"
+    "MRI"
   ],
   "RW-THI" : [
     "TNG"
   ],
   "RW-TKO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-TLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-TNG" : [
     "TNG"
   ],
   "RW-TNT" : [
-    "DU"
+    "MRI"
   ],
   "RW-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-UI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "RW-UP" : [
-    "DU"
+    "MRI"
   ],
   "SDM-AC" : [
     "THB"
@@ -25862,14 +25104,40 @@
   "SK-CE" : [
     "YK"
   ],
+  "SK-CRB" : [
+    "CRB"
+  ],
   "SK-DL" : [
     "YK"
+  ],
+  "SK-GG" : [
+    "MN",
+    "CRB"
   ],
   "SK-GW" : [
     "YK"
   ],
   "SK-JN" : [
     "YK"
+  ],
+  "SK-KDB" : [
+    "MN",
+    "CRB"
+  ],
+  "SK-KDO" : [
+    "SMO"
+  ],
+  "SK-KG" : [
+    "MN",
+    "CRB"
+  ],
+  "SK-KMR" : [
+    "MN",
+    "CRB"
+  ],
+  "SK-KRO" : [
+    "MN",
+    "CRB"
   ],
   "SK-KT" : [
     "YK"
@@ -25880,23 +25148,53 @@
   "SK-LPN" : [
     "YK"
   ],
+  "SK-MAG" : [
+    "MN",
+    "CRB"
+  ],
+  "SK-MAS" : [
+    "MN",
+    "CRB"
+  ],
   "SK-MGW" : [
     "YK"
   ],
+  "SK-MN" : [
+    "MN",
+    "CRB"
+  ],
+  "SK-NGW" : [
+    "MN",
+    "CRB"
+  ],
   "SK-PL" : [
+    "CRB",
+    "MN",
     "PL"
   ],
   "SK-PWS" : [
     "YK"
   ],
   "SK-SLO" : [
+    "SMO",
     "YK"
+  ],
+  "SK-SMO" : [
+    "SMO"
+  ],
+  "SK-SR" : [
+    "MN",
+    "CRB"
   ],
   "SK-SWT" : [
     "YK"
   ],
   "SK-WJ" : [
     "YK"
+  ],
+  "SK-WK" : [
+    "MN",
+    "CRB"
   ],
   "SK-WT" : [
     "YK"
@@ -25910,14 +25208,40 @@
   "SLO-CE" : [
     "YK"
   ],
+  "SLO-CRB" : [
+    "CRB"
+  ],
   "SLO-DL" : [
     "YK"
+  ],
+  "SLO-GG" : [
+    "MN",
+    "CRB"
   ],
   "SLO-GW" : [
     "YK"
   ],
   "SLO-JN" : [
     "YK"
+  ],
+  "SLO-KDB" : [
+    "MN",
+    "CRB"
+  ],
+  "SLO-KDO" : [
+    "SMO"
+  ],
+  "SLO-KG" : [
+    "MN",
+    "CRB"
+  ],
+  "SLO-KMR" : [
+    "MN",
+    "CRB"
+  ],
+  "SLO-KRO" : [
+    "MN",
+    "CRB"
   ],
   "SLO-KT" : [
     "YK"
@@ -25928,23 +25252,54 @@
   "SLO-LPN" : [
     "YK"
   ],
+  "SLO-MAG" : [
+    "MN",
+    "CRB"
+  ],
+  "SLO-MAS" : [
+    "MN",
+    "CRB"
+  ],
   "SLO-MGW" : [
     "YK"
   ],
+  "SLO-MN" : [
+    "MN",
+    "CRB"
+  ],
+  "SLO-NGW" : [
+    "MN",
+    "CRB"
+  ],
   "SLO-PL" : [
+    "CRB",
+    "MN",
     "PL"
   ],
   "SLO-PWS" : [
     "YK"
   ],
   "SLO-SK" : [
+    "CRB",
+    "MN",
     "PL"
+  ],
+  "SLO-SMO" : [
+    "SMO"
+  ],
+  "SLO-SR" : [
+    "MN",
+    "CRB"
   ],
   "SLO-SWT" : [
     "YK"
   ],
   "SLO-WJ" : [
     "YK"
+  ],
+  "SLO-WK" : [
+    "MN",
+    "CRB"
   ],
   "SLO-WT" : [
     "YK"
@@ -26216,1270 +25571,899 @@
   "SUD-AC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-AK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "SUD-BJD" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-BKS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-BKST" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-BOI" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-BOO" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUD-BPR" : [
     "AK",
     "BKS",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
+  ],
+  "SUD-BPR" : [
+    "BST"
   ],
   "SUD-BUA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CBN" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CC" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CIT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CJT" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CKI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CKR" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CKY" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-CLT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CSK" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CTA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CTR" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CUK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-CW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-DAR" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-DP" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-DPB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-DRN" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-DU" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-GDD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-GRG" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUD-GST" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-JAKK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-JAY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-JIS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-JMU" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-JNG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-JTK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-JUA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KBY" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KDS" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUD-KLD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KLDB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KMO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KMT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KPB" : [
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-KRI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-LNA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-MGB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-MJ" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-MRI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-MTR" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUD-NMO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PDJ" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PDRG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PI" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PLM" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-POC" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-POK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PRP" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PSE" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PSG" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PSM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-PSMB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-RJW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-RK" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-RU" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-RW" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUD-SDM" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-SRP" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-SUDB" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "SUD-SW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TEB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TEJ" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TGS" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUD-THB" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "SUD-THI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUD-TKO" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TLM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TNG" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TNT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-TPK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-UI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUD-UP" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-AC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-AK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "SUDB-BJD" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-BKS" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-BKST" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-BOI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUDB-BOO" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-BPR" : [
     "AK",
     "BKS",
+    "BOO",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
+  ],
+  "SUDB-BPR" : [
+    "BST"
+  ],
+  "SUDB-BST" : [
+    "BST",
+    "BST"
   ],
   "SUDB-BUA" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-CBN" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-CC" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-CIT" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "SUDB-CJT" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-CKI" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-CKR" : [
-    "CKR",
-    "KPB"
-  ],
-  "SUDB-CKY" : [
     "AK",
     "BKS",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
+  ],
+  "SUDB-CKR" : [
+    "CKR"
+  ],
+  "SUDB-CKY" : [
+    "AK",
+    "BST",
+    "DU"
   ],
   "SUDB-CLT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-CSK" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-CTA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-CTR" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-CUK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-CW" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-DAR" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-DP" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-DPB" : [
     "BKS",
+    "BOO",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-DRN" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-DU" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-GDD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-GRG" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUDB-GST" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-JAKK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-JAY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-JIS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-JMU" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-JNG" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-JTK" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-JUA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-KBY" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-KDS" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUDB-KLD" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-KLDB" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-KMO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-KMT" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-KPB" : [
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-KRI" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-LNA" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-MGB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-MJ" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-MRI" : [
     "BKS",
+    "BOO",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-MTR" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-NMO" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-PDJ" : [
     "AK",
     "BKS",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
+  ],
+  "SUDB-PDJ" : [
+    "AK",
+    "BST",
+    "DU"
   ],
   "SUDB-PDRG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-PI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUDB-PLM" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-POC" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-POK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-PRP" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-PSE" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-PSG" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-PSM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-PSMB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-RJW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-RK" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-RU" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-RW" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "SUDB-SDM" : [
     "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST",
+    "DU"
   ],
   "SUDB-SRP" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-SUD" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-SW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-TB" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "SUDB-TEB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-TEJ" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-TGS" : [
     "AK",
     "BKS",
+    "BST",
     "CKR",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-THB" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-THI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-TKO" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-TLM" : [
-    "CKR",
     "KPB"
   ],
+  "SUDB-THI" : [
+    "BKS",
+    "BST",
+    "CKR",
+    "MRI"
+  ],
+  "SUDB-TKO" : [
+    "BKS",
+    "BST",
+    "CKR",
+    "MRI"
+  ],
+  "SUDB-TLM" : [
+    "CKR"
+  ],
   "SUDB-TNG" : [
+    "BST"
+  ],
+  "SUDB-TNT" : [
     "AK",
     "BKS",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "SUDB-TNT" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-TPK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-UI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SUDB-UP" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "SW-AC" : [
     "BOO",
@@ -27491,8 +26475,6 @@
   "SW-AK" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-BJD" : [
@@ -27545,15 +26527,12 @@
   "SW-CC" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-CIT" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-CJT" : [
@@ -27574,7 +26553,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-CKY" : [
@@ -27623,8 +26601,6 @@
   "SW-DAR" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-DP" : [
@@ -27662,8 +26638,6 @@
   "SW-GRG" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-GST" : [
@@ -27684,7 +26658,6 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-JIS" : [
@@ -27697,8 +26670,6 @@
   "SW-JMU" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-JNG" : [
@@ -27725,15 +26696,11 @@
   "SW-KBY" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-KDS" : [
     "BOO",
     "DP",
-    "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-KLD" : [
@@ -27747,21 +26714,18 @@
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-KMO" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-KMT" : [
     "BOO",
     "DP",
     "JAKK",
-    "MRI",
     "NMO"
   ],
   "SW-KPB" : [
@@ -28237,7 +27201,6 @@
   "TB-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TB-GRG" : [
@@ -28248,6 +27211,7 @@
   ],
   "TB-GST" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -28255,13 +27219,11 @@
   "TB-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TB-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TB-JIS" : [
@@ -28291,7 +27253,6 @@
   "TB-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TB-KBY" : [
@@ -28320,12 +27281,14 @@
   ],
   "TB-KMO" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "TB-KMT" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -28351,7 +27314,6 @@
   "TB-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TB-MJ" : [
@@ -28410,6 +27372,7 @@
   ],
   "TB-POK" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -28422,6 +27385,7 @@
   ],
   "TB-PSE" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -28495,7 +27459,6 @@
   "TB-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TB-TEB" : [
@@ -29428,73 +28391,47 @@
   "THB-AC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-AK" : [
     "AK",
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-BJD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-BKS" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-BKST" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-BOI" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "THB-BOO" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "THB-BPR" : [
     "AK",
     "BKS",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
+  ],
+  "THB-BPR" : [
+    "BST"
   ],
   "THB-BUA" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-CBN" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-CC" : [
     "PRP",
@@ -29502,33 +28439,29 @@
     "TGS"
   ],
   "THB-CIT" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "THB-CJT" : [
     "RK",
     "TGS"
   ],
   "THB-CKI" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-CKR" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "THB-CKY" : [
     "RK"
   ],
   "THB-CLT" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-CSK" : [
     "PRP",
@@ -29536,27 +28469,23 @@
     "TGS"
   ],
   "THB-CTA" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-CTR" : [
     "RK"
   ],
   "THB-CUK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-CW" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-DAR" : [
     "RK",
@@ -29565,75 +28494,53 @@
   "THB-DP" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-DPB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-DRN" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-DU" : [
     "AK",
-    "BKS",
-    "CKR",
+    "BST",
     "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "KPB"
   ],
   "THB-GDD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-GRG" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-GST" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-JAKK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-JAY" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-JIS" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-JMU" : [
     "PRP",
@@ -29643,9 +28550,7 @@
   ],
   "THB-JNG" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-JTK" : [
     "PRP",
@@ -29653,11 +28558,10 @@
     "TGS"
   ],
   "THB-JUA" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-KBY" : [
     "PRP",
@@ -29666,88 +28570,66 @@
     "TGS"
   ],
   "THB-KDS" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-KLD" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-KLDB" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-KMO" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-KMT" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-KPB" : [
     "BKS",
     "CKR",
     "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-KRI" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-LNA" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-MGB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-MJ" : [
     "RK"
   ],
   "THB-MRI" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-MTR" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-NMO" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-PDJ" : [
     "PRP",
@@ -29758,18 +28640,13 @@
   "THB-PDRG" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-PI" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-PLM" : [
     "PRP",
@@ -29780,15 +28657,11 @@
   "THB-POC" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-POK" : [
     "BKS",
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-PRP" : [
     "PRP",
@@ -29798,39 +28671,29 @@
   "THB-PSE" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-PSG" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-PSM" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-PSMB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-RJW" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-RK" : [
     "RK"
@@ -29842,13 +28705,10 @@
     "TGS"
   ],
   "THB-RW" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-SDM" : [
     "PRP",
@@ -29865,35 +28725,27 @@
   "THB-SUD" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-SUDB" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-SW" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-TB" : [
-    "CKR",
-    "KPB",
-    "TB"
+    "CKR"
   ],
   "THB-TEB" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-TEJ" : [
     "RK",
@@ -29904,63 +28756,44 @@
     "TGS"
   ],
   "THB-THI" : [
-    "AK",
     "BKS",
+    "BST",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-TKO" : [
-    "AK",
-    "BKS",
-    "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
+    "BST"
   ],
   "THB-TLM" : [
-    "CKR",
-    "KPB"
+    "CKR"
   ],
   "THB-TNG" : [
+    "BKS",
+    "BST",
+    "CKR",
+    "MRI"
+  ],
+  "THB-TNT" : [
     "AK",
     "BKS",
     "CKR",
-    "DU",
-    "KPB",
-    "MRI",
-    "TB"
-  ],
-  "THB-TNT" : [
-    "BKS",
-    "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-TPK" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-UI" : [
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THB-UP" : [
+    "AK",
     "BKS",
     "CKR",
-    "KPB",
-    "MRI",
-    "TB"
+    "MRI"
   ],
   "THI-AC" : [
     "DU"
@@ -30212,253 +29045,293 @@
     "DU"
   ],
   "TKO-AC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-AK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-BJD" : [
-    "DU"
+    "MRI"
   ],
   "TKO-BKS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-BKST" : [
-    "DU"
+    "MRI"
   ],
   "TKO-BOI" : [
+    "BST",
     "TNG"
   ],
   "TKO-BOO" : [
-    "DU"
+    "MRI"
   ],
   "TKO-BPR" : [
+    "BST",
     "TNG"
   ],
   "TKO-BUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CBN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CC" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CIT" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CJT" : [
-    "DU"
+    "MRI"
   ],
   "TKO-CKI" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CKR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CKY" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CLT" : [
-    "DU"
+    "MRI"
   ],
   "TKO-CSK" : [
-    "DU"
+    "MRI"
   ],
   "TKO-CTA" : [
-    "DU"
+    "MRI"
   ],
   "TKO-CTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CUK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-CW" : [
-    "DU"
+    "MRI"
   ],
   "TKO-DAR" : [
-    "DU"
+    "MRI"
   ],
   "TKO-DP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-DPB" : [
-    "DU"
+    "MRI"
   ],
   "TKO-DRN" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-DU" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-GDD" : [
-    "DU"
+    "MRI"
   ],
   "TKO-GRG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-GST" : [
-    "DU"
+    "MRI"
   ],
   "TKO-JAKK" : [
-    "DU"
+    "MRI"
   ],
   "TKO-JAY" : [
-    "DU"
+    "MRI"
   ],
   "TKO-JIS" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-JMU" : [
-    "DU"
+    "MRI"
   ],
   "TKO-JNG" : [
-    "DU"
+    "MRI"
   ],
   "TKO-JTK" : [
-    "DU"
+    "MRI"
   ],
   "TKO-JUA" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-KBY" : [
-    "DU"
+    "MRI"
   ],
   "TKO-KDS" : [
+    "BST",
     "TNG"
   ],
   "TKO-KLD" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-KLDB" : [
-    "DU"
+    "MRI"
   ],
   "TKO-KMO" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-KMT" : [
-    "DU"
+    "MRI"
   ],
   "TKO-KPB" : [
-    "DU"
+    "MRI"
   ],
   "TKO-KRI" : [
-    "DU"
+    "MRI"
   ],
   "TKO-LNA" : [
-    "DU"
+    "MRI"
   ],
   "TKO-MGB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-MJ" : [
-    "DU"
+    "MRI"
   ],
   "TKO-MRI" : [
-    "DU"
+    "MRI"
   ],
   "TKO-MTR" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-NMO" : [
-    "DU"
+    "MRI"
   ],
   "TKO-PDJ" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-PDRG" : [
-    "DU"
+    "MRI"
   ],
   "TKO-PI" : [
+    "BST",
     "TNG"
   ],
   "TKO-PLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-POC" : [
-    "DU"
+    "MRI"
   ],
   "TKO-POK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-PRP" : [
-    "DU"
+    "MRI"
   ],
   "TKO-PSE" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-PSG" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-PSM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-PSMB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-RJW" : [
-    "DU"
+    "MRI"
   ],
   "TKO-RK" : [
-    "DU"
+    "MRI"
   ],
   "TKO-RU" : [
-    "DU"
+    "MRI"
   ],
   "TKO-RW" : [
+    "BST",
     "TNG"
   ],
   "TKO-SDM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-SRP" : [
-    "DU"
+    "MRI"
   ],
   "TKO-SUD" : [
-    "DU"
+    "MRI"
   ],
   "TKO-SUDB" : [
-    "DU"
+    "MRI"
   ],
   "TKO-SW" : [
-    "DU"
+    "MRI"
   ],
   "TKO-TB" : [
-    "DU"
+    "MRI"
   ],
   "TKO-TEB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-TEJ" : [
-    "DU"
+    "MRI"
   ],
   "TKO-TGS" : [
-    "DU"
+    "MRI"
   ],
   "TKO-THB" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-THI" : [
     "TNG"
   ],
   "TKO-TLM" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-TNG" : [
     "TNG"
   ],
   "TKO-TNT" : [
-    "DU"
+    "MRI"
   ],
   "TKO-TPK" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TKO-UI" : [
-    "DU"
+    "MRI"
   ],
   "TKO-UP" : [
-    "DU"
+    "DU",
+    "MRI"
   ],
   "TLM-AC" : [
     "AK",
@@ -30468,14 +29341,11 @@
   ],
   "TLM-AK" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "TLM-BJD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-BKS" : [
@@ -30491,22 +29361,15 @@
     "MRI"
   ],
   "TLM-BOI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-BOO" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-BPR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-BUA" : [
     "AK",
@@ -30517,7 +29380,6 @@
   "TLM-CBN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-CC" : [
@@ -30556,7 +29418,6 @@
   "TLM-CLT" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-CSK" : [
@@ -30586,14 +29447,10 @@
   "TLM-CW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-DAR" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-DP" : [
     "AK",
@@ -30610,7 +29467,6 @@
   "TLM-DRN" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-DU" : [
@@ -30622,17 +29478,14 @@
   "TLM-GDD" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-GRG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-GST" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -30640,13 +29493,11 @@
   "TLM-JAKK" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-JAY" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-JIS" : [
@@ -30676,7 +29527,6 @@
   "TLM-JUA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-KBY" : [
@@ -30711,6 +29561,7 @@
   ],
   "TLM-KMT" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -30730,13 +29581,11 @@
   "TLM-LNA" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-MGB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-MJ" : [
@@ -30776,16 +29625,10 @@
     "MRI"
   ],
   "TLM-PI" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-PLM" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-POC" : [
     "AK",
@@ -30795,6 +29638,7 @@
   ],
   "TLM-POK" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
@@ -30807,15 +29651,13 @@
   ],
   "TLM-PSE" : [
     "AK",
+    "CKR",
     "JAKK",
     "KPB",
     "MRI"
   ],
   "TLM-PSG" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-PSM" : [
     "AK",
@@ -30826,7 +29668,6 @@
   "TLM-PSMB" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-RJW" : [
@@ -30836,16 +29677,10 @@
     "MRI"
   ],
   "TLM-RK" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-RU" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-RW" : [
     "AK",
@@ -30860,10 +29695,7 @@
     "MRI"
   ],
   "TLM-SRP" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-SUD" : [
     "AK",
@@ -30880,7 +29712,6 @@
   "TLM-SW" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-TB" : [
@@ -30909,9 +29740,7 @@
   ],
   "TLM-THB" : [
     "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "KPB"
   ],
   "TLM-THI" : [
     "AK",
@@ -30920,10 +29749,7 @@
     "MRI"
   ],
   "TLM-TKO" : [
-    "AK",
-    "JAKK",
-    "KPB",
-    "MRI"
+    "AK"
   ],
   "TLM-TNG" : [
     "AK",
@@ -30946,7 +29772,6 @@
   "TLM-UI" : [
     "AK",
     "JAKK",
-    "KPB",
     "MRI"
   ],
   "TLM-UP" : [
@@ -32457,12 +31282,17 @@
     "YK"
   ],
   "WJ-JN" : [
+    "KM",
     "KTA"
+  ],
+  "WJ-KM" : [
+    "KM"
   ],
   "WJ-KT" : [
     "YK"
   ],
   "WJ-KTA" : [
+    "KM",
     "KTA"
   ],
   "WJ-LPN" : [
@@ -32474,13 +31304,22 @@
   "WJ-PL" : [
     "YK"
   ],
+  "WJ-PTN" : [
+    "YK"
+  ],
   "WJ-PWS" : [
+    "YK"
+  ],
+  "WJ-RWL" : [
     "YK"
   ],
   "WJ-SK" : [
     "YK"
   ],
   "WJ-SLO" : [
+    "YK"
+  ],
+  "WJ-STL" : [
     "YK"
   ],
   "WJ-SWT" : [
@@ -32505,12 +31344,17 @@
     "YK"
   ],
   "WT-JN" : [
+    "KM",
     "KTA"
+  ],
+  "WT-KM" : [
+    "KM"
   ],
   "WT-KT" : [
     "YK"
   ],
   "WT-KTA" : [
+    "KM",
     "KTA"
   ],
   "WT-LPN" : [
@@ -32535,9 +31379,19 @@
     "YK"
   ],
   "WT-WJ" : [
+    "KM",
     "KTA"
   ],
+  "WT-YIA" : [
+    "YIA"
+  ],
   "WT-YK" : [
+    "YK"
+  ],
+  "YIA-WT" : [
+    "YK"
+  ],
+  "YIA-YK" : [
     "YK"
   ],
   "YK-BBN" : [
@@ -32553,12 +31407,17 @@
     "PL"
   ],
   "YK-JN" : [
+    "KM",
     "KTA"
+  ],
+  "YK-KM" : [
+    "KM"
   ],
   "YK-KT" : [
     "PL"
   ],
   "YK-KTA" : [
+    "KM",
     "KTA"
   ],
   "YK-LPN" : [
@@ -32570,8 +31429,14 @@
   "YK-PL" : [
     "PL"
   ],
+  "YK-PTN" : [
+    "KM"
+  ],
   "YK-PWS" : [
     "PL"
+  ],
+  "YK-RWL" : [
+    "KM"
   ],
   "YK-SK" : [
     "PL"
@@ -32579,13 +31444,22 @@
   "YK-SLO" : [
     "PL"
   ],
+  "YK-STL" : [
+    "KM"
+  ],
   "YK-SWT" : [
     "PL"
   ],
   "YK-WJ" : [
+    "KM",
     "KTA"
   ],
   "YK-WT" : [
-    "KTA"
+    "KM",
+    "KTA",
+    "YIA"
+  ],
+  "YK-YIA" : [
+    "YIA"
   ]
 }

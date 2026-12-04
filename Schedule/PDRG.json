@@ -1,172 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "JAKK",
-      "dest_station_name" : "JAKARTAKOTA",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "05:09:00",
-          "train_no" : "1501"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "06:08:00",
-          "train_no" : "1503"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "07:09:00",
-          "train_no" : "1505"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "08:03:00",
-          "train_no" : "1507"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "09:29:00",
-          "train_no" : "1509"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "10:33:00",
-          "train_no" : "1511"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "11:34:00",
-          "train_no" : "1513"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "12:49:00",
-          "train_no" : "1515A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "13:58:00",
-          "train_no" : "1517"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "15:03:00",
-          "train_no" : "1519"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "16:15:00",
-          "train_no" : "1521"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "17:08:00",
-          "train_no" : "1523"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "18:15:00",
-          "train_no" : "1525"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "19:30:00",
-          "train_no" : "1527"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "20:40:00",
-          "train_no" : "1529"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "NAMBO-JAKARTAKOTA",
-          "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "22:09:00",
-          "train_no" : "1531"
-        }
-      ]
-    },
-    {
       "dest_station" : "NMO",
       "dest_station_name" : "NAMBO",
       "trains" : [
@@ -177,7 +11,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "04:28:00",
+          "time_at_station" : "04:22:00",
           "train_no" : "1500"
         },
         {
@@ -187,7 +21,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "05:23:00",
+          "time_at_station" : "05:30:00",
           "train_no" : "1502"
         },
         {
@@ -197,7 +31,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "06:29:00",
+          "time_at_station" : "06:39:00",
           "train_no" : "1504"
         },
         {
@@ -207,7 +41,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "07:24:00",
+          "time_at_station" : "07:28:00",
           "train_no" : "1506"
         },
         {
@@ -217,7 +51,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "08:48:00",
+          "time_at_station" : "08:38:00",
           "train_no" : "1508"
         },
         {
@@ -227,7 +61,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "09:53:00",
+          "time_at_station" : "09:45:00",
           "train_no" : "1510"
         },
         {
@@ -237,7 +71,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "10:46:00",
+          "time_at_station" : "10:47:00",
           "train_no" : "1512"
         },
         {
@@ -247,7 +81,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "12:03:00",
+          "time_at_station" : "11:50:00",
           "train_no" : "1514"
         },
         {
@@ -257,7 +91,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "13:09:00",
+          "time_at_station" : "13:03:00",
           "train_no" : "1516"
         },
         {
@@ -267,7 +101,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "14:17:00",
+          "time_at_station" : "14:06:00",
           "train_no" : "1518"
         },
         {
@@ -277,7 +111,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "15:24:00",
+          "time_at_station" : "15:06:00",
           "train_no" : "1520"
         },
         {
@@ -287,7 +121,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "16:29:00",
+          "time_at_station" : "16:15:00",
           "train_no" : "1522"
         },
         {
@@ -297,7 +131,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "17:35:00",
+          "time_at_station" : "17:14:00",
           "train_no" : "1524"
         },
         {
@@ -307,7 +141,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "18:53:00",
+          "time_at_station" : "18:13:00",
           "train_no" : "1526"
         },
         {
@@ -317,7 +151,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "20:02:00",
+          "time_at_station" : "19:16:00",
           "train_no" : "1528"
         },
         {
@@ -327,11 +161,223 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "PONDOK RAJEG",
-          "time_at_station" : "21:22:00",
+          "time_at_station" : "20:11:00",
           "train_no" : "1530"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "21:09:00",
+          "train_no" : "1532"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "22:26:00",
+          "train_no" : "1534"
+        }
+      ]
+    },
+    {
+      "dest_station" : "DP",
+      "dest_station_name" : "DEPOK",
+      "trains" : [
+        {
+          "color" : "#F76114",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-DEPOK",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "23:05:00",
+          "train_no" : "1535"
+        }
+      ]
+    },
+    {
+      "dest_station" : "JAKK",
+      "dest_station_name" : "JAKARTAKOTA",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "05:10:00",
+          "train_no" : "1501"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "06:10:00",
+          "train_no" : "1503"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "07:15:00",
+          "train_no" : "1505"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "08:14:00",
+          "train_no" : "1507"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "09:21:00",
+          "train_no" : "1509"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "10:23:00",
+          "train_no" : "1511"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "11:31:00",
+          "train_no" : "1513"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "12:30:00",
+          "train_no" : "1515"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "13:44:00",
+          "train_no" : "1517"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "14:45:00",
+          "train_no" : "1519"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "15:45:00",
+          "train_no" : "1521"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "16:52:00",
+          "train_no" : "1523"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "18:00:00",
+          "train_no" : "1525"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "18:53:00",
+          "train_no" : "1527"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "19:52:00",
+          "train_no" : "1529"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "20:56:00",
+          "train_no" : "1531"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "PONDOK RAJEG",
+          "time_at_station" : "22:08:00",
+          "train_no" : "1533"
         }
       ]
     }
   ],
-  "timestamp" : 1794990201
+  "timestamp" : 1796389510
 }

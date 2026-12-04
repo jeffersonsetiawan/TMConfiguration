@@ -18,7 +18,7 @@
         "line" : 11,
         "station_id" : "KMT",
         "station_name" : "Kramat",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -38,7 +38,7 @@
         "line" : 1,
         "station_id" : "JNG",
         "station_name" : "Jatinegara",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -68,7 +68,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       }
     ],
@@ -90,7 +90,7 @@
         "line" : 11,
         "station_id" : "PSE",
         "station_name" : "Pasar Senen",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -110,7 +110,7 @@
         "line" : 11,
         "station_id" : "RJW",
         "station_name" : "Rajawali",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -150,7 +150,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -160,7 +160,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -170,7 +170,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -180,7 +180,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -190,7 +190,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ],
@@ -212,7 +212,7 @@
         "line" : 11,
         "station_id" : "PSE",
         "station_name" : "Pasar Senen",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -232,7 +232,7 @@
         "line" : 11,
         "station_id" : "RJW",
         "station_name" : "Rajawali",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -322,7 +322,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       }
     ]

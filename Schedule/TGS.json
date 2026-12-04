@@ -1,6 +1,592 @@
 {
   "data" : [
     {
+      "dest_station" : "RK",
+      "dest_station_name" : "RANGKASBITUNG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "00:14:00",
+          "train_no" : "1798"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "00:25:00",
+          "train_no" : "1800"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "00:45:00",
+          "train_no" : "1804"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "04:34:00",
+          "train_no" : "1600"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "04:57:00",
+          "train_no" : "1602"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "05:36:00",
+          "train_no" : "1604"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "06:03:00",
+          "train_no" : "1608"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "06:25:00",
+          "train_no" : "1610"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "06:38:00",
+          "train_no" : "1612"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "07:05:00",
+          "train_no" : "1616"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "07:25:00",
+          "train_no" : "1620"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "07:45:00",
+          "train_no" : "1624"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "08:05:00",
+          "train_no" : "1628"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "08:25:00",
+          "train_no" : "1632"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "08:45:00",
+          "train_no" : "1636"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "09:06:00",
+          "train_no" : "1640"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "09:26:00",
+          "train_no" : "1644"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "09:50:00",
+          "train_no" : "1648"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "10:12:00",
+          "train_no" : "1652"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "10:32:00",
+          "train_no" : "1656"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "10:52:00",
+          "train_no" : "1660"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "11:12:00",
+          "train_no" : "1664"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "11:32:00",
+          "train_no" : "1668"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "11:52:00",
+          "train_no" : "1672"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "12:14:00",
+          "train_no" : "1676"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "12:34:00",
+          "train_no" : "1680"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "12:52:00",
+          "train_no" : "1682"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "13:18:00",
+          "train_no" : "1686"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "13:42:00",
+          "train_no" : "1690"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "14:07:00",
+          "train_no" : "1694"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "14:34:00",
+          "train_no" : "1698"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "14:58:00",
+          "train_no" : "1700"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "15:11:00",
+          "train_no" : "1702"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "15:34:00",
+          "train_no" : "1706"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "15:54:00",
+          "train_no" : "1710"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "16:15:00",
+          "train_no" : "1714"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "16:28:00",
+          "train_no" : "1716"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "16:51:00",
+          "train_no" : "1720"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "17:15:00",
+          "train_no" : "1724"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "17:35:00",
+          "train_no" : "1728"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "17:55:00",
+          "train_no" : "1732"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "18:15:00",
+          "train_no" : "1736"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "18:35:00",
+          "train_no" : "1740"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "18:56:00",
+          "train_no" : "1744"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "19:15:00",
+          "train_no" : "1748"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "19:35:00",
+          "train_no" : "1752"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "20:02:00",
+          "train_no" : "1756"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "20:22:00",
+          "train_no" : "1760"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "20:42:00",
+          "train_no" : "1764"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "21:04:00",
+          "train_no" : "1768"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "21:25:00",
+          "train_no" : "1772"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "21:38:00",
+          "train_no" : "1774"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "21:58:00",
+          "train_no" : "1778"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "22:25:00",
+          "train_no" : "1782"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "22:40:00",
+          "train_no" : "1784"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "22:56:00",
+          "train_no" : "1786"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "23:25:00",
+          "train_no" : "1792"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TIGARAKSA",
+          "time_at_station" : "23:39:00",
+          "train_no" : "1794"
+        }
+      ]
+    },
+    {
       "dest_station" : "PRP",
       "dest_station_name" : "PARUNGPANJANG",
       "trains" : [
@@ -11,18 +597,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-PARUNGPANJANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "00:00:00",
-          "train_no" : "1831"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-PARUNGPANJANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:25:00",
-          "train_no" : "1811A"
+          "time_at_station" : "00:02:00",
+          "train_no" : "1815"
         },
         {
           "color" : "#93ca3e",
@@ -31,8 +607,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-PARUNGPANJANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "23:03:00",
-          "train_no" : "1823"
+          "time_at_station" : "23:06:00",
+          "train_no" : "1811"
         }
       ]
     },
@@ -47,8 +623,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "04:26:00",
-          "train_no" : "1621D"
+          "time_at_station" : "04:25:00",
+          "train_no" : "1615"
         },
         {
           "color" : "#16812B",
@@ -58,7 +634,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
           "time_at_station" : "04:44:00",
-          "train_no" : "1625D"
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -67,8 +643,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "04:52:00",
-          "train_no" : "1627D"
+          "time_at_station" : "04:53:00",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -77,8 +653,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "05:03:00",
-          "train_no" : "1629D"
+          "time_at_station" : "05:04:00",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -88,7 +664,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
           "time_at_station" : "05:24:00",
-          "train_no" : "1633D"
+          "train_no" : "1627"
         },
         {
           "color" : "#16812B",
@@ -97,8 +673,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "05:43:00",
-          "train_no" : "1637D"
+          "time_at_station" : "05:44:00",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -108,7 +684,7 @@
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
           "time_at_station" : "05:54:00",
-          "train_no" : "1639D"
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -117,8 +693,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:07:00",
-          "train_no" : "1641D"
+          "time_at_station" : "06:04:00",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -127,8 +703,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:26:00",
-          "train_no" : "1645D"
+          "time_at_station" : "06:24:00",
+          "train_no" : "1639"
         },
         {
           "color" : "#16812B",
@@ -137,8 +713,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:45:00",
-          "train_no" : "1649D"
+          "time_at_station" : "06:44:00",
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -147,8 +723,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:54:00",
-          "train_no" : "1651D"
+          "time_at_station" : "06:56:00",
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -157,8 +733,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:06:00",
-          "train_no" : "1653D"
+          "time_at_station" : "07:10:00",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -167,8 +743,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:27:00",
-          "train_no" : "1657D"
+          "time_at_station" : "07:31:00",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -177,8 +753,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:36:00",
-          "train_no" : "1659D"
+          "time_at_station" : "07:40:00",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -187,8 +763,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:48:00",
-          "train_no" : "1661D"
+          "time_at_station" : "07:51:00",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -197,8 +773,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:08:00",
-          "train_no" : "1665D"
+          "time_at_station" : "08:11:00",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -207,8 +783,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:17:00",
-          "train_no" : "1667D"
+          "time_at_station" : "08:21:00",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -217,8 +793,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:28:00",
-          "train_no" : "1669D"
+          "time_at_station" : "08:31:00",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -227,8 +803,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:47:00",
-          "train_no" : "1673D"
+          "time_at_station" : "08:52:00",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -237,8 +813,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:59:00",
-          "train_no" : "1675D"
+          "time_at_station" : "09:02:00",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -247,8 +823,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:09:00",
-          "train_no" : "1677D"
+          "time_at_station" : "09:12:00",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -257,8 +833,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:30:00",
-          "train_no" : "1681D"
+          "time_at_station" : "09:34:00",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -267,8 +843,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:39:00",
-          "train_no" : "1683D"
+          "time_at_station" : "09:44:00",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -277,8 +853,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:53:00",
-          "train_no" : "1685D"
+          "time_at_station" : "09:54:00",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -287,8 +863,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:06:00",
-          "train_no" : "1689D"
+          "time_at_station" : "10:12:00",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -297,8 +873,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:17:00",
-          "train_no" : "1691D"
+          "time_at_station" : "10:28:00",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -307,8 +883,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:32:00",
-          "train_no" : "1693D"
+          "time_at_station" : "10:38:00",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -317,8 +893,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:53:00",
-          "train_no" : "1701D"
+          "time_at_station" : "11:02:00",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -327,8 +903,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "11:06:00",
-          "train_no" : "1699D"
+          "time_at_station" : "11:12:00",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -338,7 +914,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
           "time_at_station" : "11:27:00",
-          "train_no" : "1703D"
+          "train_no" : "1693"
         },
         {
           "color" : "#16812B",
@@ -347,8 +923,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "11:53:00",
-          "train_no" : "1707D"
+          "time_at_station" : "11:44:00",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
@@ -357,8 +933,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "12:07:00",
-          "train_no" : "1711D"
+          "time_at_station" : "12:14:00",
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
@@ -367,8 +943,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "12:28:00",
-          "train_no" : "1715D"
+          "time_at_station" : "12:40:00",
+          "train_no" : "1703"
         },
         {
           "color" : "#16812B",
@@ -377,8 +953,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "12:57:00",
-          "train_no" : "1719D"
+          "time_at_station" : "13:04:00",
+          "train_no" : "1707"
         },
         {
           "color" : "#16812B",
@@ -387,8 +963,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "13:17:00",
-          "train_no" : "1723D"
+          "time_at_station" : "13:24:00",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
@@ -397,8 +973,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "13:37:00",
-          "train_no" : "1725D"
+          "time_at_station" : "13:40:00",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
@@ -408,7 +984,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
           "time_at_station" : "13:57:00",
-          "train_no" : "1729D"
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
@@ -417,8 +993,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "14:23:00",
-          "train_no" : "1733D"
+          "time_at_station" : "14:20:00",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
@@ -427,8 +1003,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "14:37:00",
-          "train_no" : "1737D"
+          "time_at_station" : "14:33:00",
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
@@ -437,8 +1013,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "14:58:00",
-          "train_no" : "1741D"
+          "time_at_station" : "14:53:00",
+          "train_no" : "1727"
         },
         {
           "color" : "#16812B",
@@ -447,8 +1023,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:17:00",
-          "train_no" : "1745D"
+          "time_at_station" : "15:22:00",
+          "train_no" : "1733"
         },
         {
           "color" : "#16812B",
@@ -457,8 +1033,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:35:00",
-          "train_no" : "1749D"
+          "time_at_station" : "15:42:00",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
@@ -467,8 +1043,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:56:00",
-          "train_no" : "1753D"
+          "time_at_station" : "16:04:00",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
@@ -477,8 +1053,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "16:16:00",
-          "train_no" : "1757D"
+          "time_at_station" : "16:24:00",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
@@ -487,8 +1063,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "16:35:00",
-          "train_no" : "1761D"
+          "time_at_station" : "16:44:00",
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
@@ -497,8 +1073,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "16:57:00",
-          "train_no" : "1765D"
+          "time_at_station" : "17:04:00",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
@@ -507,8 +1083,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "17:20:00",
-          "train_no" : "1769D"
+          "time_at_station" : "17:22:00",
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
@@ -517,18 +1093,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "17:32:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "17:55:00",
-          "train_no" : "1775D"
+          "time_at_station" : "17:42:00",
+          "train_no" : "1759"
         },
         {
           "color" : "#16812B",
@@ -537,8 +1103,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:04:00",
-          "train_no" : "1777D"
+          "time_at_station" : "17:51:00",
+          "train_no" : "1761"
         },
         {
           "color" : "#16812B",
@@ -547,8 +1113,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:15:00",
-          "train_no" : "1779D"
+          "time_at_station" : "18:02:00",
+          "train_no" : "1763"
         },
         {
           "color" : "#16812B",
@@ -557,8 +1123,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:35:00",
-          "train_no" : "1783D"
+          "time_at_station" : "18:22:00",
+          "train_no" : "1767"
         },
         {
           "color" : "#16812B",
@@ -567,8 +1133,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:44:00",
-          "train_no" : "1785D"
+          "time_at_station" : "18:31:00",
+          "train_no" : "1769"
         },
         {
           "color" : "#16812B",
@@ -577,8 +1143,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:56:00",
-          "train_no" : "1787D"
+          "time_at_station" : "18:42:00",
+          "train_no" : "1771"
         },
         {
           "color" : "#16812B",
@@ -587,8 +1153,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "19:16:00",
-          "train_no" : "1791D"
+          "time_at_station" : "19:02:00",
+          "train_no" : "1775"
         },
         {
           "color" : "#16812B",
@@ -597,8 +1163,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "19:36:00",
-          "train_no" : "1793D"
+          "time_at_station" : "19:11:00",
+          "train_no" : "1777"
         },
         {
           "color" : "#16812B",
@@ -607,8 +1173,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "19:47:00",
-          "train_no" : "1795D"
+          "time_at_station" : "19:22:00",
+          "train_no" : "1779"
         },
         {
           "color" : "#16812B",
@@ -616,665 +1182,99 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:08:00",
-          "train_no" : "1799D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:30:00",
-          "train_no" : "1801D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:40:00",
-          "train_no" : "1803D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:52:00",
-          "train_no" : "1805D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:15:00",
-          "train_no" : "1809D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:37:00",
-          "train_no" : "1813D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:48:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "22:31:00",
-          "train_no" : "1819D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "RK",
-      "dest_station_name" : "RANGKASBITUNG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "00:14:00",
-          "train_no" : "1814D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "00:32:00",
-          "train_no" : "1816D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "04:35:00",
-          "train_no" : "1602D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "04:56:00",
-          "train_no" : "1606A"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "05:36:00",
-          "train_no" : "1610D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:03:00",
-          "train_no" : "1614D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:24:00",
-          "train_no" : "1616D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "06:37:00",
-          "train_no" : "1618D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:01:00",
-          "train_no" : "1622D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:20:00",
-          "train_no" : "1626D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "07:40:00",
-          "train_no" : "1630D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:02:00",
-          "train_no" : "1634D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:23:00",
-          "train_no" : "1638D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "08:42:00",
-          "train_no" : "1642D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:03:00",
-          "train_no" : "1646D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:24:00",
-          "train_no" : "1650D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "09:45:00",
-          "train_no" : "1654D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:02:00",
-          "train_no" : "1658D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:24:00",
-          "train_no" : "1662D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "10:44:00",
-          "train_no" : "1666D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "11:04:00",
-          "train_no" : "1670D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "11:25:00",
-          "train_no" : "1674D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "11:46:00",
-          "train_no" : "1678D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "12:06:00",
-          "train_no" : "1682D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "12:30:00",
-          "train_no" : "1686D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "12:45:00",
-          "train_no" : "1690D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "13:07:00",
-          "train_no" : "1694D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "13:31:00",
-          "train_no" : "1702D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "14:02:00",
-          "train_no" : "1704D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "14:29:00",
-          "train_no" : "1708D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "14:45:00",
-          "train_no" : "1712D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:06:00",
-          "train_no" : "1716D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:24:00",
-          "train_no" : "1718D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:44:00",
-          "train_no" : "1722D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "15:57:00",
-          "train_no" : "1724D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "16:22:00",
-          "train_no" : "1728D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "16:46:00",
-          "train_no" : "1732D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "16:59:00",
-          "train_no" : "1736D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "17:24:00",
-          "train_no" : "1740D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "17:44:00",
-          "train_no" : "1744D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:05:00",
-          "train_no" : "1748D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:23:00",
-          "train_no" : "1752D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "18:43:00",
-          "train_no" : "1756D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "19:03:00",
-          "train_no" : "1760D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "19:24:00",
-          "train_no" : "1764D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TIGARAKSA",
           "time_at_station" : "19:43:00",
-          "train_no" : "1768D"
+          "train_no" : "1783"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:06:00",
-          "train_no" : "1770D"
+          "time_at_station" : "20:04:00",
+          "train_no" : "1787"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:23:00",
-          "train_no" : "1774D"
+          "time_at_station" : "20:24:00",
+          "train_no" : "1789"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "20:45:00",
-          "train_no" : "1778D"
+          "time_at_station" : "20:42:00",
+          "train_no" : "1791"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:03:00",
-          "train_no" : "1782D"
+          "time_at_station" : "20:52:00",
+          "train_no" : "1793"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:25:00",
-          "train_no" : "1786D"
+          "time_at_station" : "21:08:00",
+          "train_no" : "1795"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:39:00",
-          "train_no" : "1790D"
+          "time_at_station" : "21:28:00",
+          "train_no" : "1799"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "22:05:00",
-          "train_no" : "1792D"
+          "time_at_station" : "21:38:00",
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "22:26:00",
-          "train_no" : "1794D"
+          "time_at_station" : "21:52:00",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "22:53:00",
-          "train_no" : "1798D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "23:11:00",
-          "train_no" : "1802D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "23:22:00",
-          "train_no" : "1804D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TIGARAKSA",
-          "time_at_station" : "23:51:00",
-          "train_no" : "1810D"
+          "time_at_station" : "22:27:00",
+          "train_no" : "1805"
         }
       ]
     },
@@ -1289,8 +1289,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-SERPONG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "21:03:00",
-          "train_no" : "1807D"
+          "time_at_station" : "21:18:00",
+          "train_no" : "1797"
         },
         {
           "color" : "#16812B",
@@ -1299,8 +1299,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "22:03:00",
-          "train_no" : "1817D"
+          "time_at_station" : "22:40:00",
+          "train_no" : "1807"
         },
         {
           "color" : "#16812B",
@@ -1309,8 +1309,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "22:48:00",
-          "train_no" : "1821D"
+          "time_at_station" : "22:53:00",
+          "train_no" : "1809"
         },
         {
           "color" : "#16812B",
@@ -1319,11 +1319,11 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "TIGARAKSA",
-          "time_at_station" : "23:23:00",
-          "train_no" : "1825D"
+          "time_at_station" : "23:31:00",
+          "train_no" : "1813"
         }
       ]
     }
   ],
-  "timestamp" : 1794990209
+  "timestamp" : 1796389535
 }

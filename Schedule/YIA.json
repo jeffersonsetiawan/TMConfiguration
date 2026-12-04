@@ -11,168 +11,18 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "05:16:00",
-          "train_no" : "522"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "06:20:00",
-          "train_no" : "562"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "07:00:00",
-          "train_no" : "548F"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "07:46:00",
-          "train_no" : "524"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "08:40:00",
-          "train_no" : "536"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "09:05:00",
-          "train_no" : "550"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "09:53:00",
-          "train_no" : "526"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "10:20:00",
-          "train_no" : "538"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "10:54:00",
-          "train_no" : "552"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "11:35:00",
-          "train_no" : "564"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "12:24:00",
-          "train_no" : "540"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "13:25:00",
-          "train_no" : "528"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "14:45:00",
-          "train_no" : "554"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "14:56:00",
-          "train_no" : "566"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "15:20:00",
-          "train_no" : "530"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "15:45:00",
+          "time_at_station" : "05:17:00",
           "train_no" : "542"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "16:17:00",
-          "train_no" : "556"
+          "time_at_station" : "06:04:00",
+          "train_no" : "582"
         },
         {
           "color" : "#16812B",
@@ -181,7 +31,7 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "17:00:00",
+          "time_at_station" : "07:03:00",
           "train_no" : "568"
         },
         {
@@ -191,27 +41,7 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "17:34:00",
-          "train_no" : "532"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "18:00:00",
-          "train_no" : "558"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YIA-YOGYAKARTA",
-          "station_name" : "YIA STATION",
-          "time_at_station" : "18:54:00",
+          "time_at_station" : "07:19:00",
           "train_no" : "544"
         },
         {
@@ -221,17 +51,77 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "19:46:00",
+          "time_at_station" : "08:42:00",
+          "train_no" : "556"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "09:08:00",
           "train_no" : "570"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "20:15:00",
+          "time_at_station" : "09:39:00",
+          "train_no" : "546"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "10:35:00",
+          "train_no" : "558"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "11:13:00",
+          "train_no" : "584"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "11:41:00",
+          "train_no" : "548"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "13:01:00",
+          "train_no" : "572"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "13:47:00",
           "train_no" : "560"
         },
         {
@@ -241,21 +131,131 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
-          "time_at_station" : "20:55:00",
-          "train_no" : "534"
+          "time_at_station" : "14:13:00",
+          "train_no" : "586"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YK",
           "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "14:53:00",
+          "train_no" : "574"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "15:56:00",
+          "train_no" : "550"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "16:16:00",
+          "train_no" : "562"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "16:42:00",
+          "train_no" : "576"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "17:15:00",
+          "train_no" : "588"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "17:35:00",
+          "train_no" : "552"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "18:26:00",
+          "train_no" : "564"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "19:06:00",
+          "train_no" : "578"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "19:56:00",
+          "train_no" : "590"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "20:27:00",
+          "train_no" : "554"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YIA-YOGYAKARTA",
+          "station_name" : "YIA STATION",
+          "time_at_station" : "20:53:00",
+          "train_no" : "566"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yia",
           "route" : "YIA-YOGYAKARTA",
           "station_name" : "YIA STATION",
           "time_at_station" : "21:30:00",
-          "train_no" : "546"
+          "train_no" : "580"
         }
       ]
     }
   ],
-  "timestamp" : 1795106062
+  "timestamp" : 1796389550
 }

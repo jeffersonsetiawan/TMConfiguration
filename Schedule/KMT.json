@@ -1,6 +1,322 @@
 {
   "data" : [
     {
+      "dest_station" : "BKS",
+      "dest_station_name" : "BEKASI",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "JAKARTAKOTA-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "05:17:30",
+          "train_no" : "5502"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "06:11:30",
+          "train_no" : "5508"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "06:51:30",
+          "train_no" : "5512"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "07:15:30",
+          "train_no" : "5514"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "07:27:30",
+          "train_no" : "5516"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "07:53:30",
+          "train_no" : "5520"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "08:10:30",
+          "train_no" : "5522"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "08:49:30",
+          "train_no" : "5526"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "09:10:30",
+          "train_no" : "5528"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "09:39:30",
+          "train_no" : "5530"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "10:15:30",
+          "train_no" : "5532"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "10:24:30",
+          "train_no" : "5534"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "11:10:30",
+          "train_no" : "5540"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "11:41:30",
+          "train_no" : "5542"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "12:28:30",
+          "train_no" : "5546"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "12:53:30",
+          "train_no" : "5548"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "13:34:30",
+          "train_no" : "5550"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "14:13:30",
+          "train_no" : "5554"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "14:36:30",
+          "train_no" : "5556"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "15:07:30",
+          "train_no" : "5558"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "16:19:30",
+          "train_no" : "5564"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "16:52:30",
+          "train_no" : "5566"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "17:09:30",
+          "train_no" : "5568"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "18:01:30",
+          "train_no" : "5572"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "19:04:30",
+          "train_no" : "5576"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "19:19:30",
+          "train_no" : "5578"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "19:34:30",
+          "train_no" : "5580"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "20:01:30",
+          "train_no" : "5582"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "20:22:30",
+          "train_no" : "5584"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "20:38:30",
+          "train_no" : "5586"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "22:28:30",
+          "train_no" : "5594"
+        }
+      ]
+    },
+    {
       "dest_station" : "JAKK",
       "dest_station_name" : "JAKARTAKOTA",
       "trains" : [
@@ -11,8 +327,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "KRAMAT",
-          "time_at_station" : "00:10:30",
-          "train_no" : "6085A"
+          "time_at_station" : "00:17:30",
+          "train_no" : "6093"
         },
         {
           "color" : "#0084D8",
@@ -21,18 +337,464 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "KRAMAT",
-          "time_at_station" : "21:18:00",
-          "train_no" : "6075"
+          "time_at_station" : "21:41:30",
+          "train_no" : "6089"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "JAKK",
           "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-JAKARTAKOTA",
+          "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "KRAMAT",
-          "time_at_station" : "23:11:30",
+          "time_at_station" : "23:19:30",
+          "train_no" : "6091"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KPB",
+      "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "05:35:30",
+          "train_no" : "6001"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "05:50:30",
+          "train_no" : "6003"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "06:05:30",
+          "train_no" : "6005"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "06:12:30",
+          "train_no" : "6007"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "06:32:30",
+          "train_no" : "6009"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "07:00:30",
+          "train_no" : "6011"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "07:39:30",
+          "train_no" : "6013"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "08:01:30",
+          "train_no" : "6015"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "08:09:30",
+          "train_no" : "6017"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "08:38:30",
+          "train_no" : "6019"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "09:10:30",
+          "train_no" : "6021"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "09:36:30",
+          "train_no" : "6023"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "10:10:30",
+          "train_no" : "6025"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "10:32:30",
+          "train_no" : "6027"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "10:56:30",
+          "train_no" : "6029"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "11:22:30",
+          "train_no" : "6031"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "11:41:30",
+          "train_no" : "6033"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "12:30:30",
+          "train_no" : "6035"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "12:57:30",
+          "train_no" : "6037"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "13:30:30",
+          "train_no" : "6039"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "14:03:30",
+          "train_no" : "6041"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "14:34:30",
+          "train_no" : "6043"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "14:59:30",
+          "train_no" : "6045"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "15:10:30",
+          "train_no" : "6047"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "15:30:30",
+          "train_no" : "6049"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "16:00:30",
+          "train_no" : "6051"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "16:27:30",
+          "train_no" : "6053"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "16:50:30",
+          "train_no" : "6055"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "17:14:30",
+          "train_no" : "6057"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "17:24:30",
+          "train_no" : "6059"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "17:40:30",
+          "train_no" : "6061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "18:07:30",
+          "train_no" : "6063"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "18:29:30",
+          "train_no" : "6065"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "18:41:30",
+          "train_no" : "6067"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "18:49:30",
+          "train_no" : "6069"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "19:11:30",
+          "train_no" : "6071"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "19:41:30",
+          "train_no" : "6073"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "20:12:30",
+          "train_no" : "6075"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "20:46:30",
+          "train_no" : "6077"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "21:06:30",
+          "train_no" : "6079"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "21:53:30",
+          "train_no" : "6081"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "22:05:30",
           "train_no" : "6083"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "22:27:30",
+          "train_no" : "6085"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "KRAMAT",
+          "time_at_station" : "22:36:30",
+          "train_no" : "6087"
         }
       ]
     },
@@ -47,8 +809,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "04:39:30",
-          "train_no" : "5500A"
+          "time_at_station" : "04:42:00",
+          "train_no" : "5500"
         },
         {
           "color" : "#0084D8",
@@ -57,7 +819,7 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "05:47:30",
+          "time_at_station" : "05:43:30",
           "train_no" : "5504"
         },
         {
@@ -67,8 +829,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "06:58:00",
-          "train_no" : "5510A"
+          "time_at_station" : "05:51:30",
+          "train_no" : "5506"
         },
         {
           "color" : "#0084D8",
@@ -77,8 +839,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "07:43:00",
-          "train_no" : "5514B"
+          "time_at_station" : "06:38:30",
+          "train_no" : "5510"
         },
         {
           "color" : "#0084D8",
@@ -87,8 +849,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "09:02:00",
-          "train_no" : "5520A"
+          "time_at_station" : "07:36:30",
+          "train_no" : "5518"
         },
         {
           "color" : "#0084D8",
@@ -97,8 +859,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "09:21:00",
-          "train_no" : "5522B"
+          "time_at_station" : "08:30:30",
+          "train_no" : "5524"
         },
         {
           "color" : "#0084D8",
@@ -107,8 +869,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "09:36:00",
-          "train_no" : "5524A"
+          "time_at_station" : "10:36:00",
+          "train_no" : "5538"
         },
         {
           "color" : "#0084D8",
@@ -117,8 +879,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "09:59:00",
-          "train_no" : "5526A"
+          "time_at_station" : "12:02:30",
+          "train_no" : "5544"
         },
         {
           "color" : "#0084D8",
@@ -127,8 +889,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "11:23:00",
-          "train_no" : "5532A"
+          "time_at_station" : "13:56:30",
+          "train_no" : "5552"
         },
         {
           "color" : "#0084D8",
@@ -137,8 +899,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "12:34:00",
-          "train_no" : "5538A"
+          "time_at_station" : "15:25:30",
+          "train_no" : "5560"
         },
         {
           "color" : "#0084D8",
@@ -147,8 +909,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "14:38:00",
-          "train_no" : "5546A"
+          "time_at_station" : "15:41:30",
+          "train_no" : "5562"
         },
         {
           "color" : "#0084D8",
@@ -157,8 +919,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "15:53:00",
-          "train_no" : "5552A"
+          "time_at_station" : "17:25:30",
+          "train_no" : "5570"
         },
         {
           "color" : "#0084D8",
@@ -167,8 +929,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "18:35:00",
-          "train_no" : "5562A"
+          "time_at_station" : "18:26:30",
+          "train_no" : "5574"
         },
         {
           "color" : "#0084D8",
@@ -177,8 +939,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "19:06:00",
-          "train_no" : "5564B"
+          "time_at_station" : "20:59:30",
+          "train_no" : "5588"
         },
         {
           "color" : "#0084D8",
@@ -187,8 +949,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "20:01:00",
-          "train_no" : "5568B"
+          "time_at_station" : "21:19:30",
+          "train_no" : "5590"
         },
         {
           "color" : "#0084D8",
@@ -197,8 +959,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "21:02:00",
-          "train_no" : "5576A"
+          "time_at_station" : "21:51:00",
+          "train_no" : "5592"
         },
         {
           "color" : "#0084D8",
@@ -207,683 +969,11 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "KRAMAT",
-          "time_at_station" : "21:27:00",
-          "train_no" : "5578B"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KPB",
-      "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "05:30:00",
-          "train_no" : "6001A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "05:55:00",
-          "train_no" : "6003A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "06:28:00",
-          "train_no" : "6005A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "06:55:00",
-          "train_no" : "6007A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "07:24:00",
-          "train_no" : "6009A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "07:44:00",
-          "train_no" : "6011A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "08:24:00",
-          "train_no" : "6013A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "08:43:00",
-          "train_no" : "6015A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "09:24:00",
-          "train_no" : "6017A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "09:57:00",
-          "train_no" : "6019A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "10:22:00",
-          "train_no" : "6021A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "10:55:00",
-          "train_no" : "6023B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "11:18:00",
-          "train_no" : "6025E"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "11:52:00",
-          "train_no" : "6027A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "12:16:00",
-          "train_no" : "6029A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "12:51:00",
-          "train_no" : "6031A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "12:59:00",
-          "train_no" : "6033A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "13:18:00",
-          "train_no" : "6035D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "13:34:00",
-          "train_no" : "6037A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "14:07:00",
-          "train_no" : "6039A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "14:27:00",
-          "train_no" : "6041B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "14:55:00",
-          "train_no" : "6043B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "15:04:00",
-          "train_no" : "6045A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "15:23:00",
-          "train_no" : "6047B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "15:57:00",
-          "train_no" : "6049B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "16:23:00",
-          "train_no" : "6051A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "16:48:00",
-          "train_no" : "6053A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "17:08:00",
-          "train_no" : "6055A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "17:27:00",
-          "train_no" : "6057A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "17:55:00",
-          "train_no" : "6059B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "18:11:00",
-          "train_no" : "6061A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "18:43:00",
-          "train_no" : "6063A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "19:15:00",
-          "train_no" : "6065A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "19:41:30",
-          "train_no" : "6067B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "20:02:00",
-          "train_no" : "6069A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "20:30:30",
-          "train_no" : "6071B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "20:42:00",
-          "train_no" : "6073A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "21:34:00",
-          "train_no" : "6077A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "22:09:00",
-          "train_no" : "6079A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "22:38:00",
-          "train_no" : "6081A"
-        }
-      ]
-    },
-    {
-      "dest_station" : "BKS",
-      "dest_station_name" : "BEKASI",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "05:31:30",
-          "train_no" : "5502"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "06:09:00",
-          "train_no" : "5506A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "06:27:00",
-          "train_no" : "5508A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "07:23:00",
-          "train_no" : "5512A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "08:04:00",
-          "train_no" : "5516A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "08:27:00",
-          "train_no" : "5518A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "10:24:00",
-          "train_no" : "5528A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "10:59:00",
-          "train_no" : "5530A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "11:39:00",
-          "train_no" : "5534A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "11:59:00",
-          "train_no" : "5536A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "13:01:00",
-          "train_no" : "5540A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "13:26:00",
-          "train_no" : "5542B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "13:59:00",
-          "train_no" : "5544A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "15:06:00",
-          "train_no" : "5548A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "15:32:00",
-          "train_no" : "5550A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "16:22:00",
-          "train_no" : "5554A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "16:55:00",
-          "train_no" : "5556A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "17:27:00",
-          "train_no" : "5558A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "18:03:00",
-          "train_no" : "5560A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "19:38:00",
-          "train_no" : "5566B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "20:22:00",
-          "train_no" : "5570A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "20:37:00",
-          "train_no" : "5572A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "20:52:00",
-          "train_no" : "5574A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "22:03:00",
-          "train_no" : "5580A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "22:32:00",
-          "train_no" : "5582A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "KRAMAT",
-          "time_at_station" : "22:57:00",
-          "train_no" : "5584A"
+          "time_at_station" : "22:41:30",
+          "train_no" : "5596"
         }
       ]
     }
   ],
-  "timestamp" : 1794990197
+  "timestamp" : 1796389499
 }

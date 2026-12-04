@@ -18,7 +18,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -38,7 +38,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -48,7 +48,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -129,7 +129,7 @@
         "station_id" : "DU",
         "station_name" : "Duri",
         "time" : 6,
-        "transit" : true
+        "transit" : false
       },
       {
         "distance" : 1700,
@@ -209,7 +209,7 @@
         "station_id" : "BPR",
         "station_name" : "Batu Ceper",
         "time" : 4,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 2028,
@@ -240,7 +240,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -260,7 +260,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -270,7 +270,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -390,7 +390,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -400,7 +400,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -410,7 +410,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 7,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -420,7 +420,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -430,7 +430,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -440,7 +440,7 @@
         "line" : 2,
         "station_id" : "JAY",
         "station_name" : "Jayakarta",
-        "time" : 7,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -592,7 +592,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -612,7 +612,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -622,7 +622,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -742,7 +742,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -762,7 +762,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -772,7 +772,7 @@
         "line" : 11,
         "station_id" : "KMT",
         "station_name" : "Kramat",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -782,7 +782,7 @@
         "line" : 11,
         "station_id" : "GST",
         "station_name" : "Gang Sentiong",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -792,7 +792,7 @@
         "line" : 11,
         "station_id" : "PSE",
         "station_name" : "Pasar Senen",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -812,7 +812,7 @@
         "line" : 11,
         "station_id" : "RJW",
         "station_name" : "Rajawali",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {

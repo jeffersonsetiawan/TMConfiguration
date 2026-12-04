@@ -1,6 +1,52 @@
 {
   "data" : [
     {
+      "dest_station" : "KTA",
+      "dest_station_name" : "KUTOARJO",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KTA",
+          "dest_station_name" : "KUTOARJO",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KUTOARJO",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "06:40:00",
+          "train_no" : "515"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KTA",
+          "dest_station_name" : "KUTOARJO",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KUTOARJO",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "10:16:00",
+          "train_no" : "517"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KTA",
+          "dest_station_name" : "KUTOARJO",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KUTOARJO",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "15:00:00",
+          "train_no" : "519"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KTA",
+          "dest_station_name" : "KUTOARJO",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KUTOARJO",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "16:55:00",
+          "train_no" : "523"
+        }
+      ]
+    },
+    {
       "dest_station" : "YIA",
       "dest_station_name" : "YOGYAKARTA INT AIRPORT",
       "trains" : [
@@ -11,8 +57,8 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "04:20:00",
-          "train_no" : "521"
+          "time_at_station" : "04:28:00",
+          "train_no" : "541"
         },
         {
           "color" : "#16812B",
@@ -22,166 +68,16 @@
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
           "time_at_station" : "05:10:00",
-          "train_no" : "561"
+          "train_no" : "581"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YIA",
           "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
           "time_at_station" : "06:00:00",
-          "train_no" : "547F"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "06:30:00",
-          "train_no" : "523"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "07:40:00",
-          "train_no" : "535"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "07:57:00",
-          "train_no" : "549"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "08:33:00",
-          "train_no" : "525"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "08:55:00",
-          "train_no" : "563"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "09:28:00",
-          "train_no" : "537"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "09:51:00",
-          "train_no" : "551"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "11:03:00",
-          "train_no" : "539"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "12:00:00",
-          "train_no" : "527"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "12:35:00",
-          "train_no" : "565"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "13:28:00",
-          "train_no" : "553"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "14:13:00",
-          "train_no" : "529"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "15:02:00",
-          "train_no" : "541"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "15:30:00",
-          "train_no" : "555"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "15:49:00",
           "train_no" : "567"
         },
         {
@@ -191,27 +87,57 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "16:07:00",
-          "train_no" : "531"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "YIA",
-          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
-          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "16:48:00",
+          "time_at_station" : "06:29:00",
           "train_no" : "543"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YIA",
           "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "17:15:00",
+          "time_at_station" : "07:35:00",
+          "train_no" : "555"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "07:50:00",
+          "train_no" : "569"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "08:19:00",
+          "train_no" : "545"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "09:20:00",
+          "train_no" : "583"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "09:40:00",
           "train_no" : "557"
         },
         {
@@ -221,17 +147,27 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "18:25:00",
-          "train_no" : "569"
+          "time_at_station" : "10:35:00",
+          "train_no" : "547"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YIA",
           "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "18:50:00",
+          "time_at_station" : "11:57:00",
+          "train_no" : "571"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "12:47:00",
           "train_no" : "559"
         },
         {
@@ -241,18 +177,144 @@
           "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "19:16:00",
-          "train_no" : "533"
+          "time_at_station" : "13:20:00",
+          "train_no" : "585"
         },
         {
           "color" : "#16812B",
           "dest_station" : "YIA",
           "dest_station_name" : "YOGYAKARTA INT AIRPORT",
-          "line_name" : "Commuter Line Yia Ekspres",
+          "line_name" : "Commuter Line Yia",
           "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "20:12:00",
-          "train_no" : "545"
+          "time_at_station" : "13:55:00",
+          "train_no" : "573"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "14:38:00",
+          "train_no" : "549"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "15:08:00",
+          "train_no" : "587"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "15:26:00",
+          "train_no" : "561"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "15:55:00",
+          "train_no" : "575"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "16:45:00",
+          "train_no" : "551"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "17:10:00",
+          "train_no" : "563"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "17:34:00",
+          "train_no" : "577"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "18:44:00",
+          "train_no" : "589"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "19:36:00",
+          "train_no" : "553"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "20:00:00",
+          "train_no" : "565"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "YIA",
+          "dest_station_name" : "YOGYAKARTA INT AIRPORT",
+          "line_name" : "Commuter Line Yia",
+          "route" : "YOGYAKARTA-YOGYAKARTA INT AIRPORT",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "20:25:00",
+          "train_no" : "579"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KM",
+      "dest_station_name" : "KEBUMEN",
+      "trains" : [
+        {
+          "color" : "#16812b",
+          "dest_station" : "KM",
+          "dest_station_name" : "KEBUMEN",
+          "line_name" : "Commuter Line Prameks",
+          "route" : "YOGYAKARTA-KEBUMEN",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "19:23:00",
+          "train_no" : "521"
         }
       ]
     },
@@ -267,7 +329,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "05:05:00",
+          "time_at_station" : "04:55:00",
           "train_no" : "720"
         },
         {
@@ -278,7 +340,7 @@
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
           "time_at_station" : "06:00:00",
-          "train_no" : "730F"
+          "train_no" : "730"
         },
         {
           "color" : "#E30A16",
@@ -287,7 +349,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "07:05:00",
+          "time_at_station" : "06:55:00",
           "train_no" : "702"
         },
         {
@@ -307,7 +369,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "08:49:00",
+          "time_at_station" : "08:39:00",
           "train_no" : "722"
         },
         {
@@ -317,7 +379,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "10:56:00",
+          "time_at_station" : "10:07:00",
           "train_no" : "704"
         },
         {
@@ -327,17 +389,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "12:07:00",
-          "train_no" : "724"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "13:57:00",
+          "time_at_station" : "12:14:00",
           "train_no" : "714"
         },
         {
@@ -347,7 +399,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "15:01:00",
+          "time_at_station" : "13:57:00",
           "train_no" : "706"
         },
         {
@@ -357,17 +409,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "16:10:00",
-          "train_no" : "726"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "17:35:00",
+          "time_at_station" : "15:35:00",
           "train_no" : "716"
         },
         {
@@ -377,7 +419,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "18:08:00",
+          "time_at_station" : "17:15:00",
           "train_no" : "708"
         },
         {
@@ -387,87 +429,41 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "YOGYAKARTA",
-          "time_at_station" : "20:15:00",
+          "time_at_station" : "17:58:00",
+          "train_no" : "726"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "19:08:00",
+          "train_no" : "718"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "20:33:00",
+          "train_no" : "736"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "YOGYAKARTA",
+          "time_at_station" : "22:55:00",
           "train_no" : "728"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "21:25:00",
-          "train_no" : "718A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "22:35:00",
-          "train_no" : "710"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KTA",
-      "dest_station_name" : "KUTOARJO",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KTA",
-          "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "YOGYAKARTA-KUTOARJO",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "06:40:00",
-          "train_no" : "501"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KTA",
-          "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "YOGYAKARTA-KUTOARJO",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "11:50:00",
-          "train_no" : "503"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KTA",
-          "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "YOGYAKARTA-KUTOARJO",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "15:15:00",
-          "train_no" : "505"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KTA",
-          "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "YOGYAKARTA-KUTOARJO",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "16:20:00",
-          "train_no" : "509"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KTA",
-          "dest_station_name" : "KUTOARJO",
-          "line_name" : "Commuter Line Prameks Kutoarjo",
-          "route" : "YOGYAKARTA-KUTOARJO",
-          "station_name" : "YOGYAKARTA",
-          "time_at_station" : "18:05:00",
-          "train_no" : "507"
         }
       ]
     }
   ],
-  "timestamp" : 1794990215
+  "timestamp" : 1796389550
 }

@@ -11,8 +11,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "00:24:30",
-          "train_no" : "6085A"
+          "time_at_station" : "00:30:30",
+          "train_no" : "6093"
         },
         {
           "color" : "#0084D8",
@@ -21,18 +21,464 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "21:33:00",
-          "train_no" : "6075"
+          "time_at_station" : "21:55:30",
+          "train_no" : "6089"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "JAKK",
           "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-JAKARTAKOTA",
+          "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "23:26:30",
+          "time_at_station" : "23:34:30",
+          "train_no" : "6091"
+        }
+      ]
+    },
+    {
+      "dest_station" : "KPB",
+      "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "05:48:30",
+          "train_no" : "6001"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "06:03:30",
+          "train_no" : "6003"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "06:19:30",
+          "train_no" : "6005"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "06:25:30",
+          "train_no" : "6007"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "06:46:30",
+          "train_no" : "6009"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "07:14:30",
+          "train_no" : "6011"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "07:53:30",
+          "train_no" : "6013"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "08:15:30",
+          "train_no" : "6015"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "08:22:30",
+          "train_no" : "6017"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "08:51:30",
+          "train_no" : "6019"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "09:23:30",
+          "train_no" : "6021"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "09:49:30",
+          "train_no" : "6023"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "10:23:30",
+          "train_no" : "6025"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "10:45:30",
+          "train_no" : "6027"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "11:09:30",
+          "train_no" : "6029"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "11:35:30",
+          "train_no" : "6031"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "11:54:30",
+          "train_no" : "6033"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "12:44:30",
+          "train_no" : "6035"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "13:11:30",
+          "train_no" : "6037"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "13:43:30",
+          "train_no" : "6039"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "14:16:30",
+          "train_no" : "6041"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "14:48:30",
+          "train_no" : "6043"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "15:13:30",
+          "train_no" : "6045"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "15:24:30",
+          "train_no" : "6047"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "15:43:30",
+          "train_no" : "6049"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "16:14:30",
+          "train_no" : "6051"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "16:41:30",
+          "train_no" : "6053"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "17:04:30",
+          "train_no" : "6055"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "17:30:30",
+          "train_no" : "6057"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "17:37:30",
+          "train_no" : "6059"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "17:54:30",
+          "train_no" : "6061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "18:20:30",
+          "train_no" : "6063"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "18:43:30",
+          "train_no" : "6065"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "18:54:30",
+          "train_no" : "6067"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "19:02:30",
+          "train_no" : "6069"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "19:24:30",
+          "train_no" : "6071"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "19:55:30",
+          "train_no" : "6073"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "20:27:30",
+          "train_no" : "6075"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "21:01:30",
+          "train_no" : "6077"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "21:20:30",
+          "train_no" : "6079"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "22:07:30",
+          "train_no" : "6081"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "22:19:30",
           "train_no" : "6083"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "22:41:30",
+          "train_no" : "6085"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "22:51:30",
+          "train_no" : "6087"
         }
       ]
     },
@@ -47,8 +493,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "04:28:00",
-          "train_no" : "5500A"
+          "time_at_station" : "04:29:00",
+          "train_no" : "5500"
         },
         {
           "color" : "#0084D8",
@@ -57,7 +503,7 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "05:36:00",
+          "time_at_station" : "05:30:00",
           "train_no" : "5504"
         },
         {
@@ -67,8 +513,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "06:46:30",
-          "train_no" : "5510A"
+          "time_at_station" : "05:38:00",
+          "train_no" : "5506"
         },
         {
           "color" : "#0084D8",
@@ -77,8 +523,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "07:31:30",
-          "train_no" : "5514B"
+          "time_at_station" : "06:25:00",
+          "train_no" : "5510"
         },
         {
           "color" : "#0084D8",
@@ -87,8 +533,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "08:50:30",
-          "train_no" : "5520A"
+          "time_at_station" : "07:23:00",
+          "train_no" : "5518"
         },
         {
           "color" : "#0084D8",
@@ -97,8 +543,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "09:09:30",
-          "train_no" : "5522B"
+          "time_at_station" : "08:17:00",
+          "train_no" : "5524"
         },
         {
           "color" : "#0084D8",
@@ -107,8 +553,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "09:24:30",
-          "train_no" : "5524A"
+          "time_at_station" : "10:23:00",
+          "train_no" : "5538"
         },
         {
           "color" : "#0084D8",
@@ -117,8 +563,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "09:47:30",
-          "train_no" : "5526A"
+          "time_at_station" : "11:49:00",
+          "train_no" : "5544"
         },
         {
           "color" : "#0084D8",
@@ -127,8 +573,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "11:11:30",
-          "train_no" : "5532A"
+          "time_at_station" : "13:43:00",
+          "train_no" : "5552"
         },
         {
           "color" : "#0084D8",
@@ -137,8 +583,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "12:23:30",
-          "train_no" : "5538A"
+          "time_at_station" : "15:12:00",
+          "train_no" : "5560"
         },
         {
           "color" : "#0084D8",
@@ -147,8 +593,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "14:26:30",
-          "train_no" : "5546A"
+          "time_at_station" : "15:28:00",
+          "train_no" : "5562"
         },
         {
           "color" : "#0084D8",
@@ -157,8 +603,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "15:41:30",
-          "train_no" : "5552A"
+          "time_at_station" : "17:11:00",
+          "train_no" : "5570"
         },
         {
           "color" : "#0084D8",
@@ -167,8 +613,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "18:23:30",
-          "train_no" : "5562A"
+          "time_at_station" : "18:14:00",
+          "train_no" : "5574"
         },
         {
           "color" : "#0084D8",
@@ -177,8 +623,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "18:55:30",
-          "train_no" : "5564B"
+          "time_at_station" : "20:46:00",
+          "train_no" : "5588"
         },
         {
           "color" : "#0084D8",
@@ -187,8 +633,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "19:49:30",
-          "train_no" : "5568B"
+          "time_at_station" : "21:06:00",
+          "train_no" : "5590"
         },
         {
           "color" : "#0084D8",
@@ -197,8 +643,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "20:50:30",
-          "train_no" : "5576A"
+          "time_at_station" : "21:38:00",
+          "train_no" : "5592"
         },
         {
           "color" : "#0084D8",
@@ -207,414 +653,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "21:15:30",
-          "train_no" : "5578B"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KPB",
-      "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "05:45:00",
-          "train_no" : "6001A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "06:10:00",
-          "train_no" : "6003A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "06:43:00",
-          "train_no" : "6005A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "07:10:00",
-          "train_no" : "6007A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "07:39:00",
-          "train_no" : "6009A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "07:58:00",
-          "train_no" : "6011A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "08:38:00",
-          "train_no" : "6013A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "08:58:00",
-          "train_no" : "6015A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "09:39:00",
-          "train_no" : "6017A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "10:11:00",
-          "train_no" : "6019A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "10:36:00",
-          "train_no" : "6021A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "11:10:00",
-          "train_no" : "6023B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "11:31:30",
-          "train_no" : "6025E"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "12:06:00",
-          "train_no" : "6027A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "12:32:00",
-          "train_no" : "6029A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "13:06:00",
-          "train_no" : "6031A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "13:14:00",
-          "train_no" : "6033A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "13:32:00",
-          "train_no" : "6035D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "13:49:00",
-          "train_no" : "6037A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "14:21:00",
-          "train_no" : "6039A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "14:45:00",
-          "train_no" : "6041B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "15:10:00",
-          "train_no" : "6043B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "15:19:00",
-          "train_no" : "6045A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "15:37:00",
-          "train_no" : "6047B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "16:12:00",
-          "train_no" : "6049B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "16:39:00",
-          "train_no" : "6051A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "17:03:00",
-          "train_no" : "6053A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "17:22:00",
-          "train_no" : "6055A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "17:42:00",
-          "train_no" : "6057A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "18:10:00",
-          "train_no" : "6059B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "18:27:00",
-          "train_no" : "6061A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "18:58:00",
-          "train_no" : "6063A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "19:32:00",
-          "train_no" : "6065A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "19:55:30",
-          "train_no" : "6067B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "20:18:00",
-          "train_no" : "6069A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "20:46:30",
-          "train_no" : "6071B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "20:57:00",
-          "train_no" : "6073A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "21:49:00",
-          "train_no" : "6077A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "22:24:00",
-          "train_no" : "6079A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "RAJAWALI",
-          "time_at_station" : "22:53:00",
-          "train_no" : "6081A"
+          "time_at_station" : "22:28:00",
+          "train_no" : "5596"
         }
       ]
     },
@@ -629,7 +669,7 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "JAKARTAKOTA-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "05:20:00",
+          "time_at_station" : "05:04:00",
           "train_no" : "5502"
         },
         {
@@ -639,8 +679,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "05:57:30",
-          "train_no" : "5506A"
+          "time_at_station" : "05:58:00",
+          "train_no" : "5508"
         },
         {
           "color" : "#0084D8",
@@ -649,8 +689,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "06:15:30",
-          "train_no" : "5508A"
+          "time_at_station" : "06:38:00",
+          "train_no" : "5512"
         },
         {
           "color" : "#0084D8",
@@ -659,8 +699,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "07:11:30",
-          "train_no" : "5512A"
+          "time_at_station" : "07:02:00",
+          "train_no" : "5514"
         },
         {
           "color" : "#0084D8",
@@ -669,8 +709,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "07:52:30",
-          "train_no" : "5516A"
+          "time_at_station" : "07:13:00",
+          "train_no" : "5516"
         },
         {
           "color" : "#0084D8",
@@ -679,8 +719,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "08:15:30",
-          "train_no" : "5518A"
+          "time_at_station" : "07:39:00",
+          "train_no" : "5520"
         },
         {
           "color" : "#0084D8",
@@ -689,8 +729,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "10:12:30",
-          "train_no" : "5528A"
+          "time_at_station" : "07:58:00",
+          "train_no" : "5522"
         },
         {
           "color" : "#0084D8",
@@ -699,8 +739,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "10:47:30",
-          "train_no" : "5530A"
+          "time_at_station" : "08:36:00",
+          "train_no" : "5526"
         },
         {
           "color" : "#0084D8",
@@ -709,8 +749,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "11:27:30",
-          "train_no" : "5534A"
+          "time_at_station" : "08:57:00",
+          "train_no" : "5528"
         },
         {
           "color" : "#0084D8",
@@ -719,8 +759,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "11:47:30",
-          "train_no" : "5536A"
+          "time_at_station" : "09:25:00",
+          "train_no" : "5530"
         },
         {
           "color" : "#0084D8",
@@ -729,8 +769,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "12:49:30",
-          "train_no" : "5540A"
+          "time_at_station" : "10:02:00",
+          "train_no" : "5532"
         },
         {
           "color" : "#0084D8",
@@ -739,8 +779,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "13:14:30",
-          "train_no" : "5542B"
+          "time_at_station" : "10:09:00",
+          "train_no" : "5534"
         },
         {
           "color" : "#0084D8",
@@ -749,8 +789,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "13:47:30",
-          "train_no" : "5544A"
+          "time_at_station" : "10:57:00",
+          "train_no" : "5540"
         },
         {
           "color" : "#0084D8",
@@ -759,8 +799,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "14:54:30",
-          "train_no" : "5548A"
+          "time_at_station" : "11:28:00",
+          "train_no" : "5542"
         },
         {
           "color" : "#0084D8",
@@ -769,8 +809,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "15:20:30",
-          "train_no" : "5550A"
+          "time_at_station" : "12:15:00",
+          "train_no" : "5546"
         },
         {
           "color" : "#0084D8",
@@ -779,8 +819,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "16:10:30",
-          "train_no" : "5554A"
+          "time_at_station" : "12:40:00",
+          "train_no" : "5548"
         },
         {
           "color" : "#0084D8",
@@ -789,8 +829,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "16:43:30",
-          "train_no" : "5556A"
+          "time_at_station" : "13:21:00",
+          "train_no" : "5550"
         },
         {
           "color" : "#0084D8",
@@ -799,8 +839,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "17:15:30",
-          "train_no" : "5558A"
+          "time_at_station" : "14:00:00",
+          "train_no" : "5554"
         },
         {
           "color" : "#0084D8",
@@ -809,8 +849,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "17:51:30",
-          "train_no" : "5560A"
+          "time_at_station" : "14:24:30",
+          "train_no" : "5556"
         },
         {
           "color" : "#0084D8",
@@ -819,8 +859,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "19:26:30",
-          "train_no" : "5566B"
+          "time_at_station" : "14:53:00",
+          "train_no" : "5558"
         },
         {
           "color" : "#0084D8",
@@ -829,8 +869,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "20:10:30",
-          "train_no" : "5570A"
+          "time_at_station" : "16:05:00",
+          "train_no" : "5564"
         },
         {
           "color" : "#0084D8",
@@ -839,8 +879,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "20:25:30",
-          "train_no" : "5572A"
+          "time_at_station" : "16:38:00",
+          "train_no" : "5566"
         },
         {
           "color" : "#0084D8",
@@ -849,8 +889,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "20:40:30",
-          "train_no" : "5574A"
+          "time_at_station" : "16:57:00",
+          "train_no" : "5568"
         },
         {
           "color" : "#0084D8",
@@ -859,8 +899,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "21:51:30",
-          "train_no" : "5580A"
+          "time_at_station" : "17:48:00",
+          "train_no" : "5572"
         },
         {
           "color" : "#0084D8",
@@ -869,8 +909,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "22:20:30",
-          "train_no" : "5582A"
+          "time_at_station" : "18:51:00",
+          "train_no" : "5576"
         },
         {
           "color" : "#0084D8",
@@ -879,11 +919,61 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-BEKASI",
           "station_name" : "RAJAWALI",
-          "time_at_station" : "22:45:30",
-          "train_no" : "5584A"
+          "time_at_station" : "19:06:00",
+          "train_no" : "5578"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "19:20:00",
+          "train_no" : "5580"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "19:48:00",
+          "train_no" : "5582"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "20:09:00",
+          "train_no" : "5584"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "20:25:00",
+          "train_no" : "5586"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "RAJAWALI",
+          "time_at_station" : "22:13:00",
+          "train_no" : "5594"
         }
       ]
     }
   ],
-  "timestamp" : 1794990205
+  "timestamp" : 1796389522
 }

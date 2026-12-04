@@ -38,130 +38,8 @@
         "line" : 1,
         "station_id" : "DU",
         "station_name" : "Duri",
-        "time" : 4,
-        "transit" : true
-      },
-      {
-        "distance" : 1230,
-        "i_lat" : -6.144674,
-        "i_long" : 106.79867,
-        "line" : 1,
-        "station_id" : "AK",
-        "station_name" : "Angke",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 4102,
-        "i_lat" : -6.132549,
-        "i_long" : 106.826365,
-        "line" : 4,
-        "station_id" : "KPB",
-        "station_name" : "Kampung Bandan",
-        "time" : 8,
-        "transit" : true
-      },
-      {
-        "distance" : 1444,
-        "i_lat" : -6.14505,
-        "i_long" : 106.836569,
-        "line" : 11,
-        "station_id" : "RJW",
-        "station_name" : "Rajawali",
         "time" : 3,
         "transit" : false
-      },
-      {
-        "distance" : 1901,
-        "i_lat" : -6.161728,
-        "i_long" : 106.839204,
-        "line" : 11,
-        "station_id" : "KMO",
-        "station_name" : "Kemayoran",
-        "time" : 6,
-        "transit" : false
-      },
-      {
-        "distance" : 1436,
-        "i_lat" : -6.174784,
-        "i_long" : 106.84368,
-        "line" : 11,
-        "station_id" : "PSE",
-        "station_name" : "Pasar Senen",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 1567,
-        "i_lat" : -6.185975,
-        "i_long" : 106.850107,
-        "line" : 11,
-        "station_id" : "GST",
-        "station_name" : "Gang Sentiong",
-        "time" : 8,
-        "transit" : false
-      },
-      {
-        "distance" : 973,
-        "i_lat" : -6.193792,
-        "i_long" : 106.855437,
-        "line" : 11,
-        "station_id" : "KMT",
-        "station_name" : "Kramat",
-        "time" : 1,
-        "transit" : false
-      },
-      {
-        "distance" : 1829,
-        "i_lat" : -6.209188,
-        "i_long" : 106.861737,
-        "line" : 11,
-        "station_id" : "POK",
-        "station_name" : "Pondok Jati",
-        "time" : 2,
-        "transit" : false
-      }
-    ],
-    [
-      {
-        "distance" : 0,
-        "i_lat" : -6.1587309999999995,
-        "i_long" : 106.756522,
-        "line" : 5,
-        "station_id" : "TKO",
-        "station_name" : "Taman Kota",
-        "time" : 0,
-        "transit" : false
-      },
-      {
-        "distance" : 1614,
-        "i_lat" : -6.161433,
-        "i_long" : 106.771379,
-        "line" : 5,
-        "station_id" : "PSG",
-        "station_name" : "Pesing",
-        "time" : 2,
-        "transit" : false
-      },
-      {
-        "distance" : 2036,
-        "i_lat" : -6.162021,
-        "i_long" : 106.788277,
-        "line" : 5,
-        "station_id" : "GRG",
-        "station_name" : "Grogol",
-        "time" : 2,
-        "transit" : false
-      },
-      {
-        "distance" : 1700,
-        "i_lat" : -6.155215,
-        "i_long" : 106.800832,
-        "line" : 1,
-        "station_id" : "DU",
-        "station_name" : "Duri",
-        "time" : 4,
-        "transit" : true
       },
       {
         "distance" : 3632,
@@ -211,7 +89,7 @@
         "station_id" : "MRI",
         "station_name" : "Manggarai",
         "time" : 8,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 1275,
@@ -220,7 +98,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -240,7 +118,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ],
@@ -282,7 +160,7 @@
         "line" : 1,
         "station_id" : "DU",
         "station_name" : "Duri",
-        "time" : 4,
+        "time" : 3,
         "transit" : true
       },
       {
@@ -302,7 +180,129 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
+        "time" : 7,
+        "transit" : true
+      },
+      {
+        "distance" : 1444,
+        "i_lat" : -6.14505,
+        "i_long" : 106.836569,
+        "line" : 11,
+        "station_id" : "RJW",
+        "station_name" : "Rajawali",
+        "time" : 3,
+        "transit" : false
+      },
+      {
+        "distance" : 1901,
+        "i_lat" : -6.161728,
+        "i_long" : 106.839204,
+        "line" : 11,
+        "station_id" : "KMO",
+        "station_name" : "Kemayoran",
+        "time" : 6,
+        "transit" : false
+      },
+      {
+        "distance" : 1436,
+        "i_lat" : -6.174784,
+        "i_long" : 106.84368,
+        "line" : 11,
+        "station_id" : "PSE",
+        "station_name" : "Pasar Senen",
+        "time" : 4,
+        "transit" : false
+      },
+      {
+        "distance" : 1567,
+        "i_lat" : -6.185975,
+        "i_long" : 106.850107,
+        "line" : 11,
+        "station_id" : "GST",
+        "station_name" : "Gang Sentiong",
         "time" : 8,
+        "transit" : false
+      },
+      {
+        "distance" : 973,
+        "i_lat" : -6.193792,
+        "i_long" : 106.855437,
+        "line" : 11,
+        "station_id" : "KMT",
+        "station_name" : "Kramat",
+        "time" : 3,
+        "transit" : false
+      },
+      {
+        "distance" : 1829,
+        "i_lat" : -6.209188,
+        "i_long" : 106.861737,
+        "line" : 11,
+        "station_id" : "POK",
+        "station_name" : "Pondok Jati",
+        "time" : 3,
+        "transit" : false
+      }
+    ],
+    [
+      {
+        "distance" : 0,
+        "i_lat" : -6.1587309999999995,
+        "i_long" : 106.756522,
+        "line" : 5,
+        "station_id" : "TKO",
+        "station_name" : "Taman Kota",
+        "time" : 0,
+        "transit" : false
+      },
+      {
+        "distance" : 1614,
+        "i_lat" : -6.161433,
+        "i_long" : 106.771379,
+        "line" : 5,
+        "station_id" : "PSG",
+        "station_name" : "Pesing",
+        "time" : 2,
+        "transit" : false
+      },
+      {
+        "distance" : 2036,
+        "i_lat" : -6.162021,
+        "i_long" : 106.788277,
+        "line" : 5,
+        "station_id" : "GRG",
+        "station_name" : "Grogol",
+        "time" : 2,
+        "transit" : false
+      },
+      {
+        "distance" : 1700,
+        "i_lat" : -6.155215,
+        "i_long" : 106.800832,
+        "line" : 1,
+        "station_id" : "DU",
+        "station_name" : "Duri",
+        "time" : 3,
+        "transit" : true
+      },
+      {
+        "distance" : 1230,
+        "i_lat" : -6.144674,
+        "i_long" : 106.79867,
+        "line" : 1,
+        "station_id" : "AK",
+        "station_name" : "Angke",
+        "time" : 4,
+        "transit" : false
+      },
+      {
+        "distance" : 4102,
+        "i_lat" : -6.132549,
+        "i_long" : 106.826365,
+        "line" : 4,
+        "station_id" : "KPB",
+        "station_name" : "Kampung Bandan",
+        "time" : 7,
         "transit" : true
       },
       {
@@ -332,7 +332,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -342,7 +342,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -352,7 +352,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -362,7 +362,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -372,7 +372,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -382,7 +382,7 @@
         "line" : 2,
         "station_id" : "MRI",
         "station_name" : "Manggarai",
-        "time" : 7,
+        "time" : 5,
         "transit" : true
       },
       {
@@ -392,7 +392,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -412,7 +412,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ]

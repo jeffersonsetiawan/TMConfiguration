@@ -38,7 +38,7 @@
         "line" : 6,
         "station_id" : "JMU",
         "station_name" : "Jurang Mangu",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -68,7 +68,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -78,7 +78,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -88,7 +88,7 @@
         "line" : 3,
         "station_id" : "CC",
         "station_name" : "Cicayur",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -118,7 +118,7 @@
         "line" : 3,
         "station_id" : "CJT",
         "station_name" : "Cilejit",
-        "time" : 7,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -128,7 +128,7 @@
         "line" : 0,
         "station_id" : "DAR",
         "station_name" : "Daru",
-        "time" : 5,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -158,7 +158,7 @@
         "line" : 3,
         "station_id" : "CKY",
         "station_name" : "Cikoya",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       }
     ]

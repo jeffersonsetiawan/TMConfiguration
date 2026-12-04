@@ -11,8 +11,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "05:41:30",
-          "train_no" : "1612D"
+          "time_at_station" : "05:40:30",
+          "train_no" : "1606F"
         },
         {
           "color" : "#16812B",
@@ -21,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "06:43:00",
-          "train_no" : "1620D"
+          "time_at_station" : "06:44:00",
+          "train_no" : "1614"
         },
         {
           "color" : "#16812B",
@@ -31,8 +31,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "07:06:00",
-          "train_no" : "1624D"
+          "time_at_station" : "07:10:00",
+          "train_no" : "1618"
         },
         {
           "color" : "#16812B",
@@ -41,8 +41,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "08:06:00",
-          "train_no" : "1636D"
+          "time_at_station" : "08:10:00",
+          "train_no" : "1630"
         },
         {
           "color" : "#16812B",
@@ -51,8 +51,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "08:48:00",
-          "train_no" : "1644D"
+          "time_at_station" : "08:50:00",
+          "train_no" : "1638"
         },
         {
           "color" : "#16812B",
@@ -61,8 +61,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "09:28:00",
-          "train_no" : "1652D"
+          "time_at_station" : "09:31:00",
+          "train_no" : "1646"
         },
         {
           "color" : "#16812B",
@@ -71,8 +71,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "10:06:00",
-          "train_no" : "1660D"
+          "time_at_station" : "10:17:00",
+          "train_no" : "1654"
         },
         {
           "color" : "#16812B",
@@ -81,8 +81,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "10:49:00",
-          "train_no" : "1668D"
+          "time_at_station" : "10:57:00",
+          "train_no" : "1662"
         },
         {
           "color" : "#16812B",
@@ -91,8 +91,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "17:50:00",
-          "train_no" : "1746D"
+          "time_at_station" : "17:39:30",
+          "train_no" : "1730"
         },
         {
           "color" : "#16812B",
@@ -101,8 +101,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "18:29:00",
-          "train_no" : "1754D"
+          "time_at_station" : "18:19:30",
+          "train_no" : "1738"
         },
         {
           "color" : "#16812B",
@@ -111,8 +111,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "19:09:00",
-          "train_no" : "1762D"
+          "time_at_station" : "18:59:30",
+          "train_no" : "1746"
         },
         {
           "color" : "#16812B",
@@ -121,8 +121,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "20:29:00",
-          "train_no" : "1776D"
+          "time_at_station" : "20:26:30",
+          "train_no" : "1762"
         },
         {
           "color" : "#16812B",
@@ -131,8 +131,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "20:49:00",
-          "train_no" : "1780D"
+          "time_at_station" : "20:46:30",
+          "train_no" : "1766"
         },
         {
           "color" : "#16812B",
@@ -141,44 +141,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "TENJO",
-          "time_at_station" : "21:09:00",
-          "train_no" : "1784D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "PRP",
-      "dest_station_name" : "PARUNGPANJANG",
-      "trains" : [
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-PARUNGPANJANG",
-          "station_name" : "TENJO",
-          "time_at_station" : "00:03:30",
-          "train_no" : "1831"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-PARUNGPANJANG",
-          "station_name" : "TENJO",
-          "time_at_station" : "21:29:00",
-          "train_no" : "1811A"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-PARUNGPANJANG",
-          "station_name" : "TENJO",
-          "time_at_station" : "23:06:30",
-          "train_no" : "1823"
+          "time_at_station" : "21:08:30",
+          "train_no" : "1770"
         }
       ]
     },
@@ -193,8 +157,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "04:29:30",
-          "train_no" : "1621D"
+          "time_at_station" : "04:29:00",
+          "train_no" : "1615"
         },
         {
           "color" : "#16812B",
@@ -203,8 +167,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "04:47:30",
-          "train_no" : "1625D"
+          "time_at_station" : "04:48:30",
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -213,8 +177,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "04:56:00",
-          "train_no" : "1627D"
+          "time_at_station" : "04:57:30",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -223,8 +187,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "05:06:30",
-          "train_no" : "1629D"
+          "time_at_station" : "05:08:30",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -233,8 +197,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "05:27:30",
-          "train_no" : "1633D"
+          "time_at_station" : "05:28:30",
+          "train_no" : "1627"
         },
         {
           "color" : "#16812B",
@@ -243,8 +207,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "05:46:30",
-          "train_no" : "1637D"
+          "time_at_station" : "05:48:30",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -253,8 +217,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "05:58:00",
-          "train_no" : "1639D"
+          "time_at_station" : "05:58:30",
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -263,8 +227,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "06:10:30",
-          "train_no" : "1641D"
+          "time_at_station" : "06:08:30",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -273,8 +237,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "06:29:30",
-          "train_no" : "1645D"
+          "time_at_station" : "06:28:30",
+          "train_no" : "1639"
         },
         {
           "color" : "#16812B",
@@ -284,7 +248,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
           "time_at_station" : "06:48:30",
-          "train_no" : "1649D"
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -293,8 +257,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "06:58:00",
-          "train_no" : "1651D"
+          "time_at_station" : "07:00:30",
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -303,8 +267,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:09:30",
-          "train_no" : "1653D"
+          "time_at_station" : "07:14:30",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -313,8 +277,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:30:30",
-          "train_no" : "1657D"
+          "time_at_station" : "07:35:30",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -323,8 +287,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:40:00",
-          "train_no" : "1659D"
+          "time_at_station" : "07:44:30",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -333,8 +297,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:51:30",
-          "train_no" : "1661D"
+          "time_at_station" : "07:55:30",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -343,8 +307,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:11:30",
-          "train_no" : "1665D"
+          "time_at_station" : "08:15:30",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -353,8 +317,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:21:00",
-          "train_no" : "1667D"
+          "time_at_station" : "08:25:30",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -363,8 +327,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:31:30",
-          "train_no" : "1669D"
+          "time_at_station" : "08:35:30",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -373,8 +337,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:50:30",
-          "train_no" : "1673D"
+          "time_at_station" : "08:56:30",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -383,8 +347,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:03:00",
-          "train_no" : "1675D"
+          "time_at_station" : "09:06:30",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -393,8 +357,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:12:30",
-          "train_no" : "1677D"
+          "time_at_station" : "09:16:30",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -403,8 +367,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:33:30",
-          "train_no" : "1681D"
+          "time_at_station" : "09:38:30",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -413,8 +377,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:43:00",
-          "train_no" : "1683D"
+          "time_at_station" : "09:48:30",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -423,8 +387,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:56:30",
-          "train_no" : "1685D"
+          "time_at_station" : "09:58:30",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -433,8 +397,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:09:30",
-          "train_no" : "1689D"
+          "time_at_station" : "10:16:30",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -443,8 +407,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:21:00",
-          "train_no" : "1691D"
+          "time_at_station" : "10:32:30",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -453,8 +417,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:35:30",
-          "train_no" : "1693D"
+          "time_at_station" : "10:42:30",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -463,8 +427,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:56:30",
-          "train_no" : "1701D"
+          "time_at_station" : "11:06:30",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -473,8 +437,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "11:10:00",
-          "train_no" : "1699D"
+          "time_at_station" : "11:16:30",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -483,8 +447,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "11:30:30",
-          "train_no" : "1703D"
+          "time_at_station" : "11:31:30",
+          "train_no" : "1693"
         },
         {
           "color" : "#16812B",
@@ -493,8 +457,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "11:56:30",
-          "train_no" : "1707D"
+          "time_at_station" : "11:48:30",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
@@ -503,8 +467,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "12:10:30",
-          "train_no" : "1711D"
+          "time_at_station" : "12:18:30",
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
@@ -513,8 +477,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "12:31:30",
-          "train_no" : "1715D"
+          "time_at_station" : "12:44:30",
+          "train_no" : "1703"
         },
         {
           "color" : "#16812B",
@@ -523,8 +487,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "13:00:30",
-          "train_no" : "1719D"
+          "time_at_station" : "13:08:30",
+          "train_no" : "1707"
         },
         {
           "color" : "#16812B",
@@ -533,8 +497,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "13:20:30",
-          "train_no" : "1723D"
+          "time_at_station" : "13:28:30",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
@@ -543,8 +507,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "13:40:30",
-          "train_no" : "1725D"
+          "time_at_station" : "13:44:30",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
@@ -553,8 +517,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "14:00:30",
-          "train_no" : "1729D"
+          "time_at_station" : "14:01:30",
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
@@ -563,8 +527,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "14:26:30",
-          "train_no" : "1733D"
+          "time_at_station" : "14:24:30",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
@@ -573,8 +537,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "14:40:30",
-          "train_no" : "1737D"
+          "time_at_station" : "14:37:30",
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
@@ -583,8 +547,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:01:30",
-          "train_no" : "1741D"
+          "time_at_station" : "14:57:30",
+          "train_no" : "1727"
         },
         {
           "color" : "#16812B",
@@ -593,8 +557,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:20:30",
-          "train_no" : "1745D"
+          "time_at_station" : "15:26:30",
+          "train_no" : "1733"
         },
         {
           "color" : "#16812B",
@@ -603,8 +567,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:38:30",
-          "train_no" : "1749D"
+          "time_at_station" : "15:46:30",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
@@ -613,8 +577,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:59:30",
-          "train_no" : "1753D"
+          "time_at_station" : "16:08:30",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
@@ -623,8 +587,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "16:19:30",
-          "train_no" : "1757D"
+          "time_at_station" : "16:28:30",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
@@ -633,8 +597,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "16:38:30",
-          "train_no" : "1761D"
+          "time_at_station" : "16:48:30",
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
@@ -643,8 +607,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "17:00:30",
-          "train_no" : "1765D"
+          "time_at_station" : "17:08:30",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
@@ -653,8 +617,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "17:23:30",
-          "train_no" : "1769D"
+          "time_at_station" : "17:26:30",
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
@@ -663,18 +627,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "17:35:30",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TENJO",
-          "time_at_station" : "17:58:30",
-          "train_no" : "1775D"
+          "time_at_station" : "17:46:30",
+          "train_no" : "1759"
         },
         {
           "color" : "#16812B",
@@ -683,8 +637,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:08:00",
-          "train_no" : "1777D"
+          "time_at_station" : "17:55:30",
+          "train_no" : "1761"
         },
         {
           "color" : "#16812B",
@@ -693,8 +647,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:18:30",
-          "train_no" : "1779D"
+          "time_at_station" : "18:06:30",
+          "train_no" : "1763"
         },
         {
           "color" : "#16812B",
@@ -703,8 +657,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:38:30",
-          "train_no" : "1783D"
+          "time_at_station" : "18:26:30",
+          "train_no" : "1767"
         },
         {
           "color" : "#16812B",
@@ -713,8 +667,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:48:00",
-          "train_no" : "1785D"
+          "time_at_station" : "18:35:30",
+          "train_no" : "1769"
         },
         {
           "color" : "#16812B",
@@ -723,8 +677,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:59:30",
-          "train_no" : "1787D"
+          "time_at_station" : "18:46:30",
+          "train_no" : "1771"
         },
         {
           "color" : "#16812B",
@@ -733,8 +687,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "19:19:30",
-          "train_no" : "1791D"
+          "time_at_station" : "19:06:30",
+          "train_no" : "1775"
         },
         {
           "color" : "#16812B",
@@ -743,8 +697,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "19:40:00",
-          "train_no" : "1793D"
+          "time_at_station" : "19:15:30",
+          "train_no" : "1777"
         },
         {
           "color" : "#16812B",
@@ -753,8 +707,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "19:50:30",
-          "train_no" : "1795D"
+          "time_at_station" : "19:26:30",
+          "train_no" : "1779"
         },
         {
           "color" : "#16812B",
@@ -763,8 +717,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:11:30",
-          "train_no" : "1799D"
+          "time_at_station" : "19:47:30",
+          "train_no" : "1783"
         },
         {
           "color" : "#16812B",
@@ -773,8 +727,28 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:33:30",
-          "train_no" : "1801D"
+          "time_at_station" : "20:08:30",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "TENJO",
+          "time_at_station" : "20:28:30",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "TENJO",
+          "time_at_station" : "20:46:30",
+          "train_no" : "1791"
         },
         {
           "color" : "#16812B",
@@ -783,8 +757,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:44:00",
-          "train_no" : "1803D"
+          "time_at_station" : "20:56:30",
+          "train_no" : "1793"
         },
         {
           "color" : "#16812B",
@@ -793,8 +767,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:55:30",
-          "train_no" : "1805D"
+          "time_at_station" : "21:12:30",
+          "train_no" : "1795"
         },
         {
           "color" : "#16812B",
@@ -803,8 +777,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "21:18:30",
-          "train_no" : "1809D"
+          "time_at_station" : "21:32:30",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "TENJO",
+          "time_at_station" : "21:42:30",
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
@@ -813,8 +797,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "21:40:30",
-          "train_no" : "1813D"
+          "time_at_station" : "21:56:30",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
@@ -823,18 +807,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "TENJO",
-          "time_at_station" : "21:51:30",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "TENJO",
-          "time_at_station" : "22:34:30",
-          "train_no" : "1819D"
+          "time_at_station" : "22:31:30",
+          "train_no" : "1805"
         }
       ]
     },
@@ -850,7 +824,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
           "time_at_station" : "00:09:30",
-          "train_no" : "1814D"
+          "train_no" : "1798"
         },
         {
           "color" : "#16812B",
@@ -859,8 +833,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "00:27:30",
-          "train_no" : "1816D"
+          "time_at_station" : "00:20:30",
+          "train_no" : "1800"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "TENJO",
+          "time_at_station" : "00:40:30",
+          "train_no" : "1804"
         },
         {
           "color" : "#16812B",
@@ -869,8 +853,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "04:30:30",
-          "train_no" : "1602D"
+          "time_at_station" : "04:29:30",
+          "train_no" : "1600"
         },
         {
           "color" : "#93ca3e",
@@ -879,8 +863,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "04:51:30",
-          "train_no" : "1606A"
+          "time_at_station" : "04:52:30",
+          "train_no" : "1602"
         },
         {
           "color" : "#16812B",
@@ -890,7 +874,7 @@
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "TENJO",
           "time_at_station" : "05:31:30",
-          "train_no" : "1610D"
+          "train_no" : "1604"
         },
         {
           "color" : "#16812B",
@@ -900,7 +884,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
           "time_at_station" : "05:58:30",
-          "train_no" : "1614D"
+          "train_no" : "1608"
         },
         {
           "color" : "#16812B",
@@ -909,8 +893,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "06:19:30",
-          "train_no" : "1616D"
+          "time_at_station" : "06:20:30",
+          "train_no" : "1610"
         },
         {
           "color" : "#16812B",
@@ -919,8 +903,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "06:32:30",
-          "train_no" : "1618D"
+          "time_at_station" : "06:33:30",
+          "train_no" : "1612"
         },
         {
           "color" : "#16812B",
@@ -929,8 +913,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "06:56:30",
-          "train_no" : "1622D"
+          "time_at_station" : "07:00:30",
+          "train_no" : "1616"
         },
         {
           "color" : "#16812B",
@@ -939,8 +923,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:15:30",
-          "train_no" : "1626D"
+          "time_at_station" : "07:20:30",
+          "train_no" : "1620"
         },
         {
           "color" : "#16812B",
@@ -949,8 +933,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:35:30",
-          "train_no" : "1630D"
+          "time_at_station" : "07:40:30",
+          "train_no" : "1624"
         },
         {
           "color" : "#16812B",
@@ -959,8 +943,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "07:56:30",
-          "train_no" : "1634D"
+          "time_at_station" : "08:00:30",
+          "train_no" : "1628"
         },
         {
           "color" : "#16812B",
@@ -969,8 +953,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:17:30",
-          "train_no" : "1638D"
+          "time_at_station" : "08:20:30",
+          "train_no" : "1632"
         },
         {
           "color" : "#16812B",
@@ -979,8 +963,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:36:30",
-          "train_no" : "1642D"
+          "time_at_station" : "08:40:30",
+          "train_no" : "1636"
         },
         {
           "color" : "#16812B",
@@ -989,8 +973,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "08:58:30",
-          "train_no" : "1646D"
+          "time_at_station" : "09:01:30",
+          "train_no" : "1640"
         },
         {
           "color" : "#16812B",
@@ -999,8 +983,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:18:30",
-          "train_no" : "1650D"
+          "time_at_station" : "09:21:30",
+          "train_no" : "1644"
         },
         {
           "color" : "#16812B",
@@ -1009,8 +993,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:39:30",
-          "train_no" : "1654D"
+          "time_at_station" : "09:45:30",
+          "train_no" : "1648"
         },
         {
           "color" : "#16812B",
@@ -1019,8 +1003,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "09:56:30",
-          "train_no" : "1658D"
+          "time_at_station" : "10:07:30",
+          "train_no" : "1652"
         },
         {
           "color" : "#16812B",
@@ -1029,8 +1013,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:19:30",
-          "train_no" : "1662D"
+          "time_at_station" : "10:27:30",
+          "train_no" : "1656"
         },
         {
           "color" : "#16812B",
@@ -1039,8 +1023,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:39:30",
-          "train_no" : "1666D"
+          "time_at_station" : "10:47:30",
+          "train_no" : "1660"
         },
         {
           "color" : "#16812B",
@@ -1049,8 +1033,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "10:59:30",
-          "train_no" : "1670D"
+          "time_at_station" : "11:07:30",
+          "train_no" : "1664"
         },
         {
           "color" : "#16812B",
@@ -1059,8 +1043,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "11:20:30",
-          "train_no" : "1674D"
+          "time_at_station" : "11:27:30",
+          "train_no" : "1668"
         },
         {
           "color" : "#16812B",
@@ -1069,8 +1053,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "11:41:30",
-          "train_no" : "1678D"
+          "time_at_station" : "11:47:30",
+          "train_no" : "1672"
         },
         {
           "color" : "#16812B",
@@ -1079,8 +1063,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "12:00:30",
-          "train_no" : "1682D"
+          "time_at_station" : "12:09:30",
+          "train_no" : "1676"
         },
         {
           "color" : "#16812B",
@@ -1089,8 +1073,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "12:25:30",
-          "train_no" : "1686D"
+          "time_at_station" : "12:29:30",
+          "train_no" : "1680"
         },
         {
           "color" : "#16812B",
@@ -1099,8 +1083,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "12:39:30",
-          "train_no" : "1690D"
+          "time_at_station" : "12:47:30",
+          "train_no" : "1682"
         },
         {
           "color" : "#16812B",
@@ -1109,8 +1093,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "13:02:30",
-          "train_no" : "1694D"
+          "time_at_station" : "13:13:30",
+          "train_no" : "1686"
         },
         {
           "color" : "#16812B",
@@ -1119,8 +1103,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "13:26:30",
-          "train_no" : "1702D"
+          "time_at_station" : "13:37:30",
+          "train_no" : "1690"
         },
         {
           "color" : "#16812B",
@@ -1129,8 +1113,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "13:57:30",
-          "train_no" : "1704D"
+          "time_at_station" : "14:02:30",
+          "train_no" : "1694"
         },
         {
           "color" : "#16812B",
@@ -1139,8 +1123,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "14:23:30",
-          "train_no" : "1708D"
+          "time_at_station" : "14:29:30",
+          "train_no" : "1698"
         },
         {
           "color" : "#16812B",
@@ -1149,8 +1133,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "14:40:30",
-          "train_no" : "1712D"
+          "time_at_station" : "14:53:30",
+          "train_no" : "1700"
         },
         {
           "color" : "#16812B",
@@ -1159,8 +1143,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:01:30",
-          "train_no" : "1716D"
+          "time_at_station" : "15:06:30",
+          "train_no" : "1702"
         },
         {
           "color" : "#16812B",
@@ -1169,8 +1153,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:18:30",
-          "train_no" : "1718D"
+          "time_at_station" : "15:29:30",
+          "train_no" : "1706"
         },
         {
           "color" : "#16812B",
@@ -1179,8 +1163,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:39:30",
-          "train_no" : "1722D"
+          "time_at_station" : "15:49:30",
+          "train_no" : "1710"
         },
         {
           "color" : "#16812B",
@@ -1189,8 +1173,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "15:52:30",
-          "train_no" : "1724D"
+          "time_at_station" : "16:10:30",
+          "train_no" : "1714"
         },
         {
           "color" : "#16812B",
@@ -1199,8 +1183,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "16:16:30",
-          "train_no" : "1728D"
+          "time_at_station" : "16:23:30",
+          "train_no" : "1716"
         },
         {
           "color" : "#16812B",
@@ -1209,8 +1193,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "16:41:30",
-          "train_no" : "1732D"
+          "time_at_station" : "16:46:30",
+          "train_no" : "1720"
         },
         {
           "color" : "#16812B",
@@ -1219,8 +1203,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "16:54:30",
-          "train_no" : "1736D"
+          "time_at_station" : "17:10:30",
+          "train_no" : "1724"
         },
         {
           "color" : "#16812B",
@@ -1229,8 +1213,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "17:19:30",
-          "train_no" : "1740D"
+          "time_at_station" : "17:30:30",
+          "train_no" : "1728"
         },
         {
           "color" : "#16812B",
@@ -1239,8 +1223,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "17:39:30",
-          "train_no" : "1744D"
+          "time_at_station" : "17:50:30",
+          "train_no" : "1732"
         },
         {
           "color" : "#16812B",
@@ -1249,8 +1233,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "17:59:30",
-          "train_no" : "1748D"
+          "time_at_station" : "18:10:30",
+          "train_no" : "1736"
         },
         {
           "color" : "#16812B",
@@ -1259,8 +1243,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:18:30",
-          "train_no" : "1752D"
+          "time_at_station" : "18:30:30",
+          "train_no" : "1740"
         },
         {
           "color" : "#16812B",
@@ -1269,8 +1253,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:38:30",
-          "train_no" : "1756D"
+          "time_at_station" : "18:51:30",
+          "train_no" : "1744"
         },
         {
           "color" : "#16812B",
@@ -1279,8 +1263,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "18:58:30",
-          "train_no" : "1760D"
+          "time_at_station" : "19:10:30",
+          "train_no" : "1748"
         },
         {
           "color" : "#16812B",
@@ -1289,8 +1273,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "19:19:30",
-          "train_no" : "1764D"
+          "time_at_station" : "19:30:30",
+          "train_no" : "1752"
         },
         {
           "color" : "#16812B",
@@ -1299,8 +1283,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "19:38:30",
-          "train_no" : "1768D"
+          "time_at_station" : "19:57:30",
+          "train_no" : "1756"
         },
         {
           "color" : "#16812B",
@@ -1309,8 +1293,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:01:30",
-          "train_no" : "1770D"
+          "time_at_station" : "20:17:30",
+          "train_no" : "1760"
         },
         {
           "color" : "#16812B",
@@ -1319,8 +1303,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:18:30",
-          "train_no" : "1774D"
+          "time_at_station" : "20:37:30",
+          "train_no" : "1764"
         },
         {
           "color" : "#16812B",
@@ -1329,18 +1313,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "20:39:30",
-          "train_no" : "1778D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "TENJO",
-          "time_at_station" : "20:58:30",
-          "train_no" : "1782D"
+          "time_at_station" : "20:59:30",
+          "train_no" : "1768"
         },
         {
           "color" : "#16812B",
@@ -1350,7 +1324,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
           "time_at_station" : "21:20:30",
-          "train_no" : "1786D"
+          "train_no" : "1772"
         },
         {
           "color" : "#16812B",
@@ -1360,7 +1334,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
           "time_at_station" : "21:33:30",
-          "train_no" : "1790D"
+          "train_no" : "1774"
         },
         {
           "color" : "#16812B",
@@ -1369,8 +1343,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "22:00:30",
-          "train_no" : "1792D"
+          "time_at_station" : "21:53:30",
+          "train_no" : "1778"
         },
         {
           "color" : "#16812B",
@@ -1379,8 +1353,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "22:21:30",
-          "train_no" : "1794D"
+          "time_at_station" : "22:20:30",
+          "train_no" : "1782"
         },
         {
           "color" : "#16812B",
@@ -1389,8 +1363,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "22:48:30",
-          "train_no" : "1798D"
+          "time_at_station" : "22:35:30",
+          "train_no" : "1784"
         },
         {
           "color" : "#16812B",
@@ -1399,8 +1373,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "23:06:30",
-          "train_no" : "1802D"
+          "time_at_station" : "22:51:30",
+          "train_no" : "1786"
         },
         {
           "color" : "#16812B",
@@ -1409,8 +1383,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "23:17:30",
-          "train_no" : "1804D"
+          "time_at_station" : "23:20:30",
+          "train_no" : "1792"
         },
         {
           "color" : "#16812B",
@@ -1419,8 +1393,34 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "TENJO",
-          "time_at_station" : "23:46:30",
-          "train_no" : "1810D"
+          "time_at_station" : "23:34:30",
+          "train_no" : "1794"
+        }
+      ]
+    },
+    {
+      "dest_station" : "PRP",
+      "dest_station_name" : "PARUNGPANJANG",
+      "trains" : [
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-PARUNGPANJANG",
+          "station_name" : "TENJO",
+          "time_at_station" : "00:06:30",
+          "train_no" : "1815"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-PARUNGPANJANG",
+          "station_name" : "TENJO",
+          "time_at_station" : "23:10:30",
+          "train_no" : "1811"
         }
       ]
     },
@@ -1435,8 +1435,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "TENJO",
-          "time_at_station" : "22:06:30",
-          "train_no" : "1817D"
+          "time_at_station" : "22:44:30",
+          "train_no" : "1807"
         },
         {
           "color" : "#16812B",
@@ -1445,8 +1445,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "TENJO",
-          "time_at_station" : "22:51:30",
-          "train_no" : "1821D"
+          "time_at_station" : "22:57:30",
+          "train_no" : "1809"
         },
         {
           "color" : "#16812B",
@@ -1455,11 +1455,11 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "TENJO",
-          "time_at_station" : "23:26:30",
-          "train_no" : "1825D"
+          "time_at_station" : "23:35:30",
+          "train_no" : "1813"
         }
       ]
     }
   ],
-  "timestamp" : 1794990209
+  "timestamp" : 1796389534
 }

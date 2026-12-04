@@ -18,7 +18,7 @@
         "line" : 1,
         "station_id" : "BUA",
         "station_name" : "Buaran",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 1,
         "station_id" : "KLDB",
         "station_name" : "Klender Baru",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       }
     ]

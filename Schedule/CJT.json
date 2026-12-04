@@ -1,148 +1,48 @@
 {
   "data" : [
     {
-      "dest_station" : "TGS",
-      "dest_station_name" : "TIGARAKSA",
+      "dest_station" : "SRP",
+      "dest_station_name" : "SERPONG",
       "trains" : [
         {
           "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TIGARAKSA",
+          "route" : "TIGARAKSA-SERPONG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "05:32:30",
-          "train_no" : "1612D"
+          "time_at_station" : "21:32:00",
+          "train_no" : "1797"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
+          "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1620D"
+          "time_at_station" : "22:54:00",
+          "train_no" : "1807"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
+          "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:56:00",
-          "train_no" : "1624D"
+          "time_at_station" : "23:07:00",
+          "train_no" : "1809"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
+          "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:57:00",
-          "train_no" : "1636D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "08:38:00",
-          "train_no" : "1644D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "09:18:00",
-          "train_no" : "1652D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "09:56:00",
-          "train_no" : "1660D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "10:39:00",
-          "train_no" : "1668D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "17:40:00",
-          "train_no" : "1746D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "18:19:00",
-          "train_no" : "1754D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "18:59:00",
-          "train_no" : "1762D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "20:19:00",
-          "train_no" : "1776D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "20:39:00",
-          "train_no" : "1780D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "TGS",
-          "dest_station_name" : "TIGARAKSA",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-TIGARAKSA",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "20:59:00",
-          "train_no" : "1784D"
+          "time_at_station" : "23:45:00",
+          "train_no" : "1813"
         }
       ]
     },
@@ -157,18 +57,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-PARUNGPANJANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "00:12:00",
-          "train_no" : "1831"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-PARUNGPANJANG",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "21:38:00",
-          "train_no" : "1811A"
+          "time_at_station" : "00:16:00",
+          "train_no" : "1815"
         },
         {
           "color" : "#93ca3e",
@@ -177,8 +67,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-PARUNGPANJANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "23:15:00",
-          "train_no" : "1823"
+          "time_at_station" : "23:20:00",
+          "train_no" : "1811"
         }
       ]
     },
@@ -194,7 +84,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
           "time_at_station" : "04:38:00",
-          "train_no" : "1621D"
+          "train_no" : "1615"
         },
         {
           "color" : "#16812B",
@@ -203,8 +93,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "04:56:00",
-          "train_no" : "1625D"
+          "time_at_station" : "04:58:00",
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -213,8 +103,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "05:06:00",
-          "train_no" : "1627D"
+          "time_at_station" : "05:08:00",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -223,8 +113,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "05:16:00",
-          "train_no" : "1629D"
+          "time_at_station" : "05:18:00",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -233,8 +123,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "05:36:00",
-          "train_no" : "1633D"
+          "time_at_station" : "05:38:00",
+          "train_no" : "1627"
         },
         {
           "color" : "#16812B",
@@ -243,8 +133,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "05:55:00",
-          "train_no" : "1637D"
+          "time_at_station" : "05:58:00",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -253,8 +143,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:07:00",
-          "train_no" : "1639D"
+          "time_at_station" : "06:08:00",
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -263,8 +153,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:19:00",
-          "train_no" : "1641D"
+          "time_at_station" : "06:18:00",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -274,7 +164,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
           "time_at_station" : "06:38:00",
-          "train_no" : "1645D"
+          "train_no" : "1639"
         },
         {
           "color" : "#16812B",
@@ -283,8 +173,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:57:00",
-          "train_no" : "1649D"
+          "time_at_station" : "06:58:00",
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -293,8 +183,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:07:00",
-          "train_no" : "1651D"
+          "time_at_station" : "07:10:00",
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -303,8 +193,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:18:00",
-          "train_no" : "1653D"
+          "time_at_station" : "07:24:00",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -313,8 +203,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:39:00",
-          "train_no" : "1657D"
+          "time_at_station" : "07:45:00",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -323,8 +213,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:49:00",
-          "train_no" : "1659D"
+          "time_at_station" : "07:55:00",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -333,8 +223,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:00:00",
-          "train_no" : "1661D"
+          "time_at_station" : "08:05:00",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -343,8 +233,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:20:00",
-          "train_no" : "1665D"
+          "time_at_station" : "08:25:00",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -353,8 +243,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:30:00",
-          "train_no" : "1667D"
+          "time_at_station" : "08:35:00",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -363,8 +253,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:40:00",
-          "train_no" : "1669D"
+          "time_at_station" : "08:45:00",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -373,8 +263,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:59:00",
-          "train_no" : "1673D"
+          "time_at_station" : "09:06:00",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -383,8 +273,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:12:00",
-          "train_no" : "1675D"
+          "time_at_station" : "09:16:00",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -393,8 +283,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:22:00",
-          "train_no" : "1677D"
+          "time_at_station" : "09:26:00",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -403,8 +293,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:43:00",
-          "train_no" : "1681D"
+          "time_at_station" : "09:48:00",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -413,8 +303,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:53:00",
-          "train_no" : "1683D"
+          "time_at_station" : "09:58:00",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -423,8 +313,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:05:00",
-          "train_no" : "1685D"
+          "time_at_station" : "10:08:00",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -433,8 +323,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:18:00",
-          "train_no" : "1689D"
+          "time_at_station" : "10:26:00",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -443,8 +333,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:30:00",
-          "train_no" : "1691D"
+          "time_at_station" : "10:42:00",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -453,8 +343,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:44:00",
-          "train_no" : "1693D"
+          "time_at_station" : "10:52:00",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -463,8 +353,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "11:05:00",
-          "train_no" : "1701D"
+          "time_at_station" : "11:16:00",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -473,8 +363,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "11:19:00",
-          "train_no" : "1699D"
+          "time_at_station" : "11:26:00",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -483,8 +373,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "11:39:00",
-          "train_no" : "1703D"
+          "time_at_station" : "11:41:00",
+          "train_no" : "1693"
         },
         {
           "color" : "#16812B",
@@ -493,8 +383,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "12:06:00",
-          "train_no" : "1707D"
+          "time_at_station" : "11:58:00",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
@@ -503,8 +393,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "12:19:00",
-          "train_no" : "1711D"
+          "time_at_station" : "12:28:00",
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
@@ -513,8 +403,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "12:40:00",
-          "train_no" : "1715D"
+          "time_at_station" : "12:54:00",
+          "train_no" : "1703"
         },
         {
           "color" : "#16812B",
@@ -523,8 +413,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "13:09:00",
-          "train_no" : "1719D"
+          "time_at_station" : "13:18:00",
+          "train_no" : "1707"
         },
         {
           "color" : "#16812B",
@@ -533,8 +423,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "13:29:00",
-          "train_no" : "1723D"
+          "time_at_station" : "13:38:00",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
@@ -543,8 +433,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "13:50:00",
-          "train_no" : "1725D"
+          "time_at_station" : "13:54:00",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
@@ -553,8 +443,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "14:09:00",
-          "train_no" : "1729D"
+          "time_at_station" : "14:11:00",
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
@@ -563,8 +453,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "14:35:00",
-          "train_no" : "1733D"
+          "time_at_station" : "14:34:00",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
@@ -573,8 +463,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "14:49:00",
-          "train_no" : "1737D"
+          "time_at_station" : "14:47:00",
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
@@ -583,8 +473,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "15:10:00",
-          "train_no" : "1741D"
+          "time_at_station" : "15:07:00",
+          "train_no" : "1727"
         },
         {
           "color" : "#16812B",
@@ -593,8 +483,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "15:29:00",
-          "train_no" : "1745D"
+          "time_at_station" : "15:36:00",
+          "train_no" : "1733"
         },
         {
           "color" : "#16812B",
@@ -603,8 +493,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "15:47:00",
-          "train_no" : "1749D"
+          "time_at_station" : "15:56:00",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
@@ -613,8 +503,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "16:08:00",
-          "train_no" : "1753D"
+          "time_at_station" : "16:18:00",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
@@ -623,8 +513,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "16:28:00",
-          "train_no" : "1757D"
+          "time_at_station" : "16:38:00",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
@@ -633,8 +523,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "16:47:00",
-          "train_no" : "1761D"
+          "time_at_station" : "16:58:00",
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
@@ -643,8 +533,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "17:09:00",
-          "train_no" : "1765D"
+          "time_at_station" : "17:18:00",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
@@ -653,8 +543,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "17:32:00",
-          "train_no" : "1769D"
+          "time_at_station" : "17:36:00",
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
@@ -663,18 +553,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "17:44:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "18:07:00",
-          "train_no" : "1775D"
+          "time_at_station" : "17:56:00",
+          "train_no" : "1759"
         },
         {
           "color" : "#16812B",
@@ -683,8 +563,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:17:00",
-          "train_no" : "1777D"
+          "time_at_station" : "18:06:00",
+          "train_no" : "1761"
         },
         {
           "color" : "#16812B",
@@ -693,8 +573,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:27:00",
-          "train_no" : "1779D"
+          "time_at_station" : "18:16:00",
+          "train_no" : "1763"
         },
         {
           "color" : "#16812B",
@@ -703,8 +583,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:47:00",
-          "train_no" : "1783D"
+          "time_at_station" : "18:36:00",
+          "train_no" : "1767"
         },
         {
           "color" : "#16812B",
@@ -713,8 +593,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:57:00",
-          "train_no" : "1785D"
+          "time_at_station" : "18:46:00",
+          "train_no" : "1769"
         },
         {
           "color" : "#16812B",
@@ -723,8 +603,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:08:00",
-          "train_no" : "1787D"
+          "time_at_station" : "18:56:00",
+          "train_no" : "1771"
         },
         {
           "color" : "#16812B",
@@ -733,8 +613,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:28:00",
-          "train_no" : "1791D"
+          "time_at_station" : "19:16:00",
+          "train_no" : "1775"
         },
         {
           "color" : "#16812B",
@@ -743,8 +623,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:49:00",
-          "train_no" : "1793D"
+          "time_at_station" : "19:26:00",
+          "train_no" : "1777"
         },
         {
           "color" : "#16812B",
@@ -753,8 +633,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:59:00",
-          "train_no" : "1795D"
+          "time_at_station" : "19:36:00",
+          "train_no" : "1779"
         },
         {
           "color" : "#16812B",
@@ -763,8 +643,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "20:20:00",
-          "train_no" : "1799D"
+          "time_at_station" : "19:57:00",
+          "train_no" : "1783"
         },
         {
           "color" : "#16812B",
@@ -773,8 +653,28 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "20:42:00",
-          "train_no" : "1801D"
+          "time_at_station" : "20:18:00",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "20:38:00",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "20:56:00",
+          "train_no" : "1791"
         },
         {
           "color" : "#16812B",
@@ -783,8 +683,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "20:53:00",
-          "train_no" : "1803D"
+          "time_at_station" : "21:06:00",
+          "train_no" : "1793"
         },
         {
           "color" : "#16812B",
@@ -793,8 +693,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "21:05:00",
-          "train_no" : "1805D"
+          "time_at_station" : "21:22:00",
+          "train_no" : "1795"
         },
         {
           "color" : "#16812B",
@@ -803,8 +703,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "21:27:00",
-          "train_no" : "1809D"
+          "time_at_station" : "21:42:00",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "21:52:00",
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
@@ -813,8 +723,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "21:50:00",
-          "train_no" : "1813D"
+          "time_at_station" : "22:06:00",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
@@ -823,18 +733,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "22:00:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "22:43:00",
-          "train_no" : "1819D"
+          "time_at_station" : "22:41:00",
+          "train_no" : "1805"
         }
       ]
     },
@@ -849,8 +749,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "00:01:00",
-          "train_no" : "1814D"
+          "time_at_station" : "00:00:00",
+          "train_no" : "1798"
         },
         {
           "color" : "#16812B",
@@ -859,8 +759,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "00:18:00",
-          "train_no" : "1816D"
+          "time_at_station" : "00:11:00",
+          "train_no" : "1800"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "00:31:00",
+          "train_no" : "1804"
         },
         {
           "color" : "#16812B",
@@ -869,8 +779,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "04:21:00",
-          "train_no" : "1602D"
+          "time_at_station" : "04:20:00",
+          "train_no" : "1600"
         },
         {
           "color" : "#93ca3e",
@@ -879,8 +789,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "04:42:30",
-          "train_no" : "1606A"
+          "time_at_station" : "04:43:00",
+          "train_no" : "1602"
         },
         {
           "color" : "#16812B",
@@ -889,8 +799,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "05:21:00",
-          "train_no" : "1610D"
+          "time_at_station" : "05:22:00",
+          "train_no" : "1604"
         },
         {
           "color" : "#16812B",
@@ -900,7 +810,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
           "time_at_station" : "05:49:00",
-          "train_no" : "1614D"
+          "train_no" : "1608"
         },
         {
           "color" : "#16812B",
@@ -909,8 +819,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:10:00",
-          "train_no" : "1616D"
+          "time_at_station" : "06:11:00",
+          "train_no" : "1610"
         },
         {
           "color" : "#16812B",
@@ -919,8 +829,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:23:00",
-          "train_no" : "1618D"
+          "time_at_station" : "06:24:00",
+          "train_no" : "1612"
         },
         {
           "color" : "#16812B",
@@ -929,8 +839,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "06:46:00",
-          "train_no" : "1622D"
+          "time_at_station" : "06:51:00",
+          "train_no" : "1616"
         },
         {
           "color" : "#16812B",
@@ -939,8 +849,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:06:00",
-          "train_no" : "1626D"
+          "time_at_station" : "07:11:00",
+          "train_no" : "1620"
         },
         {
           "color" : "#16812B",
@@ -949,8 +859,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:26:00",
-          "train_no" : "1630D"
+          "time_at_station" : "07:31:00",
+          "train_no" : "1624"
         },
         {
           "color" : "#16812B",
@@ -959,8 +869,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "07:47:00",
-          "train_no" : "1634D"
+          "time_at_station" : "07:51:00",
+          "train_no" : "1628"
         },
         {
           "color" : "#16812B",
@@ -969,8 +879,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:07:00",
-          "train_no" : "1638D"
+          "time_at_station" : "08:11:00",
+          "train_no" : "1632"
         },
         {
           "color" : "#16812B",
@@ -979,8 +889,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:27:00",
-          "train_no" : "1642D"
+          "time_at_station" : "08:31:00",
+          "train_no" : "1636"
         },
         {
           "color" : "#16812B",
@@ -989,8 +899,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "08:48:00",
-          "train_no" : "1646D"
+          "time_at_station" : "08:52:00",
+          "train_no" : "1640"
         },
         {
           "color" : "#16812B",
@@ -999,8 +909,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:08:00",
-          "train_no" : "1650D"
+          "time_at_station" : "09:12:00",
+          "train_no" : "1644"
         },
         {
           "color" : "#16812B",
@@ -1009,8 +919,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:29:00",
-          "train_no" : "1654D"
+          "time_at_station" : "09:36:00",
+          "train_no" : "1648"
         },
         {
           "color" : "#16812B",
@@ -1019,8 +929,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "09:47:00",
-          "train_no" : "1658D"
+          "time_at_station" : "09:58:00",
+          "train_no" : "1652"
         },
         {
           "color" : "#16812B",
@@ -1029,8 +939,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:10:00",
-          "train_no" : "1662D"
+          "time_at_station" : "10:18:00",
+          "train_no" : "1656"
         },
         {
           "color" : "#16812B",
@@ -1039,8 +949,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:30:00",
-          "train_no" : "1666D"
+          "time_at_station" : "10:38:00",
+          "train_no" : "1660"
         },
         {
           "color" : "#16812B",
@@ -1049,8 +959,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "10:50:00",
-          "train_no" : "1670D"
+          "time_at_station" : "10:58:00",
+          "train_no" : "1664"
         },
         {
           "color" : "#16812B",
@@ -1059,8 +969,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "11:11:00",
-          "train_no" : "1674D"
+          "time_at_station" : "11:18:00",
+          "train_no" : "1668"
         },
         {
           "color" : "#16812B",
@@ -1069,8 +979,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "11:32:00",
-          "train_no" : "1678D"
+          "time_at_station" : "11:38:00",
+          "train_no" : "1672"
         },
         {
           "color" : "#16812B",
@@ -1079,8 +989,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "11:51:00",
-          "train_no" : "1682D"
+          "time_at_station" : "12:00:00",
+          "train_no" : "1676"
         },
         {
           "color" : "#16812B",
@@ -1089,8 +999,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "12:16:00",
-          "train_no" : "1686D"
+          "time_at_station" : "12:20:00",
+          "train_no" : "1680"
         },
         {
           "color" : "#16812B",
@@ -1099,8 +1009,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "12:29:00",
-          "train_no" : "1690D"
+          "time_at_station" : "12:38:00",
+          "train_no" : "1682"
         },
         {
           "color" : "#16812B",
@@ -1109,8 +1019,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "12:53:00",
-          "train_no" : "1694D"
+          "time_at_station" : "13:04:00",
+          "train_no" : "1686"
         },
         {
           "color" : "#16812B",
@@ -1119,8 +1029,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "13:17:00",
-          "train_no" : "1702D"
+          "time_at_station" : "13:28:00",
+          "train_no" : "1690"
         },
         {
           "color" : "#16812B",
@@ -1129,8 +1039,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "13:48:00",
-          "train_no" : "1704D"
+          "time_at_station" : "13:53:00",
+          "train_no" : "1694"
         },
         {
           "color" : "#16812B",
@@ -1139,8 +1049,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "14:15:00",
-          "train_no" : "1708D"
+          "time_at_station" : "14:20:00",
+          "train_no" : "1698"
         },
         {
           "color" : "#16812B",
@@ -1149,8 +1059,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "14:31:00",
-          "train_no" : "1712D"
+          "time_at_station" : "14:44:00",
+          "train_no" : "1700"
         },
         {
           "color" : "#16812B",
@@ -1159,8 +1069,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "14:52:00",
-          "train_no" : "1716D"
+          "time_at_station" : "14:57:00",
+          "train_no" : "1702"
         },
         {
           "color" : "#16812B",
@@ -1169,8 +1079,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "15:09:00",
-          "train_no" : "1718D"
+          "time_at_station" : "15:20:00",
+          "train_no" : "1706"
         },
         {
           "color" : "#16812B",
@@ -1179,8 +1089,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "15:30:00",
-          "train_no" : "1722D"
+          "time_at_station" : "15:40:00",
+          "train_no" : "1710"
         },
         {
           "color" : "#16812B",
@@ -1189,8 +1099,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "15:43:00",
-          "train_no" : "1724D"
+          "time_at_station" : "16:01:00",
+          "train_no" : "1714"
         },
         {
           "color" : "#16812B",
@@ -1199,8 +1109,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "16:07:00",
-          "train_no" : "1728D"
+          "time_at_station" : "16:14:00",
+          "train_no" : "1716"
         },
         {
           "color" : "#16812B",
@@ -1209,8 +1119,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "16:32:00",
-          "train_no" : "1732D"
+          "time_at_station" : "16:37:00",
+          "train_no" : "1720"
         },
         {
           "color" : "#16812B",
@@ -1219,8 +1129,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "16:45:00",
-          "train_no" : "1736D"
+          "time_at_station" : "17:01:00",
+          "train_no" : "1724"
         },
         {
           "color" : "#16812B",
@@ -1229,8 +1139,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "17:10:00",
-          "train_no" : "1740D"
+          "time_at_station" : "17:21:00",
+          "train_no" : "1728"
         },
         {
           "color" : "#16812B",
@@ -1239,8 +1149,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "17:30:00",
-          "train_no" : "1744D"
+          "time_at_station" : "17:41:00",
+          "train_no" : "1732"
         },
         {
           "color" : "#16812B",
@@ -1249,8 +1159,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "17:50:00",
-          "train_no" : "1748D"
+          "time_at_station" : "18:01:00",
+          "train_no" : "1736"
         },
         {
           "color" : "#16812B",
@@ -1259,8 +1169,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:09:00",
-          "train_no" : "1752D"
+          "time_at_station" : "18:21:00",
+          "train_no" : "1740"
         },
         {
           "color" : "#16812B",
@@ -1269,8 +1179,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:29:00",
-          "train_no" : "1756D"
+          "time_at_station" : "18:42:00",
+          "train_no" : "1744"
         },
         {
           "color" : "#16812B",
@@ -1279,8 +1189,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "18:49:00",
-          "train_no" : "1760D"
+          "time_at_station" : "19:01:00",
+          "train_no" : "1748"
         },
         {
           "color" : "#16812B",
@@ -1289,8 +1199,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:10:00",
-          "train_no" : "1764D"
+          "time_at_station" : "19:21:00",
+          "train_no" : "1752"
         },
         {
           "color" : "#16812B",
@@ -1299,8 +1209,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:29:00",
-          "train_no" : "1768D"
+          "time_at_station" : "19:48:00",
+          "train_no" : "1756"
         },
         {
           "color" : "#16812B",
@@ -1309,8 +1219,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "19:51:00",
-          "train_no" : "1770D"
+          "time_at_station" : "20:08:00",
+          "train_no" : "1760"
         },
         {
           "color" : "#16812B",
@@ -1319,8 +1229,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "20:09:00",
-          "train_no" : "1774D"
+          "time_at_station" : "20:28:00",
+          "train_no" : "1764"
         },
         {
           "color" : "#16812B",
@@ -1329,18 +1239,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "20:29:00",
-          "train_no" : "1778D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "CILEJIT",
-          "time_at_station" : "20:49:00",
-          "train_no" : "1782D"
+          "time_at_station" : "20:50:00",
+          "train_no" : "1768"
         },
         {
           "color" : "#16812B",
@@ -1350,7 +1250,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
           "time_at_station" : "21:11:00",
-          "train_no" : "1786D"
+          "train_no" : "1772"
         },
         {
           "color" : "#16812B",
@@ -1360,7 +1260,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
           "time_at_station" : "21:24:00",
-          "train_no" : "1790D"
+          "train_no" : "1774"
         },
         {
           "color" : "#16812B",
@@ -1369,8 +1269,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "21:51:00",
-          "train_no" : "1792D"
+          "time_at_station" : "21:44:00",
+          "train_no" : "1778"
         },
         {
           "color" : "#16812B",
@@ -1379,8 +1279,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "22:12:00",
-          "train_no" : "1794D"
+          "time_at_station" : "22:11:00",
+          "train_no" : "1782"
         },
         {
           "color" : "#16812B",
@@ -1389,8 +1289,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "22:39:00",
-          "train_no" : "1798D"
+          "time_at_station" : "22:26:00",
+          "train_no" : "1784"
         },
         {
           "color" : "#16812B",
@@ -1399,8 +1299,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "22:57:00",
-          "train_no" : "1802D"
+          "time_at_station" : "22:42:00",
+          "train_no" : "1786"
         },
         {
           "color" : "#16812B",
@@ -1409,8 +1309,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "23:08:00",
-          "train_no" : "1804D"
+          "time_at_station" : "23:11:00",
+          "train_no" : "1792"
         },
         {
           "color" : "#16812B",
@@ -1419,57 +1319,157 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "CILEJIT",
-          "time_at_station" : "23:37:00",
-          "train_no" : "1810D"
+          "time_at_station" : "23:25:00",
+          "train_no" : "1794"
         }
       ]
     },
     {
-      "dest_station" : "SRP",
-      "dest_station_name" : "SERPONG",
+      "dest_station" : "TGS",
+      "dest_station_name" : "TIGARAKSA",
       "trains" : [
         {
           "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-SERPONG",
+          "route" : "PARUNGPANJANG-TIGARAKSA",
           "station_name" : "CILEJIT",
-          "time_at_station" : "21:16:00",
-          "train_no" : "1807D"
+          "time_at_station" : "05:32:00",
+          "train_no" : "1606F"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
+          "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "CILEJIT",
-          "time_at_station" : "22:15:00",
-          "train_no" : "1817D"
+          "time_at_station" : "06:35:00",
+          "train_no" : "1614"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
+          "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "CILEJIT",
-          "time_at_station" : "23:00:00",
-          "train_no" : "1821D"
+          "time_at_station" : "07:01:00",
+          "train_no" : "1618"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
+          "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "CILEJIT",
-          "time_at_station" : "23:35:00",
-          "train_no" : "1825D"
+          "time_at_station" : "08:01:00",
+          "train_no" : "1630"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "08:41:00",
+          "train_no" : "1638"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "09:22:00",
+          "train_no" : "1646"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "10:08:00",
+          "train_no" : "1654"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "10:48:00",
+          "train_no" : "1662"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "17:31:00",
+          "train_no" : "1730"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "18:11:00",
+          "train_no" : "1738"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "18:51:00",
+          "train_no" : "1746"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "20:18:00",
+          "train_no" : "1762"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "20:38:00",
+          "train_no" : "1766"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "TGS",
+          "dest_station_name" : "TIGARAKSA",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-TIGARAKSA",
+          "station_name" : "CILEJIT",
+          "time_at_station" : "21:00:00",
+          "train_no" : "1770"
         }
       ]
     }
   ],
-  "timestamp" : 1794990185
+  "timestamp" : 1796389476
 }

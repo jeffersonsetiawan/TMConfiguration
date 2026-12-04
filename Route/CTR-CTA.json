@@ -78,7 +78,7 @@
         "line" : 6,
         "station_id" : "PRP",
         "station_name" : "Parung Panjang",
-        "time" : 9,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -88,7 +88,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -108,7 +108,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -118,7 +118,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -238,7 +238,7 @@
         "line" : 2,
         "station_id" : "TEB",
         "station_name" : "Tebet",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -248,7 +248,7 @@
         "line" : 2,
         "station_id" : "CW",
         "station_name" : "Cawang",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -258,7 +258,7 @@
         "line" : 2,
         "station_id" : "DRN",
         "station_name" : "Duren Kalibata",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -268,7 +268,7 @@
         "line" : 2,
         "station_id" : "PSMB",
         "station_name" : "Pasar Minggu Baru",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -278,7 +278,7 @@
         "line" : 2,
         "station_id" : "PSM",
         "station_name" : "Pasar Minggu",
-        "time" : 6,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -288,7 +288,7 @@
         "line" : 2,
         "station_id" : "TNT",
         "station_name" : "Tanjung Barat",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -298,7 +298,7 @@
         "line" : 2,
         "station_id" : "LNA",
         "station_name" : "Lenteng Agung",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -308,7 +308,7 @@
         "line" : 2,
         "station_id" : "UP",
         "station_name" : "Universitas Pancasila",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -318,7 +318,7 @@
         "line" : 2,
         "station_id" : "UI",
         "station_name" : "Universitas Indonesia",
-        "time" : 7,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -328,7 +328,7 @@
         "line" : 2,
         "station_id" : "POC",
         "station_name" : "Pondok Cina",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -440,7 +440,7 @@
         "line" : 6,
         "station_id" : "PRP",
         "station_name" : "Parung Panjang",
-        "time" : 9,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -450,7 +450,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -470,7 +470,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -480,7 +480,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -580,7 +580,7 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -610,7 +610,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -620,7 +620,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -630,7 +630,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -640,7 +640,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -650,7 +650,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -660,7 +660,7 @@
         "line" : 2,
         "station_id" : "MRI",
         "station_name" : "Manggarai",
-        "time" : 7,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -670,7 +670,7 @@
         "line" : 2,
         "station_id" : "TEB",
         "station_name" : "Tebet",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -680,7 +680,7 @@
         "line" : 2,
         "station_id" : "CW",
         "station_name" : "Cawang",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -690,7 +690,7 @@
         "line" : 2,
         "station_id" : "DRN",
         "station_name" : "Duren Kalibata",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -700,7 +700,7 @@
         "line" : 2,
         "station_id" : "PSMB",
         "station_name" : "Pasar Minggu Baru",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -710,7 +710,7 @@
         "line" : 2,
         "station_id" : "PSM",
         "station_name" : "Pasar Minggu",
-        "time" : 6,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -720,7 +720,7 @@
         "line" : 2,
         "station_id" : "TNT",
         "station_name" : "Tanjung Barat",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -730,7 +730,7 @@
         "line" : 2,
         "station_id" : "LNA",
         "station_name" : "Lenteng Agung",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -740,7 +740,7 @@
         "line" : 2,
         "station_id" : "UP",
         "station_name" : "Universitas Pancasila",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -750,7 +750,7 @@
         "line" : 2,
         "station_id" : "UI",
         "station_name" : "Universitas Indonesia",
-        "time" : 7,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -760,7 +760,7 @@
         "line" : 2,
         "station_id" : "POC",
         "station_name" : "Pondok Cina",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -872,7 +872,7 @@
         "line" : 6,
         "station_id" : "PRP",
         "station_name" : "Parung Panjang",
-        "time" : 9,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -882,7 +882,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -902,7 +902,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -912,7 +912,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -1012,7 +1012,7 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -1062,7 +1062,7 @@
         "line" : 11,
         "station_id" : "KMT",
         "station_name" : "Kramat",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -1072,7 +1072,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -1082,7 +1082,7 @@
         "line" : 1,
         "station_id" : "JNG",
         "station_name" : "Jatinegara",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -1112,7 +1112,7 @@
         "line" : 2,
         "station_id" : "TEB",
         "station_name" : "Tebet",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -1122,7 +1122,7 @@
         "line" : 2,
         "station_id" : "CW",
         "station_name" : "Cawang",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -1132,7 +1132,7 @@
         "line" : 2,
         "station_id" : "DRN",
         "station_name" : "Duren Kalibata",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -1142,7 +1142,7 @@
         "line" : 2,
         "station_id" : "PSMB",
         "station_name" : "Pasar Minggu Baru",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -1152,7 +1152,7 @@
         "line" : 2,
         "station_id" : "PSM",
         "station_name" : "Pasar Minggu",
-        "time" : 6,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -1162,7 +1162,7 @@
         "line" : 2,
         "station_id" : "TNT",
         "station_name" : "Tanjung Barat",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -1172,7 +1172,7 @@
         "line" : 2,
         "station_id" : "LNA",
         "station_name" : "Lenteng Agung",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -1182,7 +1182,7 @@
         "line" : 2,
         "station_id" : "UP",
         "station_name" : "Universitas Pancasila",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -1192,7 +1192,7 @@
         "line" : 2,
         "station_id" : "UI",
         "station_name" : "Universitas Indonesia",
-        "time" : 7,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -1202,7 +1202,7 @@
         "line" : 2,
         "station_id" : "POC",
         "station_name" : "Pondok Cina",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {

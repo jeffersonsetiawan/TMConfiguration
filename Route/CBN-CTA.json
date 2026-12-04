@@ -18,7 +18,7 @@
         "line" : 21,
         "station_id" : "PDRG",
         "station_name" : "Pondok Rajeg",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 2,
         "station_id" : "CTA",
         "station_name" : "Citayam",
-        "time" : 10,
+        "time" : 7,
         "transit" : false
       }
     ]

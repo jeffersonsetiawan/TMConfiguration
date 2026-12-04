@@ -1,38 +1,474 @@
 {
   "data" : [
     {
-      "dest_station" : "TB",
-      "dest_station_name" : "TAMBUN",
+      "dest_station" : "CKR",
+      "dest_station_name" : "CIKARANG VIA MRI",
       "trains" : [
         {
           "color" : "#0084D8",
-          "dest_station" : "TB",
-          "dest_station_name" : "TAMBUN",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-TAMBUN",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "05:25:00",
-          "train_no" : "5022D"
+          "time_at_station" : "07:11:00",
+          "train_no" : "5034"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "TB",
-          "dest_station_name" : "TAMBUN",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-TAMBUN",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:55:00",
-          "train_no" : "6018D"
+          "time_at_station" : "07:42:00",
+          "train_no" : "5038"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "TB",
-          "dest_station_name" : "TAMBUN",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-TAMBUN",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:48:00",
-          "train_no" : "5146D"
+          "time_at_station" : "08:35:00",
+          "train_no" : "6018"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "09:06:00",
+          "train_no" : "6020"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "10:27:00",
+          "train_no" : "5062"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "10:58:00",
+          "train_no" : "6028"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "11:25:00",
+          "train_no" : "6030"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "12:07:00",
+          "train_no" : "6034"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "12:35:00",
+          "train_no" : "5082"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "13:57:00",
+          "train_no" : "6040"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "15:55:00",
+          "train_no" : "6050"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "16:27:00",
+          "train_no" : "6052"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "16:42:00",
+          "train_no" : "5122"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "17:49:00",
+          "train_no" : "6060"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:10:00",
+          "train_no" : "6062"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:08:00",
+          "train_no" : "6068"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:39:00",
+          "train_no" : "6072"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:04:00",
+          "train_no" : "5166"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:20:00",
+          "train_no" : "6082"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:33:00",
+          "train_no" : "6084"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "23:31:00",
+          "train_no" : "5174"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BKS",
+      "dest_station_name" : "BEKASI VIA MRI",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "05:05:00",
+          "train_no" : "5014"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "06:01:00",
+          "train_no" : "6002"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "06:32:00",
+          "train_no" : "6006"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:01:00",
+          "train_no" : "6010"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:27:00",
+          "train_no" : "6012"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:01:00",
+          "train_no" : "5040"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:17:00",
+          "train_no" : "5044"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "09:36:00",
+          "train_no" : "6022"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "10:02:00",
+          "train_no" : "6024"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "10:36:00",
+          "train_no" : "6026"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "12:57:00",
+          "train_no" : "6036"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "13:25:00",
+          "train_no" : "6038"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "14:35:00",
+          "train_no" : "6042"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "15:01:00",
+          "train_no" : "6044"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "15:27:00",
+          "train_no" : "6046"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "16:58:00",
+          "train_no" : "6054"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "17:20:00",
+          "train_no" : "6056"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:26:00",
+          "train_no" : "5134"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:57:00",
+          "train_no" : "6066"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:16:00",
+          "train_no" : "6070"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "20:09:00",
+          "train_no" : "6074"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "20:39:00",
+          "train_no" : "6076"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "21:33:00",
+          "train_no" : "6080"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "23:03:00",
+          "train_no" : "6088"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "23:17:00",
+          "train_no" : "5172"
         }
       ]
     },
@@ -47,8 +483,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "05:00:00",
-          "train_no" : "5016C"
+          "time_at_station" : "05:17:00",
+          "train_no" : "5022"
         },
         {
           "color" : "#0084D8",
@@ -57,8 +493,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "05:36:00",
-          "train_no" : "5024D"
+          "time_at_station" : "05:25:00",
+          "train_no" : "5024"
         },
         {
           "color" : "#0084D8",
@@ -67,8 +503,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:11:00",
-          "train_no" : "5028C"
+          "time_at_station" : "06:05:00",
+          "train_no" : "5028"
         },
         {
           "color" : "#0084D8",
@@ -77,8 +513,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:32:00",
-          "train_no" : "5030D"
+          "time_at_station" : "08:11:00",
+          "train_no" : "5042"
         },
         {
           "color" : "#0084D8",
@@ -87,28 +523,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:46:00",
-          "train_no" : "5036D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "06:57:00",
-          "train_no" : "6006C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "07:26:00",
-          "train_no" : "6008C"
+          "time_at_station" : "08:40:00",
+          "train_no" : "5046"
         },
         {
           "color" : "#0084D8",
@@ -117,8 +533,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:37:00",
-          "train_no" : "5046C"
+          "time_at_station" : "09:01:00",
+          "train_no" : "5048"
         },
         {
           "color" : "#0084D8",
@@ -127,8 +543,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "08:16:00",
-          "train_no" : "5054C"
+          "time_at_station" : "10:12:00",
+          "train_no" : "5060"
         },
         {
           "color" : "#0084D8",
@@ -137,8 +553,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "08:32:00",
-          "train_no" : "5056C"
+          "time_at_station" : "10:50:00",
+          "train_no" : "5066"
         },
         {
           "color" : "#0084D8",
@@ -147,8 +563,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "08:45:00",
-          "train_no" : "6014C"
+          "time_at_station" : "11:08:00",
+          "train_no" : "5068"
         },
         {
           "color" : "#0084D8",
@@ -157,8 +573,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:06:00",
-          "train_no" : "5060C"
+          "time_at_station" : "11:17:00",
+          "train_no" : "5070"
         },
         {
           "color" : "#0084D8",
@@ -167,18 +583,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:18:00",
-          "train_no" : "5062D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "09:44:00",
-          "train_no" : "5066C"
+          "time_at_station" : "11:38:00",
+          "train_no" : "5072"
         },
         {
           "color" : "#0084D8",
@@ -187,28 +593,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "10:02:00",
-          "train_no" : "5068C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "10:16:00",
-          "train_no" : "5072C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "10:49:00",
-          "train_no" : "6022C"
+          "time_at_station" : "11:56:00",
+          "train_no" : "5074"
         },
         {
           "color" : "#0084D8",
@@ -217,8 +603,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "10:57:00",
-          "train_no" : "5078C"
+          "time_at_station" : "12:14:00",
+          "train_no" : "5080"
         },
         {
           "color" : "#0084D8",
@@ -227,18 +613,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:03:00",
-          "train_no" : "5080C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "11:44:00",
-          "train_no" : "6026D"
+          "time_at_station" : "12:45:00",
+          "train_no" : "5084"
         },
         {
           "color" : "#0084D8",
@@ -247,18 +623,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "12:06:00",
-          "train_no" : "5090D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "12:26:00",
-          "train_no" : "5092C"
+          "time_at_station" : "13:17:00",
+          "train_no" : "5088"
         },
         {
           "color" : "#0084D8",
@@ -267,8 +633,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "12:55:00",
-          "train_no" : "5098D"
+          "time_at_station" : "13:37:00",
+          "train_no" : "5090"
         },
         {
           "color" : "#0084D8",
@@ -277,28 +643,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "13:07:00",
-          "train_no" : "5102C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "13:19:00",
-          "train_no" : "6032C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "13:29:00",
-          "train_no" : "6034C"
+          "time_at_station" : "14:02:00",
+          "train_no" : "5092"
         },
         {
           "color" : "#0084D8",
@@ -307,18 +653,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "13:58:00",
-          "train_no" : "5106C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "14:11:00",
-          "train_no" : "5108C"
+          "time_at_station" : "14:10:00",
+          "train_no" : "5094"
         },
         {
           "color" : "#0084D8",
@@ -327,28 +663,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "14:18:00",
-          "train_no" : "5110C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "14:34:00",
-          "train_no" : "6040C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "15:03:00",
-          "train_no" : "6042C"
+          "time_at_station" : "14:39:00",
+          "train_no" : "5098"
         },
         {
           "color" : "#0084D8",
@@ -357,18 +673,38 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "15:10:00",
-          "train_no" : "5120C"
+          "time_at_station" : "14:57:00",
+          "train_no" : "5102"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "BKS",
           "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "15:26:00",
-          "train_no" : "6044C"
+          "time_at_station" : "15:18:00",
+          "train_no" : "5106"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "15:49:00",
+          "train_no" : "5110"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "16:04:00",
+          "train_no" : "5112"
         },
         {
           "color" : "#0084D8",
@@ -378,17 +714,7 @@
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
           "time_at_station" : "16:12:00",
-          "train_no" : "5128C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "16:27:00",
-          "train_no" : "6050D"
+          "train_no" : "5114"
         },
         {
           "color" : "#0084D8",
@@ -397,28 +723,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "16:46:00",
-          "train_no" : "5134C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "16:56:00",
-          "train_no" : "6052D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "17:12:00",
-          "train_no" : "5138C"
+          "time_at_station" : "16:37:00",
+          "train_no" : "5120"
         },
         {
           "color" : "#0084D8",
@@ -427,8 +733,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:25:00",
-          "train_no" : "5140C"
+          "time_at_station" : "17:06:00",
+          "train_no" : "5124"
         },
         {
           "color" : "#0084D8",
@@ -437,78 +743,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:42:00",
-          "train_no" : "5144C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "17:58:00",
-          "train_no" : "6058C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:18:00",
-          "train_no" : "5150C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:42:00",
-          "train_no" : "6062C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:48:00",
-          "train_no" : "5152C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:59:00",
-          "train_no" : "5154C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "19:34:00",
-          "train_no" : "5160C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "20:35:00",
-          "train_no" : "6070C"
+          "time_at_station" : "17:16:00",
+          "train_no" : "5126"
         },
         {
           "color" : "#0084D8",
@@ -517,18 +753,78 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:49:00",
-          "train_no" : "5170C"
+          "time_at_station" : "17:37:00",
+          "train_no" : "5130"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "BKS",
           "dest_station_name" : "BEKASI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "21:11:00",
-          "train_no" : "6074C"
+          "time_at_station" : "18:06:00",
+          "train_no" : "5132"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:32:00",
+          "train_no" : "5140"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:27:00",
+          "train_no" : "5144"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "20:31:00",
+          "train_no" : "5154"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "20:44:00",
+          "train_no" : "5156"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "21:01:00",
+          "train_no" : "5158"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-BEKASI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "21:26:00",
+          "train_no" : "5162"
         },
         {
           "color" : "#0084D8",
@@ -538,7 +834,7 @@
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
           "time_at_station" : "21:42:00",
-          "train_no" : "5180C"
+          "train_no" : "5164"
         },
         {
           "color" : "#0084D8",
@@ -547,314 +843,484 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-BEKASI",
           "station_name" : "ANGKE",
-          "time_at_station" : "22:59:00",
-          "train_no" : "5190C"
+          "time_at_station" : "22:43:00",
+          "train_no" : "5168"
         }
       ]
     },
     {
-      "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG",
+      "dest_station" : "KPB",
+      "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
       "trains" : [
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:36:00",
-          "train_no" : "5034D"
+          "time_at_station" : "05:25:00",
+          "train_no" : "5505"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:06:00",
-          "train_no" : "5038D"
+          "time_at_station" : "05:47:00",
+          "train_no" : "5507"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:18:00",
-          "train_no" : "5044E"
+          "time_at_station" : "06:00:00",
+          "train_no" : "5029"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:48:00",
-          "train_no" : "5048E"
+          "time_at_station" : "06:13:00",
+          "train_no" : "5509"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "08:01:00",
-          "train_no" : "5050D"
+          "time_at_station" : "06:27:00",
+          "train_no" : "5511"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "08:05:00",
-          "train_no" : "5052D"
+          "time_at_station" : "06:50:00",
+          "train_no" : "5513"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:25:00",
-          "train_no" : "5064C"
+          "time_at_station" : "07:01:00",
+          "train_no" : "5515"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:11:00",
+          "train_no" : "5517"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "TAMBUN-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:26:00",
+          "train_no" : "5519"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:36:00",
+          "train_no" : "5041"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:47:00",
+          "train_no" : "5521"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "07:55:00",
+          "train_no" : "5043"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:06:00",
+          "train_no" : "5523"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:33:00",
+          "train_no" : "5049"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:45:00",
+          "train_no" : "5527"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:56:00",
+          "train_no" : "5051"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "09:12:00",
+          "train_no" : "5529"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "09:56:00",
+          "train_no" : "5533"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "10:03:00",
+          "train_no" : "5061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
           "time_at_station" : "10:12:00",
-          "train_no" : "5070C"
+          "train_no" : "5537"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:14:00",
-          "train_no" : "5082D"
+          "time_at_station" : "10:46:00",
+          "train_no" : "5539"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:37:00",
-          "train_no" : "5086C"
+          "time_at_station" : "11:38:00",
+          "train_no" : "5543"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:54:00",
-          "train_no" : "5088C"
+          "time_at_station" : "11:55:00",
+          "train_no" : "5077"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "12:33:00",
-          "train_no" : "5094C"
+          "time_at_station" : "12:29:00",
+          "train_no" : "5547"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "13:02:00",
-          "train_no" : "5100D"
+          "time_at_station" : "12:43:00",
+          "train_no" : "5085"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "13:35:00",
-          "train_no" : "5104D"
+          "time_at_station" : "13:09:00",
+          "train_no" : "5549"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "14:39:00",
-          "train_no" : "5114C"
+          "time_at_station" : "13:31:00",
+          "train_no" : "5551"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "14:56:00",
-          "train_no" : "5116C"
+          "time_at_station" : "13:48:00",
+          "train_no" : "5553"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "15:44:00",
-          "train_no" : "5124C"
+          "time_at_station" : "14:14:00",
+          "train_no" : "5555"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "16:03:00",
-          "train_no" : "5126D"
+          "time_at_station" : "14:42:00",
+          "train_no" : "5557"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "16:37:00",
-          "train_no" : "5132C"
+          "time_at_station" : "15:16:00",
+          "train_no" : "5561"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:02:00",
-          "train_no" : "5136C"
+          "time_at_station" : "16:17:00",
+          "train_no" : "5117"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:31:00",
-          "train_no" : "5142C"
+          "time_at_station" : "16:46:00",
+          "train_no" : "5567"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "18:06:00",
-          "train_no" : "5148C"
+          "time_at_station" : "17:58:00",
+          "train_no" : "5133"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "19:05:00",
-          "train_no" : "5156C"
+          "time_at_station" : "18:03:00",
+          "train_no" : "5573"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:03:00",
-          "train_no" : "5166D"
+          "time_at_station" : "18:40:00",
+          "train_no" : "5575"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:14:00",
-          "train_no" : "5168D"
+          "time_at_station" : "19:37:00",
+          "train_no" : "5581"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:57:00",
-          "train_no" : "5174C"
+          "time_at_station" : "19:58:00",
+          "train_no" : "5583"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "21:26:00",
-          "train_no" : "5176C"
+          "time_at_station" : "20:12:00",
+          "train_no" : "5585"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "22:18:00",
-          "train_no" : "5186D"
+          "time_at_station" : "20:32:00",
+          "train_no" : "5587"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "23:17:00",
-          "train_no" : "5192C"
+          "time_at_station" : "20:55:00",
+          "train_no" : "5589"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "ANGKE",
-          "time_at_station" : "23:49:00",
-          "train_no" : "5198C"
+          "time_at_station" : "21:27:00",
+          "train_no" : "5591"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "21:41:00",
+          "train_no" : "5165"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:02:00",
+          "train_no" : "5593"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:16:00",
+          "train_no" : "5595"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:51:00",
+          "train_no" : "5171"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "23:09:00",
+          "train_no" : "5173"
         }
       ]
     },
@@ -867,10 +1333,10 @@
           "dest_station" : "MRI",
           "dest_station_name" : "MANGGARAI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:42:00",
-          "train_no" : "5706C"
+          "time_at_station" : "05:45:00",
+          "train_no" : "5702"
         },
         {
           "color" : "#0084D8",
@@ -879,8 +1345,28 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:12:00",
-          "train_no" : "5708C"
+          "time_at_station" : "06:16:00",
+          "train_no" : "5704"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "06:26:00",
+          "train_no" : "5706"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "06:38:00",
+          "train_no" : "5708"
         },
         {
           "color" : "#0084D8",
@@ -889,48 +1375,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:42:00",
-          "train_no" : "5710C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "07:55:00",
-          "train_no" : "5712C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "08:12:00",
-          "train_no" : "5714C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "08:36:00",
-          "train_no" : "5716C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "08:56:00",
-          "train_no" : "5718C"
+          "time_at_station" : "07:05:00",
+          "train_no" : "5710"
         },
         {
           "color" : "#0084D8",
@@ -939,8 +1385,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:36:00",
-          "train_no" : "5720C"
+          "time_at_station" : "07:38:00",
+          "train_no" : "5712"
         },
         {
           "color" : "#0084D8",
@@ -949,18 +1395,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "10:34:00",
-          "train_no" : "5722C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "12:38:00",
-          "train_no" : "5728C"
+          "time_at_station" : "07:56:00",
+          "train_no" : "5714"
         },
         {
           "color" : "#0084D8",
@@ -969,8 +1405,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "12:46:00",
-          "train_no" : "6030C"
+          "time_at_station" : "08:06:00",
+          "train_no" : "5716"
         },
         {
           "color" : "#0084D8",
@@ -979,8 +1415,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "15:37:00",
-          "train_no" : "5730C"
+          "time_at_station" : "08:29:00",
+          "train_no" : "5718"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "08:49:00",
+          "train_no" : "5720"
         },
         {
           "color" : "#0084D8",
@@ -989,28 +1435,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "16:41:00",
-          "train_no" : "5732C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "17:07:00",
-          "train_no" : "5734C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-MANGGARAI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:33:00",
-          "train_no" : "5736C"
+          "time_at_station" : "08:57:00",
+          "train_no" : "5722"
         },
         {
           "color" : "#0084D8",
@@ -1019,8 +1445,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "19:11:00",
-          "train_no" : "5738C"
+          "time_at_station" : "09:27:00",
+          "train_no" : "5724"
         },
         {
           "color" : "#0084D8",
@@ -1029,8 +1455,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "19:26:00",
-          "train_no" : "5740C"
+          "time_at_station" : "09:32:00",
+          "train_no" : "5726"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "09:50:00",
+          "train_no" : "5728"
         },
         {
           "color" : "#0084D8",
@@ -1039,8 +1475,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:09:00",
-          "train_no" : "5742D"
+          "time_at_station" : "09:57:00",
+          "train_no" : "5730"
         },
         {
           "color" : "#0084D8",
@@ -1049,8 +1485,28 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:28:00",
-          "train_no" : "5744C"
+          "time_at_station" : "10:32:00",
+          "train_no" : "5734"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "10:42:00",
+          "train_no" : "5736"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "11:31:00",
+          "train_no" : "5738"
         },
         {
           "color" : "#0084D8",
@@ -1059,8 +1515,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "KAMPUNGBANDAN-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "21:03:00",
-          "train_no" : "5746C"
+          "time_at_station" : "11:48:00",
+          "train_no" : "5740"
         },
         {
           "color" : "#0084D8",
@@ -1069,8 +1525,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "22:33:00",
-          "train_no" : "5750C"
+          "time_at_station" : "12:25:00",
+          "train_no" : "5742"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "13:09:00",
+          "train_no" : "5744"
         },
         {
           "color" : "#0084D8",
@@ -1079,8 +1545,158 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "ANGKE-MANGGARAI",
           "station_name" : "ANGKE",
-          "time_at_station" : "23:59:00",
-          "train_no" : "5752C"
+          "time_at_station" : "13:47:00",
+          "train_no" : "5746"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "15:05:00",
+          "train_no" : "5748"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "15:38:00",
+          "train_no" : "5750"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "16:17:00",
+          "train_no" : "5752"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "16:46:00",
+          "train_no" : "5754"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "17:12:00",
+          "train_no" : "5756"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "17:43:00",
+          "train_no" : "5758"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:02:00",
+          "train_no" : "5760"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:19:00",
+          "train_no" : "5762"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:36:00",
+          "train_no" : "5764"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "18:40:00",
+          "train_no" : "5766"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:03:00",
+          "train_no" : "5768"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:12:00",
+          "train_no" : "5770"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "19:48:00",
+          "train_no" : "5772"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "21:15:00",
+          "train_no" : "5774"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-MANGGARAI",
+          "station_name" : "ANGKE",
+          "time_at_station" : "22:56:00",
+          "train_no" : "5778"
         }
       ]
     },
@@ -1096,17 +1712,7 @@
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
           "time_at_station" : "04:37:00",
-          "train_no" : "5701C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "06:17:00",
-          "train_no" : "5031C"
+          "train_no" : "5701"
         },
         {
           "color" : "#0084D8",
@@ -1115,8 +1721,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:45:00",
-          "train_no" : "5707C"
+          "time_at_station" : "07:16:00",
+          "train_no" : "5037"
         },
         {
           "color" : "#0084D8",
@@ -1125,18 +1731,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "07:19:00",
-          "train_no" : "5513C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "TAMBUN-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "07:38:00",
-          "train_no" : "5515C"
+          "time_at_station" : "08:26:00",
+          "train_no" : "5525"
         },
         {
           "color" : "#0084D8",
@@ -1145,18 +1741,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "08:10:00",
-          "train_no" : "5715C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "08:58:00",
-          "train_no" : "5521C"
+          "time_at_station" : "09:27:00",
+          "train_no" : "5719"
         },
         {
           "color" : "#0084D8",
@@ -1165,28 +1751,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:12:00",
-          "train_no" : "5523C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "09:36:00",
-          "train_no" : "5525D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "10:35:00",
-          "train_no" : "5529C"
+          "time_at_station" : "09:51:00",
+          "train_no" : "5531"
         },
         {
           "color" : "#0084D8",
@@ -1195,18 +1761,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "10:41:00",
-          "train_no" : "5725C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "11:14:00",
-          "train_no" : "5533D"
+          "time_at_station" : "11:17:00",
+          "train_no" : "5541"
         },
         {
           "color" : "#0084D8",
@@ -1215,108 +1771,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:35:00",
-          "train_no" : "5535C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "11:48:00",
-          "train_no" : "5089C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "TAMBUN-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "12:12:00",
-          "train_no" : "5537C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "13:40:00",
-          "train_no" : "5107C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "14:15:00",
-          "train_no" : "5545C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "15:29:00",
-          "train_no" : "5551C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "16:06:00",
-          "train_no" : "5129C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "16:31:00",
-          "train_no" : "5555C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "16:37:00",
-          "train_no" : "5137D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "17:03:00",
-          "train_no" : "5557C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "17:22:00",
-          "train_no" : "5143C"
+          "time_at_station" : "12:03:00",
+          "train_no" : "5545"
         },
         {
           "color" : "#0084D8",
@@ -1325,18 +1781,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:39:00",
-          "train_no" : "5559C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:12:00",
-          "train_no" : "5561C"
+          "time_at_station" : "15:01:00",
+          "train_no" : "5559"
         },
         {
           "color" : "#0084D8",
@@ -1345,48 +1791,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "18:20:00",
-          "train_no" : "5737C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:30:00",
-          "train_no" : "5153C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:43:00",
-          "train_no" : "5563C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:51:00",
-          "train_no" : "5157C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
-          "station_name" : "ANGKE",
-          "time_at_station" : "19:56:00",
-          "train_no" : "5569C"
+          "time_at_station" : "15:54:00",
+          "train_no" : "5563"
         },
         {
           "color" : "#0084D8",
@@ -1395,573 +1801,247 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:14:00",
-          "train_no" : "5571C"
+          "time_at_station" : "16:27:00",
+          "train_no" : "5565"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KPB",
           "dest_station_name" : "KAMPUNGBANDAN",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "20:29:00",
-          "train_no" : "5573C"
+          "time_at_station" : "17:00:00",
+          "train_no" : "5569"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KPB",
           "dest_station_name" : "KAMPUNGBANDAN",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "21:39:00",
-          "train_no" : "5579C"
+          "time_at_station" : "17:36:00",
+          "train_no" : "5571"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KPB",
           "dest_station_name" : "KAMPUNGBANDAN",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "22:34:00",
-          "train_no" : "5583C"
-        }
-      ]
-    },
-    {
-      "dest_station" : "KPB",
-      "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "05:43:00",
-          "train_no" : "5505C"
+          "time_at_station" : "18:14:00",
+          "train_no" : "5137"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "dest_station_name" : "KAMPUNGBANDAN",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:05:00",
-          "train_no" : "5507C"
+          "time_at_station" : "18:55:00",
+          "train_no" : "5577"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "dest_station_name" : "KAMPUNGBANDAN",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "route" : "MANGGARAI-KAMPUNGBANDAN",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:33:00",
-          "train_no" : "5509C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "06:55:00",
-          "train_no" : "5511D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "08:03:00",
-          "train_no" : "5517C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "08:37:00",
-          "train_no" : "5519D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "09:06:00",
-          "train_no" : "5063D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "09:42:00",
-          "train_no" : "5069D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "10:00:00",
-          "train_no" : "5527C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "10:14:00",
-          "train_no" : "5073C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "10:58:00",
-          "train_no" : "5531D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "12:38:00",
-          "train_no" : "5539C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "13:03:00",
-          "train_no" : "5541D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "13:34:00",
-          "train_no" : "5543C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "14:03:00",
-          "train_no" : "5109C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "14:39:00",
-          "train_no" : "5547C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "14:55:00",
-          "train_no" : "5119D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "15:08:00",
-          "train_no" : "5549C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "15:56:00",
-          "train_no" : "5553C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "17:47:00",
-          "train_no" : "5147D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "18:58:00",
-          "train_no" : "5159C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "19:15:00",
-          "train_no" : "5565D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "19:38:00",
-          "train_no" : "5567C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "20:40:00",
-          "train_no" : "5575D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "21:04:00",
-          "train_no" : "5577C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "21:21:00",
-          "train_no" : "5179C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "22:06:00",
-          "train_no" : "5581D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "22:54:00",
-          "train_no" : "5191C"
+          "time_at_station" : "19:07:00",
+          "train_no" : "5579"
         }
       ]
     },
     {
       "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG VIA MRI",
+      "dest_station_name" : "CIKARANG",
       "trains" : [
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "05:07:00",
-          "train_no" : "5018C"
+          "time_at_station" : "05:36:00",
+          "train_no" : "5026"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:00:00",
-          "train_no" : "6002C"
+          "time_at_station" : "06:42:00",
+          "train_no" : "5032"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "06:25:00",
-          "train_no" : "6004D"
+          "time_at_station" : "07:31:00",
+          "train_no" : "5036"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "09:11:00",
-          "train_no" : "6016C"
+          "time_at_station" : "09:20:00",
+          "train_no" : "5050"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "10:27:00",
-          "train_no" : "6020C"
+          "time_at_station" : "09:40:00",
+          "train_no" : "5052"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "10:41:00",
-          "train_no" : "5074C"
+          "time_at_station" : "09:45:00",
+          "train_no" : "5054"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:19:00",
-          "train_no" : "5084D"
+          "time_at_station" : "13:04:00",
+          "train_no" : "5086"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "11:27:00",
-          "train_no" : "6024D"
+          "time_at_station" : "14:20:00",
+          "train_no" : "5096"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "12:19:00",
-          "train_no" : "6028D"
+          "time_at_station" : "14:49:00",
+          "train_no" : "5100"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "13:44:00",
-          "train_no" : "6036D"
+          "time_at_station" : "15:34:00",
+          "train_no" : "5108"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "14:04:00",
-          "train_no" : "6038C"
+          "time_at_station" : "17:31:00",
+          "train_no" : "5128"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "14:28:00",
-          "train_no" : "5112C"
+          "time_at_station" : "18:50:00",
+          "train_no" : "5142"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "15:18:00",
-          "train_no" : "5122D"
+          "time_at_station" : "19:32:00",
+          "train_no" : "5148"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "15:49:00",
-          "train_no" : "6048C"
+          "time_at_station" : "20:00:00",
+          "train_no" : "5150"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:18:00",
-          "train_no" : "6054C"
+          "time_at_station" : "20:16:00",
+          "train_no" : "5152"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "17:37:00",
-          "train_no" : "6056C"
+          "time_at_station" : "21:09:00",
+          "train_no" : "5160"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "18:27:00",
-          "train_no" : "6060C"
+          "time_at_station" : "23:44:00",
+          "train_no" : "5176"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "ANGKE",
-          "time_at_station" : "19:16:00",
-          "train_no" : "5158C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "19:46:00",
-          "train_no" : "6066C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "21:58:00",
-          "train_no" : "5182C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "22:04:00",
-          "train_no" : "6078C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "22:42:00",
-          "train_no" : "6080C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "23:06:00",
-          "train_no" : "6082C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
-          "station_name" : "ANGKE",
-          "time_at_station" : "23:36:00",
-          "train_no" : "5194C"
+          "time_at_station" : "23:55:00",
+          "train_no" : "5178"
         }
       ]
     }
   ],
-  "timestamp" : 1794990181
+  "timestamp" : 1796389471
 }

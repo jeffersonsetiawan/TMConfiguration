@@ -18,7 +18,7 @@
         "line" : 2,
         "station_id" : "TNT",
         "station_name" : "Tanjung Barat",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 2,
         "station_id" : "PSM",
         "station_name" : "Pasar Minggu",
-        "time" : 7,
+        "time" : 5,
         "transit" : false
       }
     ]

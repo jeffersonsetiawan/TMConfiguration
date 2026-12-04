@@ -18,7 +18,7 @@
         "line" : 2,
         "station_id" : "LNA",
         "station_name" : "Lenteng Agung",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 2,
         "station_id" : "UP",
         "station_name" : "Universitas Pancasila",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       }
     ]

@@ -1,132 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "YK",
-      "dest_station_name" : "YOGYAKARTA",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "05:39:00",
-          "train_no" : "701"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "06:44:00",
-          "train_no" : "711"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "07:53:00",
-          "train_no" : "721"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "09:46:00",
-          "train_no" : "703"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "11:17:00",
-          "train_no" : "723"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "13:29:00",
-          "train_no" : "705"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "14:20:00",
-          "train_no" : "725"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "16:14:00",
-          "train_no" : "715"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "17:12:00",
-          "train_no" : "707"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "18:44:00",
-          "train_no" : "727"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "20:27:00",
-          "train_no" : "717"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "CEPER",
-          "time_at_station" : "21:19:00",
-          "train_no" : "709"
-        }
-      ]
-    },
-    {
       "dest_station" : "PL",
       "dest_station_name" : "PALUR",
       "trains" : [
@@ -137,7 +11,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "05:49:00",
+          "time_at_station" : "05:38:00",
           "train_no" : "720"
         },
         {
@@ -147,8 +21,8 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "06:44:00",
-          "train_no" : "730F"
+          "time_at_station" : "06:43:00",
+          "train_no" : "730"
         },
         {
           "color" : "#E30A16",
@@ -157,7 +31,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "07:48:00",
+          "time_at_station" : "07:38:00",
           "train_no" : "702"
         },
         {
@@ -177,7 +51,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "09:32:00",
+          "time_at_station" : "09:22:00",
           "train_no" : "722"
         },
         {
@@ -187,7 +61,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "11:39:00",
+          "time_at_station" : "10:50:00",
           "train_no" : "704"
         },
         {
@@ -197,17 +71,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "12:50:00",
-          "train_no" : "724"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "CEPER",
-          "time_at_station" : "14:42:00",
+          "time_at_station" : "12:57:00",
           "train_no" : "714"
         },
         {
@@ -217,7 +81,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "15:45:00",
+          "time_at_station" : "14:40:00",
           "train_no" : "706"
         },
         {
@@ -227,17 +91,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "16:53:00",
-          "train_no" : "726"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "CEPER",
-          "time_at_station" : "18:17:00",
+          "time_at_station" : "16:18:00",
           "train_no" : "716"
         },
         {
@@ -247,7 +101,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "18:51:00",
+          "time_at_station" : "17:58:00",
           "train_no" : "708"
         },
         {
@@ -257,31 +111,177 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "CEPER",
-          "time_at_station" : "20:59:00",
+          "time_at_station" : "18:44:00",
+          "train_no" : "726"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "CEPER",
+          "time_at_station" : "19:52:00",
+          "train_no" : "718"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "CEPER",
+          "time_at_station" : "21:17:00",
+          "train_no" : "736"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "CEPER",
+          "time_at_station" : "23:38:00",
           "train_no" : "728"
+        }
+      ]
+    },
+    {
+      "dest_station" : "YK",
+      "dest_station_name" : "YOGYAKARTA",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "05:49:00",
+          "train_no" : "701"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
+          "route" : "PALUR-YOGYAKARTA",
           "station_name" : "CEPER",
-          "time_at_station" : "22:07:00",
-          "train_no" : "718A"
+          "time_at_station" : "06:51:00",
+          "train_no" : "711"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
+          "route" : "PALUR-YOGYAKARTA",
           "station_name" : "CEPER",
-          "time_at_station" : "23:19:00",
-          "train_no" : "710"
+          "time_at_station" : "07:43:00",
+          "train_no" : "721"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "09:04:00",
+          "train_no" : "703"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "11:23:00",
+          "train_no" : "713"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "12:55:00",
+          "train_no" : "705"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "14:22:00",
+          "train_no" : "715"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "16:06:00",
+          "train_no" : "707"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "17:06:00",
+          "train_no" : "725"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "17:48:00",
+          "train_no" : "717"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "19:14:00",
+          "train_no" : "735"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "20:28:00",
+          "train_no" : "709"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "CEPER",
+          "time_at_station" : "21:48:00",
+          "train_no" : "727"
         }
       ]
     }
   ],
-  "timestamp" : 1794990213
+  "timestamp" : 1796389545
 }

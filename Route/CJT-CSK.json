@@ -18,7 +18,7 @@
         "line" : 6,
         "station_id" : "PRP",
         "station_name" : "Parung Panjang",
-        "time" : 9,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -48,7 +48,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       }
     ]

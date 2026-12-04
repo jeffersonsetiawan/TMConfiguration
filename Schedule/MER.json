@@ -8,74 +8,74 @@
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
-          "time_at_station" : "05:05:00",
-          "train_no" : "311"
+          "time_at_station" : "05:00:00",
+          "train_no" : "357"
         },
         {
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
-          "time_at_station" : "07:45:00",
-          "train_no" : "319"
+          "time_at_station" : "08:00:00",
+          "train_no" : "359"
         },
         {
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
           "time_at_station" : "10:05:00",
-          "train_no" : "313"
+          "train_no" : "361"
         },
         {
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
-          "time_at_station" : "12:44:00",
-          "train_no" : "321"
+          "time_at_station" : "12:50:00",
+          "train_no" : "363"
         },
         {
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
-          "time_at_station" : "16:40:00",
-          "train_no" : "315"
+          "time_at_station" : "16:20:00",
+          "train_no" : "365"
         },
         {
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
-          "time_at_station" : "19:00:00",
-          "train_no" : "323"
+          "time_at_station" : "18:45:00",
+          "train_no" : "367"
         },
         {
           "color" : "#16812b",
           "dest_station" : "RK",
           "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuterline Merak",
+          "line_name" : "Commuter Line Merak",
           "route" : "MERAK-RANGKASBITUNG",
           "station_name" : "MERAK",
           "time_at_station" : "21:20:00",
-          "train_no" : "317"
+          "train_no" : "369"
         }
       ]
     }
   ],
-  "timestamp" : 1794990217
+  "timestamp" : 1796389554
 }

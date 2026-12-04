@@ -78,7 +78,7 @@
         "line" : 1,
         "station_id" : "DU",
         "station_name" : "Duri",
-        "time" : 4,
+        "time" : 3,
         "transit" : true
       },
       {
@@ -98,7 +98,7 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -148,7 +148,7 @@
         "line" : 11,
         "station_id" : "KMT",
         "station_name" : "Kramat",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -158,7 +158,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ],
@@ -240,8 +240,8 @@
         "line" : 1,
         "station_id" : "DU",
         "station_name" : "Duri",
-        "time" : 4,
-        "transit" : true
+        "time" : 3,
+        "transit" : false
       },
       {
         "distance" : 3632,
@@ -291,7 +291,7 @@
         "station_id" : "MRI",
         "station_name" : "Manggarai",
         "time" : 8,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 1275,
@@ -300,7 +300,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -320,7 +320,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ],
@@ -402,7 +402,7 @@
         "line" : 1,
         "station_id" : "DU",
         "station_name" : "Duri",
-        "time" : 4,
+        "time" : 3,
         "transit" : true
       },
       {
@@ -422,7 +422,7 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -452,7 +452,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -462,7 +462,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -472,7 +472,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -482,7 +482,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -492,7 +492,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -502,7 +502,7 @@
         "line" : 2,
         "station_id" : "MRI",
         "station_name" : "Manggarai",
-        "time" : 7,
+        "time" : 5,
         "transit" : true
       },
       {
@@ -512,7 +512,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -532,7 +532,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ]

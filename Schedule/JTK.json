@@ -11,8 +11,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:20:00",
-          "train_no" : "1620D"
+          "time_at_station" : "06:20:30",
+          "train_no" : "1614"
         },
         {
           "color" : "#16812B",
@@ -21,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:43:00",
-          "train_no" : "1624D"
+          "time_at_station" : "06:46:30",
+          "train_no" : "1618"
         },
         {
           "color" : "#16812B",
@@ -31,8 +31,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:44:00",
-          "train_no" : "1636D"
+          "time_at_station" : "07:46:30",
+          "train_no" : "1630"
         },
         {
           "color" : "#16812B",
@@ -41,8 +41,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:25:00",
-          "train_no" : "1644D"
+          "time_at_station" : "08:26:30",
+          "train_no" : "1638"
         },
         {
           "color" : "#16812B",
@@ -51,8 +51,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:05:00",
-          "train_no" : "1652D"
+          "time_at_station" : "09:07:30",
+          "train_no" : "1646"
         },
         {
           "color" : "#16812B",
@@ -61,8 +61,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:43:00",
-          "train_no" : "1660D"
+          "time_at_station" : "09:53:30",
+          "train_no" : "1654"
         },
         {
           "color" : "#16812B",
@@ -71,8 +71,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:26:00",
-          "train_no" : "1668D"
+          "time_at_station" : "10:33:30",
+          "train_no" : "1662"
         },
         {
           "color" : "#16812B",
@@ -81,8 +81,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:26:00",
-          "train_no" : "1746D"
+          "time_at_station" : "17:16:30",
+          "train_no" : "1730"
         },
         {
           "color" : "#16812B",
@@ -91,8 +91,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:06:00",
-          "train_no" : "1754D"
+          "time_at_station" : "17:56:30",
+          "train_no" : "1738"
         },
         {
           "color" : "#16812B",
@@ -101,8 +101,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:45:00",
-          "train_no" : "1762D"
+          "time_at_station" : "18:36:30",
+          "train_no" : "1746"
         },
         {
           "color" : "#16812B",
@@ -111,8 +111,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:05:00",
-          "train_no" : "1776D"
+          "time_at_station" : "20:03:30",
+          "train_no" : "1762"
         },
         {
           "color" : "#16812B",
@@ -121,8 +121,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:26:00",
-          "train_no" : "1780D"
+          "time_at_station" : "20:23:30",
+          "train_no" : "1766"
         },
         {
           "color" : "#16812B",
@@ -131,8 +131,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:46:00",
-          "train_no" : "1784D"
+          "time_at_station" : "20:45:30",
+          "train_no" : "1770"
         }
       ]
     },
@@ -145,40 +145,10 @@
           "dest_station" : "THB",
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "03:53:00",
-          "train_no" : "1613D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "04:29:30",
-          "train_no" : "1617D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "04:40:00",
-          "train_no" : "1619D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
           "time_at_station" : "04:52:00",
-          "train_no" : "1621D"
+          "train_no" : "1615"
         },
         {
           "color" : "#16812B",
@@ -187,8 +157,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:10:00",
-          "train_no" : "1625D"
+          "time_at_station" : "05:11:30",
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -197,8 +167,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:20:00",
-          "train_no" : "1627D"
+          "time_at_station" : "05:21:30",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -207,18 +177,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:30:00",
-          "train_no" : "1629D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "05:40:00",
-          "train_no" : "1631D"
+          "time_at_station" : "05:31:30",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -227,8 +187,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:50:00",
-          "train_no" : "1633D"
+          "time_at_station" : "05:51:30",
+          "train_no" : "1627"
         },
         {
           "color" : "#16812B",
@@ -237,8 +197,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:09:00",
-          "train_no" : "1637D"
+          "time_at_station" : "06:11:30",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -247,8 +207,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:21:00",
-          "train_no" : "1639D"
+          "time_at_station" : "06:21:30",
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -257,18 +217,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1641D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "06:43:00",
-          "train_no" : "1643D"
+          "time_at_station" : "06:31:30",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -277,8 +227,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:52:00",
-          "train_no" : "1645D"
+          "time_at_station" : "06:51:30",
+          "train_no" : "1639"
         },
         {
           "color" : "#16812B",
@@ -287,8 +237,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:11:00",
-          "train_no" : "1649D"
+          "time_at_station" : "07:11:30",
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -297,8 +247,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:21:00",
-          "train_no" : "1651D"
+          "time_at_station" : "07:23:30",
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -307,18 +257,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:32:00",
-          "train_no" : "1653D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "07:42:00",
-          "train_no" : "1655D"
+          "time_at_station" : "07:37:30",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -327,8 +267,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:53:00",
-          "train_no" : "1657D"
+          "time_at_station" : "07:58:30",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -337,8 +277,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:03:00",
-          "train_no" : "1659D"
+          "time_at_station" : "08:08:30",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -347,18 +287,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:14:00",
-          "train_no" : "1661D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "08:26:00",
-          "train_no" : "1663D"
+          "time_at_station" : "08:18:30",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -367,8 +297,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:35:00",
-          "train_no" : "1665D"
+          "time_at_station" : "08:38:30",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -377,8 +307,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:44:00",
-          "train_no" : "1667D"
+          "time_at_station" : "08:48:30",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -387,18 +317,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:53:00",
-          "train_no" : "1669D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "09:05:00",
-          "train_no" : "1671D"
+          "time_at_station" : "08:58:30",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -407,8 +327,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:14:00",
-          "train_no" : "1673D"
+          "time_at_station" : "09:19:30",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -417,8 +337,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:26:00",
-          "train_no" : "1675D"
+          "time_at_station" : "09:29:30",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -427,8 +347,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:36:00",
-          "train_no" : "1677D"
+          "time_at_station" : "09:39:30",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -437,8 +357,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:58:00",
-          "train_no" : "1681D"
+          "time_at_station" : "10:01:30",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -447,8 +367,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:08:00",
-          "train_no" : "1683D"
+          "time_at_station" : "10:11:30",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -457,8 +377,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:20:00",
-          "train_no" : "1685D"
+          "time_at_station" : "10:21:30",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -467,8 +387,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:32:00",
-          "train_no" : "1689D"
+          "time_at_station" : "10:39:30",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -477,8 +397,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:44:00",
-          "train_no" : "1691D"
+          "time_at_station" : "10:55:30",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -487,18 +407,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:58:00",
-          "train_no" : "1693D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "11:09:00",
-          "train_no" : "1695D"
+          "time_at_station" : "11:05:30",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -507,8 +417,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "11:19:00",
-          "train_no" : "1701D"
+          "time_at_station" : "11:29:30",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -517,8 +427,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "11:33:00",
-          "train_no" : "1699D"
+          "time_at_station" : "11:39:30",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -527,18 +437,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "11:53:00",
-          "train_no" : "1703D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "12:06:00",
-          "train_no" : "1705D"
+          "time_at_station" : "11:54:30",
+          "train_no" : "1693"
         },
         {
           "color" : "#16812B",
@@ -547,8 +447,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:21:00",
-          "train_no" : "1707D"
+          "time_at_station" : "12:11:30",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
@@ -557,18 +457,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:32:00",
-          "train_no" : "1711D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "12:44:00",
-          "train_no" : "1713D"
+          "time_at_station" : "12:41:30",
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
@@ -577,18 +467,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:54:00",
-          "train_no" : "1715D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "13:14:00",
-          "train_no" : "1717D"
+          "time_at_station" : "13:07:30",
+          "train_no" : "1703"
         },
         {
           "color" : "#16812B",
@@ -597,18 +477,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "13:23:00",
-          "train_no" : "1719D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "13:34:00",
-          "train_no" : "1721D"
+          "time_at_station" : "13:31:30",
+          "train_no" : "1707"
         },
         {
           "color" : "#16812B",
@@ -617,8 +487,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "13:43:00",
-          "train_no" : "1723D"
+          "time_at_station" : "13:51:30",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
@@ -627,8 +497,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:03:00",
-          "train_no" : "1725D"
+          "time_at_station" : "14:07:30",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
@@ -637,18 +507,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:22:00",
-          "train_no" : "1729D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "14:35:00",
-          "train_no" : "1731D"
+          "time_at_station" : "14:24:30",
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
@@ -657,8 +517,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:50:00",
-          "train_no" : "1733D"
+          "time_at_station" : "14:47:30",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
@@ -667,18 +527,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:03:00",
-          "train_no" : "1737D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1739D"
+          "time_at_station" : "15:00:30",
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
@@ -687,8 +537,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:24:00",
-          "train_no" : "1741D"
+          "time_at_station" : "15:20:30",
+          "train_no" : "1727"
         },
         {
           "color" : "#16812B",
@@ -697,18 +547,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:43:00",
-          "train_no" : "1745D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "15:52:00",
-          "train_no" : "1747D"
+          "time_at_station" : "15:49:30",
+          "train_no" : "1733"
         },
         {
           "color" : "#16812B",
@@ -717,18 +557,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:01:00",
-          "train_no" : "1749D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "16:11:00",
-          "train_no" : "1751D"
+          "time_at_station" : "16:09:30",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
@@ -737,18 +567,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:22:00",
-          "train_no" : "1753D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "16:32:00",
-          "train_no" : "1755D"
+          "time_at_station" : "16:31:30",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
@@ -757,18 +577,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:42:00",
-          "train_no" : "1757D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "16:53:00",
-          "train_no" : "1759D"
+          "time_at_station" : "16:51:30",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
@@ -777,18 +587,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:02:00",
-          "train_no" : "1761D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "17:12:00",
-          "train_no" : "1763D"
+          "time_at_station" : "17:11:30",
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
@@ -797,18 +597,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:24:00",
-          "train_no" : "1765D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "17:37:00",
-          "train_no" : "1767D"
+          "time_at_station" : "17:31:30",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
@@ -817,8 +607,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:47:00",
-          "train_no" : "1769D"
+          "time_at_station" : "17:49:30",
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
@@ -827,28 +617,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:58:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "18:08:00",
-          "train_no" : "1773D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "18:21:00",
-          "train_no" : "1775D"
+          "time_at_station" : "18:09:30",
+          "train_no" : "1759"
         },
         {
           "color" : "#16812B",
@@ -857,8 +627,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:31:00",
-          "train_no" : "1777D"
+          "time_at_station" : "18:19:30",
+          "train_no" : "1761"
         },
         {
           "color" : "#16812B",
@@ -867,18 +637,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:41:00",
-          "train_no" : "1779D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "18:51:00",
-          "train_no" : "1781D"
+          "time_at_station" : "18:29:00",
+          "train_no" : "1763"
         },
         {
           "color" : "#16812B",
@@ -887,8 +647,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:01:00",
-          "train_no" : "1783D"
+          "time_at_station" : "18:49:30",
+          "train_no" : "1767"
         },
         {
           "color" : "#16812B",
@@ -897,8 +657,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:11:00",
-          "train_no" : "1785D"
+          "time_at_station" : "18:59:30",
+          "train_no" : "1769"
         },
         {
           "color" : "#16812B",
@@ -907,18 +667,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:23:00",
-          "train_no" : "1787D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "19:33:00",
-          "train_no" : "1789D"
+          "time_at_station" : "19:09:30",
+          "train_no" : "1771"
         },
         {
           "color" : "#16812B",
@@ -927,8 +677,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:42:00",
-          "train_no" : "1791D"
+          "time_at_station" : "19:29:30",
+          "train_no" : "1775"
         },
         {
           "color" : "#16812B",
@@ -937,8 +687,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:03:00",
-          "train_no" : "1793D"
+          "time_at_station" : "19:39:30",
+          "train_no" : "1777"
         },
         {
           "color" : "#16812B",
@@ -947,18 +697,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:13:00",
-          "train_no" : "1795D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "20:23:00",
-          "train_no" : "1797D"
+          "time_at_station" : "19:49:30",
+          "train_no" : "1779"
         },
         {
           "color" : "#16812B",
@@ -967,18 +707,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:34:00",
-          "train_no" : "1799D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "20:44:00",
-          "train_no" : "7101D"
+          "time_at_station" : "20:10:30",
+          "train_no" : "1783"
         },
         {
           "color" : "#16812B",
@@ -987,8 +717,28 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:56:00",
-          "train_no" : "1801D"
+          "time_at_station" : "20:31:30",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "20:51:30",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "21:09:30",
+          "train_no" : "1791"
         },
         {
           "color" : "#16812B",
@@ -997,8 +747,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:07:00",
-          "train_no" : "1803D"
+          "time_at_station" : "21:19:30",
+          "train_no" : "1793"
         },
         {
           "color" : "#16812B",
@@ -1007,8 +757,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:19:00",
-          "train_no" : "1805D"
+          "time_at_station" : "21:35:30",
+          "train_no" : "1795"
         },
         {
           "color" : "#16812B",
@@ -1017,8 +767,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:41:00",
-          "train_no" : "1809D"
+          "time_at_station" : "21:55:30",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "22:05:30",
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
@@ -1027,8 +787,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "22:04:00",
-          "train_no" : "1813D"
+          "time_at_station" : "22:19:30",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
@@ -1037,74 +797,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "22:15:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "22:58:00",
-          "train_no" : "1819D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "SRP",
-      "dest_station_name" : "SERPONG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-SERPONG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "09:45:30",
-          "train_no" : "1679D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-SERPONG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "21:30:00",
-          "train_no" : "1807D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "22:29:00",
-          "train_no" : "1817D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "23:14:00",
-          "train_no" : "1821D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
-          "station_name" : "JATAKE",
-          "time_at_station" : "23:49:00",
-          "train_no" : "1825D"
+          "time_at_station" : "22:54:30",
+          "train_no" : "1805"
         }
       ]
     },
@@ -1119,8 +813,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "00:04:00",
-          "train_no" : "1816D"
+          "time_at_station" : "00:16:30",
+          "train_no" : "1804"
         },
         {
           "color" : "#16812B",
@@ -1129,8 +823,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "04:08:00",
-          "train_no" : "1602D"
+          "time_at_station" : "04:05:30",
+          "train_no" : "1600"
         },
         {
           "color" : "#16812B",
@@ -1139,8 +833,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:07:00",
-          "train_no" : "1610D"
+          "time_at_station" : "05:07:30",
+          "train_no" : "1604"
         },
         {
           "color" : "#16812B",
@@ -1149,8 +843,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:35:00",
-          "train_no" : "1614D"
+          "time_at_station" : "05:34:30",
+          "train_no" : "1608"
         },
         {
           "color" : "#16812B",
@@ -1159,8 +853,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "05:57:00",
-          "train_no" : "1616D"
+          "time_at_station" : "05:56:30",
+          "train_no" : "1610"
         },
         {
           "color" : "#16812B",
@@ -1169,8 +863,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:10:00",
-          "train_no" : "1618D"
+          "time_at_station" : "06:09:30",
+          "train_no" : "1612"
         },
         {
           "color" : "#16812B",
@@ -1179,8 +873,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1622D"
+          "time_at_station" : "06:36:30",
+          "train_no" : "1616"
         },
         {
           "color" : "#16812B",
@@ -1189,8 +883,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "06:53:00",
-          "train_no" : "1626D"
+          "time_at_station" : "06:56:30",
+          "train_no" : "1620"
         },
         {
           "color" : "#16812B",
@@ -1199,8 +893,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:13:00",
-          "train_no" : "1630D"
+          "time_at_station" : "07:16:30",
+          "train_no" : "1624"
         },
         {
           "color" : "#16812B",
@@ -1209,8 +903,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:34:00",
-          "train_no" : "1634D"
+          "time_at_station" : "07:36:30",
+          "train_no" : "1628"
         },
         {
           "color" : "#16812B",
@@ -1219,8 +913,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:54:00",
-          "train_no" : "1638D"
+          "time_at_station" : "07:56:30",
+          "train_no" : "1632"
         },
         {
           "color" : "#16812B",
@@ -1229,8 +923,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:14:00",
-          "train_no" : "1642D"
+          "time_at_station" : "08:16:30",
+          "train_no" : "1636"
         },
         {
           "color" : "#16812B",
@@ -1239,8 +933,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:35:00",
-          "train_no" : "1646D"
+          "time_at_station" : "08:37:30",
+          "train_no" : "1640"
         },
         {
           "color" : "#16812B",
@@ -1249,8 +943,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:55:00",
-          "train_no" : "1650D"
+          "time_at_station" : "08:57:30",
+          "train_no" : "1644"
         },
         {
           "color" : "#16812B",
@@ -1259,8 +953,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:15:00",
-          "train_no" : "1654D"
+          "time_at_station" : "09:21:30",
+          "train_no" : "1648"
         },
         {
           "color" : "#16812B",
@@ -1269,8 +963,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:34:00",
-          "train_no" : "1658D"
+          "time_at_station" : "09:43:30",
+          "train_no" : "1652"
         },
         {
           "color" : "#16812B",
@@ -1279,8 +973,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:56:00",
-          "train_no" : "1662D"
+          "time_at_station" : "10:03:30",
+          "train_no" : "1656"
         },
         {
           "color" : "#16812B",
@@ -1289,8 +983,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:17:00",
-          "train_no" : "1666D"
+          "time_at_station" : "10:23:30",
+          "train_no" : "1660"
         },
         {
           "color" : "#16812B",
@@ -1299,8 +993,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:37:00",
-          "train_no" : "1670D"
+          "time_at_station" : "10:43:30",
+          "train_no" : "1664"
         },
         {
           "color" : "#16812B",
@@ -1309,8 +1003,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:57:00",
-          "train_no" : "1674D"
+          "time_at_station" : "11:03:30",
+          "train_no" : "1668"
         },
         {
           "color" : "#16812B",
@@ -1319,8 +1013,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "11:19:00",
-          "train_no" : "1678D"
+          "time_at_station" : "11:23:30",
+          "train_no" : "1672"
         },
         {
           "color" : "#16812B",
@@ -1329,8 +1023,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "11:38:00",
-          "train_no" : "1682D"
+          "time_at_station" : "11:45:30",
+          "train_no" : "1676"
         },
         {
           "color" : "#16812B",
@@ -1339,8 +1033,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:03:00",
-          "train_no" : "1686D"
+          "time_at_station" : "12:05:30",
+          "train_no" : "1680"
         },
         {
           "color" : "#16812B",
@@ -1349,8 +1043,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:15:00",
-          "train_no" : "1690D"
+          "time_at_station" : "12:23:30",
+          "train_no" : "1682"
         },
         {
           "color" : "#16812B",
@@ -1359,8 +1053,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:39:00",
-          "train_no" : "1694D"
+          "time_at_station" : "12:49:30",
+          "train_no" : "1686"
         },
         {
           "color" : "#16812B",
@@ -1369,8 +1063,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "13:03:30",
-          "train_no" : "1702D"
+          "time_at_station" : "13:13:30",
+          "train_no" : "1690"
         },
         {
           "color" : "#16812B",
@@ -1379,8 +1073,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "13:35:00",
-          "train_no" : "1704D"
+          "time_at_station" : "13:38:30",
+          "train_no" : "1694"
         },
         {
           "color" : "#16812B",
@@ -1389,8 +1083,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:02:00",
-          "train_no" : "1708D"
+          "time_at_station" : "14:05:30",
+          "train_no" : "1698"
         },
         {
           "color" : "#16812B",
@@ -1399,8 +1093,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:17:00",
-          "train_no" : "1712D"
+          "time_at_station" : "14:29:30",
+          "train_no" : "1700"
         },
         {
           "color" : "#16812B",
@@ -1409,8 +1103,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:39:00",
-          "train_no" : "1716D"
+          "time_at_station" : "14:42:30",
+          "train_no" : "1702"
         },
         {
           "color" : "#16812B",
@@ -1419,8 +1113,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:55:00",
-          "train_no" : "1718D"
+          "time_at_station" : "15:05:30",
+          "train_no" : "1706"
         },
         {
           "color" : "#16812B",
@@ -1429,8 +1123,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:16:00",
-          "train_no" : "1722D"
+          "time_at_station" : "15:25:30",
+          "train_no" : "1710"
         },
         {
           "color" : "#16812B",
@@ -1439,8 +1133,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:29:00",
-          "train_no" : "1724D"
+          "time_at_station" : "15:46:30",
+          "train_no" : "1714"
         },
         {
           "color" : "#16812B",
@@ -1449,8 +1143,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:53:00",
-          "train_no" : "1728D"
+          "time_at_station" : "15:59:30",
+          "train_no" : "1716"
         },
         {
           "color" : "#16812B",
@@ -1459,8 +1153,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:19:00",
-          "train_no" : "1732D"
+          "time_at_station" : "16:22:30",
+          "train_no" : "1720"
         },
         {
           "color" : "#16812B",
@@ -1469,8 +1163,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:32:00",
-          "train_no" : "1736D"
+          "time_at_station" : "16:46:30",
+          "train_no" : "1724"
         },
         {
           "color" : "#16812B",
@@ -1479,8 +1173,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:56:00",
-          "train_no" : "1740D"
+          "time_at_station" : "17:06:30",
+          "train_no" : "1728"
         },
         {
           "color" : "#16812B",
@@ -1489,8 +1183,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:16:00",
-          "train_no" : "1744D"
+          "time_at_station" : "17:26:30",
+          "train_no" : "1732"
         },
         {
           "color" : "#16812B",
@@ -1499,8 +1193,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:36:00",
-          "train_no" : "1748D"
+          "time_at_station" : "17:46:30",
+          "train_no" : "1736"
         },
         {
           "color" : "#16812B",
@@ -1509,8 +1203,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:56:00",
-          "train_no" : "1752D"
+          "time_at_station" : "18:06:30",
+          "train_no" : "1740"
         },
         {
           "color" : "#16812B",
@@ -1519,8 +1213,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:16:00",
-          "train_no" : "1756D"
+          "time_at_station" : "18:27:30",
+          "train_no" : "1744"
         },
         {
           "color" : "#16812B",
@@ -1529,8 +1223,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:36:00",
-          "train_no" : "1760D"
+          "time_at_station" : "18:46:30",
+          "train_no" : "1748"
         },
         {
           "color" : "#16812B",
@@ -1539,8 +1233,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:56:00",
-          "train_no" : "1764D"
+          "time_at_station" : "19:06:30",
+          "train_no" : "1752"
         },
         {
           "color" : "#16812B",
@@ -1549,8 +1243,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:15:00",
-          "train_no" : "1768D"
+          "time_at_station" : "19:33:30",
+          "train_no" : "1756"
         },
         {
           "color" : "#16812B",
@@ -1559,8 +1253,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:37:00",
-          "train_no" : "1770D"
+          "time_at_station" : "19:53:30",
+          "train_no" : "1760"
         },
         {
           "color" : "#16812B",
@@ -1569,8 +1263,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:56:00",
-          "train_no" : "1774D"
+          "time_at_station" : "20:13:30",
+          "train_no" : "1764"
         },
         {
           "color" : "#16812B",
@@ -1579,8 +1273,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:16:00",
-          "train_no" : "1778D"
+          "time_at_station" : "20:35:30",
+          "train_no" : "1768"
         },
         {
           "color" : "#16812B",
@@ -1589,8 +1283,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:35:00",
-          "train_no" : "1782D"
+          "time_at_station" : "20:56:30",
+          "train_no" : "1772"
         },
         {
           "color" : "#16812B",
@@ -1599,8 +1293,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "20:57:00",
-          "train_no" : "1786D"
+          "time_at_station" : "21:09:30",
+          "train_no" : "1774"
         },
         {
           "color" : "#16812B",
@@ -1609,8 +1303,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:11:00",
-          "train_no" : "1790D"
+          "time_at_station" : "21:29:30",
+          "train_no" : "1778"
         },
         {
           "color" : "#16812B",
@@ -1619,8 +1313,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:38:00",
-          "train_no" : "1792D"
+          "time_at_station" : "21:56:30",
+          "train_no" : "1782"
         },
         {
           "color" : "#16812B",
@@ -1629,8 +1323,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:59:00",
-          "train_no" : "1794D"
+          "time_at_station" : "22:11:30",
+          "train_no" : "1784"
         },
         {
           "color" : "#16812B",
@@ -1639,8 +1333,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "22:26:00",
-          "train_no" : "1798D"
+          "time_at_station" : "22:27:30",
+          "train_no" : "1786"
         },
         {
           "color" : "#16812B",
@@ -1649,8 +1343,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "22:44:00",
-          "train_no" : "1802D"
+          "time_at_station" : "22:56:30",
+          "train_no" : "1792"
         },
         {
           "color" : "#16812B",
@@ -1659,8 +1353,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "22:55:00",
-          "train_no" : "1804D"
+          "time_at_station" : "23:10:30",
+          "train_no" : "1794"
         },
         {
           "color" : "#16812B",
@@ -1669,8 +1363,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "23:24:00",
-          "train_no" : "1810D"
+          "time_at_station" : "23:45:30",
+          "train_no" : "1798"
         },
         {
           "color" : "#16812B",
@@ -1679,8 +1373,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "JATAKE",
-          "time_at_station" : "23:47:00",
-          "train_no" : "1814D"
+          "time_at_station" : "23:56:30",
+          "train_no" : "1800"
         }
       ]
     },
@@ -1695,8 +1389,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "00:40:00",
-          "train_no" : "1820D"
+          "time_at_station" : "00:06:30",
+          "train_no" : "1802"
         },
         {
           "color" : "#16812B",
@@ -1705,8 +1399,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "07:23:00",
-          "train_no" : "1632D"
+          "time_at_station" : "00:42:30",
+          "train_no" : "1806"
         },
         {
           "color" : "#16812B",
@@ -1715,8 +1409,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:03:00",
-          "train_no" : "1640D"
+          "time_at_station" : "07:26:30",
+          "train_no" : "1626F"
         },
         {
           "color" : "#16812B",
@@ -1725,8 +1419,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "08:45:00",
-          "train_no" : "1648D"
+          "time_at_station" : "08:06:30",
+          "train_no" : "1634F"
         },
         {
           "color" : "#16812B",
@@ -1735,8 +1429,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "09:24:00",
-          "train_no" : "1656D"
+          "time_at_station" : "08:47:30",
+          "train_no" : "1642F"
         },
         {
           "color" : "#16812B",
@@ -1745,8 +1439,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:07:00",
-          "train_no" : "1664D"
+          "time_at_station" : "09:33:30",
+          "train_no" : "1650"
         },
         {
           "color" : "#16812B",
@@ -1755,8 +1449,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "10:47:00",
-          "train_no" : "1672D"
+          "time_at_station" : "10:13:30",
+          "train_no" : "1658F"
         },
         {
           "color" : "#16812B",
@@ -1765,8 +1459,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "11:47:00",
-          "train_no" : "1684D"
+          "time_at_station" : "10:53:30",
+          "train_no" : "1666"
         },
         {
           "color" : "#16812B",
@@ -1775,8 +1469,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:25:00",
-          "train_no" : "1692D"
+          "time_at_station" : "11:55:30",
+          "train_no" : "1678"
         },
         {
           "color" : "#16812B",
@@ -1785,8 +1479,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "12:52:00",
-          "train_no" : "1696D"
+          "time_at_station" : "12:39:30",
+          "train_no" : "1684"
         },
         {
           "color" : "#16812B",
@@ -1795,8 +1489,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "13:14:00",
-          "train_no" : "1700D"
+          "time_at_station" : "13:03:30",
+          "train_no" : "1688"
         },
         {
           "color" : "#16812B",
@@ -1805,8 +1499,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "13:49:00",
-          "train_no" : "1706D"
+          "time_at_station" : "13:23:30",
+          "train_no" : "1692"
         },
         {
           "color" : "#16812B",
@@ -1815,8 +1509,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "14:29:00",
-          "train_no" : "1714D"
+          "time_at_station" : "13:55:30",
+          "train_no" : "1696"
         },
         {
           "color" : "#16812B",
@@ -1825,8 +1519,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:06:00",
-          "train_no" : "1720D"
+          "time_at_station" : "14:52:30",
+          "train_no" : "1704"
         },
         {
           "color" : "#16812B",
@@ -1835,8 +1529,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "15:39:00",
-          "train_no" : "1726D"
+          "time_at_station" : "15:15:30",
+          "train_no" : "1708"
         },
         {
           "color" : "#16812B",
@@ -1845,8 +1539,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:06:00",
-          "train_no" : "1730D"
+          "time_at_station" : "15:36:30",
+          "train_no" : "1712"
         },
         {
           "color" : "#16812B",
@@ -1855,8 +1549,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "16:46:00",
-          "train_no" : "1738D"
+          "time_at_station" : "16:09:30",
+          "train_no" : "1718"
         },
         {
           "color" : "#16812B",
@@ -1865,8 +1559,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1742D"
+          "time_at_station" : "16:35:30",
+          "train_no" : "1722"
         },
         {
           "color" : "#16812B",
@@ -1875,8 +1569,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "17:46:00",
-          "train_no" : "1750D"
+          "time_at_station" : "16:56:30",
+          "train_no" : "1726"
         },
         {
           "color" : "#16812B",
@@ -1885,8 +1579,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "18:26:00",
-          "train_no" : "1758D"
+          "time_at_station" : "17:36:30",
+          "train_no" : "1734"
         },
         {
           "color" : "#16812B",
@@ -1895,8 +1589,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:05:00",
-          "train_no" : "1766D"
+          "time_at_station" : "18:16:30",
+          "train_no" : "1742"
         },
         {
           "color" : "#16812B",
@@ -1905,8 +1599,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:27:00",
-          "train_no" : "7100D"
+          "time_at_station" : "18:56:30",
+          "train_no" : "1750"
         },
         {
           "color" : "#16812B",
@@ -1915,8 +1609,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "19:46:00",
-          "train_no" : "1772D"
+          "time_at_station" : "19:16:30",
+          "train_no" : "1754"
         },
         {
           "color" : "#16812B",
@@ -1925,8 +1619,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:26:00",
-          "train_no" : "1788D"
+          "time_at_station" : "19:43:30",
+          "train_no" : "1758"
         },
         {
           "color" : "#16812B",
@@ -1935,8 +1629,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "21:48:00",
-          "train_no" : "1796D"
+          "time_at_station" : "21:19:30",
+          "train_no" : "1776"
         },
         {
           "color" : "#16812B",
@@ -1945,11 +1639,77 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-PARUNGPANJANG",
           "station_name" : "JATAKE",
-          "time_at_station" : "23:10:00",
-          "train_no" : "1806D"
+          "time_at_station" : "21:41:30",
+          "train_no" : "1780"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-PARUNGPANJANG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "23:24:30",
+          "train_no" : "1796"
+        }
+      ]
+    },
+    {
+      "dest_station" : "SRP",
+      "dest_station_name" : "SERPONG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-SERPONG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "09:51:30",
+          "train_no" : "1673"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-SERPONG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "21:45:30",
+          "train_no" : "1797"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-SERPONG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "23:07:30",
+          "train_no" : "1807"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-SERPONG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "23:20:30",
+          "train_no" : "1809"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-SERPONG",
+          "station_name" : "JATAKE",
+          "time_at_station" : "23:58:30",
+          "train_no" : "1813"
         }
       ]
     }
   ],
-  "timestamp" : 1794990193
+  "timestamp" : 1796389488
 }

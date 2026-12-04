@@ -1,6 +1,322 @@
 {
   "data" : [
     {
+      "dest_station" : "BKS",
+      "dest_station_name" : "BEKASI",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "JAKARTAKOTA-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "05:15:00",
+          "train_no" : "5502"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "06:09:00",
+          "train_no" : "5508"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "06:49:00",
+          "train_no" : "5512"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "07:13:00",
+          "train_no" : "5514"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "07:25:00",
+          "train_no" : "5516"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "07:51:00",
+          "train_no" : "5520"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "08:08:00",
+          "train_no" : "5522"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "08:47:00",
+          "train_no" : "5526"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "09:08:00",
+          "train_no" : "5528"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "09:37:00",
+          "train_no" : "5530"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "10:13:00",
+          "train_no" : "5532"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "10:22:00",
+          "train_no" : "5534"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "11:08:00",
+          "train_no" : "5540"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "11:39:00",
+          "train_no" : "5542"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "12:26:00",
+          "train_no" : "5546"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "12:51:00",
+          "train_no" : "5548"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "13:32:00",
+          "train_no" : "5550"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "14:11:00",
+          "train_no" : "5554"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "14:34:00",
+          "train_no" : "5556"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "15:05:00",
+          "train_no" : "5558"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "16:17:00",
+          "train_no" : "5564"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "16:50:00",
+          "train_no" : "5566"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "17:07:00",
+          "train_no" : "5568"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "17:59:00",
+          "train_no" : "5572"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "19:02:00",
+          "train_no" : "5576"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "19:17:00",
+          "train_no" : "5578"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "19:32:00",
+          "train_no" : "5580"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "19:59:00",
+          "train_no" : "5582"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "20:20:00",
+          "train_no" : "5584"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "20:36:00",
+          "train_no" : "5586"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "BKS",
+          "dest_station_name" : "BEKASI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-BEKASI",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "22:26:00",
+          "train_no" : "5594"
+        }
+      ]
+    },
+    {
       "dest_station" : "KPB",
       "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
       "trains" : [
@@ -9,10 +325,10 @@
           "dest_station" : "KPB",
           "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "05:31:00",
-          "train_no" : "6001A"
+          "time_at_station" : "05:37:30",
+          "train_no" : "6001"
         },
         {
           "color" : "#0084D8",
@@ -21,8 +337,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "05:56:00",
-          "train_no" : "6003A"
+          "time_at_station" : "05:52:30",
+          "train_no" : "6003"
         },
         {
           "color" : "#0084D8",
@@ -31,8 +347,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "06:29:00",
-          "train_no" : "6005A"
+          "time_at_station" : "06:08:00",
+          "train_no" : "6005"
         },
         {
           "color" : "#0084D8",
@@ -41,8 +357,28 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "06:56:00",
-          "train_no" : "6007A"
+          "time_at_station" : "06:14:30",
+          "train_no" : "6007"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "06:34:30",
+          "train_no" : "6009"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "07:02:30",
+          "train_no" : "6011"
         },
         {
           "color" : "#0084D8",
@@ -51,8 +387,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "07:25:00",
-          "train_no" : "6009A"
+          "time_at_station" : "07:41:30",
+          "train_no" : "6013"
         },
         {
           "color" : "#0084D8",
@@ -61,8 +397,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "07:45:00",
-          "train_no" : "6011A"
+          "time_at_station" : "08:03:30",
+          "train_no" : "6015"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "08:11:30",
+          "train_no" : "6017"
         },
         {
           "color" : "#0084D8",
@@ -71,8 +417,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "08:25:00",
-          "train_no" : "6013A"
+          "time_at_station" : "08:40:30",
+          "train_no" : "6019"
         },
         {
           "color" : "#0084D8",
@@ -81,38 +427,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "08:44:00",
-          "train_no" : "6015A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "09:25:00",
-          "train_no" : "6017A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "09:58:00",
-          "train_no" : "6019A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "10:23:00",
-          "train_no" : "6021A"
+          "time_at_station" : "09:12:30",
+          "train_no" : "6021"
         },
         {
           "color" : "#0084D8",
@@ -121,8 +437,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "10:56:00",
-          "train_no" : "6023B"
+          "time_at_station" : "09:38:30",
+          "train_no" : "6023"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "10:12:30",
+          "train_no" : "6025"
         },
         {
           "color" : "#0084D8",
@@ -131,28 +457,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "11:19:00",
-          "train_no" : "6025E"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "11:53:00",
-          "train_no" : "6027A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "12:17:00",
-          "train_no" : "6029A"
+          "time_at_station" : "10:34:30",
+          "train_no" : "6027"
         },
         {
           "color" : "#0084D8",
@@ -161,8 +467,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "12:52:00",
-          "train_no" : "6031A"
+          "time_at_station" : "10:58:30",
+          "train_no" : "6029"
         },
         {
           "color" : "#0084D8",
@@ -171,48 +477,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "13:00:00",
-          "train_no" : "6033A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "13:19:00",
-          "train_no" : "6035D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "13:35:00",
-          "train_no" : "6037A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "14:08:00",
-          "train_no" : "6039A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "14:28:00",
-          "train_no" : "6041B"
+          "time_at_station" : "11:24:30",
+          "train_no" : "6031"
         },
         {
           "color" : "#0084D8",
@@ -221,8 +487,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "14:56:00",
-          "train_no" : "6043B"
+          "time_at_station" : "11:43:30",
+          "train_no" : "6033"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "12:32:30",
+          "train_no" : "6035"
         },
         {
           "color" : "#0084D8",
@@ -231,8 +507,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "15:05:00",
-          "train_no" : "6045A"
+          "time_at_station" : "12:59:30",
+          "train_no" : "6037"
         },
         {
           "color" : "#0084D8",
@@ -241,8 +517,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "15:24:00",
-          "train_no" : "6047B"
+          "time_at_station" : "13:32:30",
+          "train_no" : "6039"
         },
         {
           "color" : "#0084D8",
@@ -251,8 +527,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "15:58:00",
-          "train_no" : "6049B"
+          "time_at_station" : "14:05:30",
+          "train_no" : "6041"
         },
         {
           "color" : "#0084D8",
@@ -261,8 +537,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "16:24:00",
-          "train_no" : "6051A"
+          "time_at_station" : "14:36:30",
+          "train_no" : "6043"
         },
         {
           "color" : "#0084D8",
@@ -271,8 +547,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "16:49:00",
-          "train_no" : "6053A"
+          "time_at_station" : "15:01:30",
+          "train_no" : "6045"
         },
         {
           "color" : "#0084D8",
@@ -281,8 +557,28 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "17:09:00",
-          "train_no" : "6055A"
+          "time_at_station" : "15:12:30",
+          "train_no" : "6047"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "15:32:30",
+          "train_no" : "6049"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "16:02:30",
+          "train_no" : "6051"
         },
         {
           "color" : "#0084D8",
@@ -291,8 +587,38 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "17:28:00",
-          "train_no" : "6057A"
+          "time_at_station" : "16:29:30",
+          "train_no" : "6053"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "16:52:30",
+          "train_no" : "6055"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "17:16:30",
+          "train_no" : "6057"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "17:26:30",
+          "train_no" : "6059"
         },
         {
           "color" : "#0084D8",
@@ -301,8 +627,38 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "17:56:00",
-          "train_no" : "6059B"
+          "time_at_station" : "17:42:30",
+          "train_no" : "6061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "18:09:30",
+          "train_no" : "6063"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "18:31:30",
+          "train_no" : "6065"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "18:43:30",
+          "train_no" : "6067"
         },
         {
           "color" : "#0084D8",
@@ -311,8 +667,28 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "18:12:00",
-          "train_no" : "6061A"
+          "time_at_station" : "18:51:30",
+          "train_no" : "6069"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "19:13:30",
+          "train_no" : "6071"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "19:43:30",
+          "train_no" : "6073"
         },
         {
           "color" : "#0084D8",
@@ -321,8 +697,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "18:44:00",
-          "train_no" : "6063A"
+          "time_at_station" : "20:14:30",
+          "train_no" : "6075"
         },
         {
           "color" : "#0084D8",
@@ -331,8 +707,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "19:16:00",
-          "train_no" : "6065A"
+          "time_at_station" : "20:48:30",
+          "train_no" : "6077"
         },
         {
           "color" : "#0084D8",
@@ -341,8 +717,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "19:42:30",
-          "train_no" : "6067B"
+          "time_at_station" : "21:08:30",
+          "train_no" : "6079"
         },
         {
           "color" : "#0084D8",
@@ -351,8 +727,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:03:00",
-          "train_no" : "6069A"
+          "time_at_station" : "21:55:30",
+          "train_no" : "6081"
         },
         {
           "color" : "#0084D8",
@@ -361,8 +737,18 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:31:30",
-          "train_no" : "6071B"
+          "time_at_station" : "22:07:30",
+          "train_no" : "6083"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "GANG SENTIONG",
+          "time_at_station" : "22:29:30",
+          "train_no" : "6085"
         },
         {
           "color" : "#0084D8",
@@ -371,214 +757,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:43:00",
-          "train_no" : "6073A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "21:35:00",
-          "train_no" : "6077A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "22:10:00",
-          "train_no" : "6079A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-KAMPUNGBANDAN VIA PSE",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "22:39:00",
-          "train_no" : "6081A"
-        }
-      ]
-    },
-    {
-      "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "04:38:30",
-          "train_no" : "5500A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "05:46:30",
-          "train_no" : "5504"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "06:57:00",
-          "train_no" : "5510A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "07:42:00",
-          "train_no" : "5514B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "09:01:00",
-          "train_no" : "5520A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "09:20:00",
-          "train_no" : "5522B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "09:35:00",
-          "train_no" : "5524A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "09:58:00",
-          "train_no" : "5526A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "11:22:00",
-          "train_no" : "5532A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "12:33:00",
-          "train_no" : "5538A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "14:37:00",
-          "train_no" : "5546A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "15:52:00",
-          "train_no" : "5552A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "18:34:00",
-          "train_no" : "5562A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "19:05:00",
-          "train_no" : "5564B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:00:00",
-          "train_no" : "5568B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "21:01:00",
-          "train_no" : "5576A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "21:26:00",
-          "train_no" : "5578B"
+          "time_at_station" : "22:38:30",
+          "train_no" : "6087"
         }
       ]
     },
@@ -593,8 +773,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "00:11:30",
-          "train_no" : "6085A"
+          "time_at_station" : "00:19:30",
+          "train_no" : "6093"
         },
         {
           "color" : "#0084D8",
@@ -603,287 +783,197 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "21:19:00",
-          "train_no" : "6075"
+          "time_at_station" : "21:43:30",
+          "train_no" : "6089"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "JAKK",
           "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-JAKARTAKOTA",
+          "route" : "CIKARANG-JAKARTAKOTA",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "23:12:30",
-          "train_no" : "6083"
+          "time_at_station" : "23:21:30",
+          "train_no" : "6091"
         }
       ]
     },
     {
-      "dest_station" : "BKS",
-      "dest_station_name" : "BEKASI",
+      "dest_station" : "CKR",
+      "dest_station_name" : "CIKARANG",
       "trains" : [
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-BEKASI",
+          "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "05:30:30",
-          "train_no" : "5502"
+          "time_at_station" : "04:40:00",
+          "train_no" : "5500"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "06:08:00",
-          "train_no" : "5506A"
+          "time_at_station" : "05:41:00",
+          "train_no" : "5504"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "06:26:00",
-          "train_no" : "5508A"
+          "time_at_station" : "05:49:00",
+          "train_no" : "5506"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "07:22:00",
-          "train_no" : "5512A"
+          "time_at_station" : "06:36:00",
+          "train_no" : "5510"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "08:03:00",
-          "train_no" : "5516A"
+          "time_at_station" : "07:34:00",
+          "train_no" : "5518"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "08:26:00",
-          "train_no" : "5518A"
+          "time_at_station" : "08:28:00",
+          "train_no" : "5524"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "10:23:00",
-          "train_no" : "5528A"
+          "time_at_station" : "10:34:00",
+          "train_no" : "5538"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "10:58:00",
-          "train_no" : "5530A"
+          "time_at_station" : "12:00:00",
+          "train_no" : "5544"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "11:38:00",
-          "train_no" : "5534A"
+          "time_at_station" : "13:54:00",
+          "train_no" : "5552"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "11:58:00",
-          "train_no" : "5536A"
+          "time_at_station" : "15:23:00",
+          "train_no" : "5560"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "13:00:00",
-          "train_no" : "5540A"
+          "time_at_station" : "15:39:00",
+          "train_no" : "5562"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "13:25:00",
-          "train_no" : "5542B"
+          "time_at_station" : "17:23:00",
+          "train_no" : "5570"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "13:58:00",
-          "train_no" : "5544A"
+          "time_at_station" : "18:24:00",
+          "train_no" : "5574"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "15:05:00",
-          "train_no" : "5548A"
+          "time_at_station" : "20:57:00",
+          "train_no" : "5588"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "15:31:00",
-          "train_no" : "5550A"
+          "time_at_station" : "21:17:00",
+          "train_no" : "5590"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "16:21:00",
-          "train_no" : "5554A"
+          "time_at_station" : "21:49:00",
+          "train_no" : "5592"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "GANG SENTIONG",
-          "time_at_station" : "16:54:00",
-          "train_no" : "5556A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "17:26:00",
-          "train_no" : "5558A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "18:02:00",
-          "train_no" : "5560A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "19:37:00",
-          "train_no" : "5566B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:21:00",
-          "train_no" : "5570A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:36:00",
-          "train_no" : "5572A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "20:51:00",
-          "train_no" : "5574A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "22:02:00",
-          "train_no" : "5580A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "22:31:00",
-          "train_no" : "5582A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "BKS",
-          "dest_station_name" : "BEKASI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-BEKASI",
-          "station_name" : "GANG SENTIONG",
-          "time_at_station" : "22:56:00",
-          "train_no" : "5584A"
+          "time_at_station" : "22:39:00",
+          "train_no" : "5596"
         }
       ]
     }
   ],
-  "timestamp" : 1794990191
+  "timestamp" : 1796389484
 }

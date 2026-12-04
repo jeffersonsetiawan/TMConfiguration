@@ -1,148 +1,168 @@
 {
   "data" : [
     {
-      "dest_station" : "DP",
-      "dest_station_name" : "DEPOK",
+      "dest_station" : "NMO",
+      "dest_station_name" : "NAMBO",
       "trains" : [
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:18:00",
-          "train_no" : "1174"
+          "time_at_station" : "05:57:00",
+          "train_no" : "1504"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:51:00",
-          "train_no" : "1184"
+          "time_at_station" : "06:42:00",
+          "train_no" : "1506"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:17:00",
-          "train_no" : "1192F"
+          "time_at_station" : "07:57:00",
+          "train_no" : "1508"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:30:00",
-          "train_no" : "1196F"
+          "time_at_station" : "09:05:30",
+          "train_no" : "1510"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:18:00",
-          "train_no" : "1208F"
+          "time_at_station" : "10:06:00",
+          "train_no" : "1512"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:55:00",
-          "train_no" : "1220F"
+          "time_at_station" : "11:09:00",
+          "train_no" : "1514"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:07:00",
-          "train_no" : "1224"
+          "time_at_station" : "12:17:00",
+          "train_no" : "1516"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:16:00",
-          "train_no" : "1228"
+          "time_at_station" : "13:24:00",
+          "train_no" : "1518"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:28:00",
-          "train_no" : "1232"
+          "time_at_station" : "14:24:00",
+          "train_no" : "1520"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:56:00",
-          "train_no" : "1240"
+          "time_at_station" : "15:33:00",
+          "train_no" : "1522"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:48:00",
-          "train_no" : "1402"
+          "time_at_station" : "16:30:00",
+          "train_no" : "1524"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:43:00",
-          "train_no" : "1450"
+          "time_at_station" : "17:29:00",
+          "train_no" : "1526"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "23:08:00",
-          "train_no" : "1456"
+          "time_at_station" : "18:34:00",
+          "train_no" : "1528"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "CAWANG",
-          "time_at_station" : "23:58:00",
-          "train_no" : "1466"
+          "time_at_station" : "19:29:00",
+          "train_no" : "1530"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:29:00",
+          "train_no" : "1532"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:44:00",
+          "train_no" : "1534"
         }
       ]
     },
@@ -157,7 +177,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "05:09:00",
+          "time_at_station" : "05:22:30",
           "train_no" : "1001"
         },
         {
@@ -167,7 +187,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "05:39:00",
+          "time_at_station" : "06:11:30",
           "train_no" : "1003"
         },
         {
@@ -177,7 +197,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:09:00",
+          "time_at_station" : "06:34:30",
           "train_no" : "1005"
         },
         {
@@ -187,7 +207,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:35:00",
+          "time_at_station" : "07:02:30",
           "train_no" : "1007"
         },
         {
@@ -197,7 +217,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:01:00",
+          "time_at_station" : "07:23:30",
           "train_no" : "1009"
         },
         {
@@ -207,7 +227,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:18:00",
+          "time_at_station" : "08:03:30",
           "train_no" : "1011"
         },
         {
@@ -217,8 +237,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:14:00",
-          "train_no" : "1013A"
+          "time_at_station" : "08:50:00",
+          "train_no" : "1013"
         },
         {
           "color" : "#E30A16",
@@ -227,7 +247,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:44:00",
+          "time_at_station" : "09:26:30",
           "train_no" : "1015"
         },
         {
@@ -237,7 +257,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:03:00",
+          "time_at_station" : "09:45:30",
           "train_no" : "1017"
         },
         {
@@ -247,7 +267,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:24:00",
+          "time_at_station" : "12:08:30",
           "train_no" : "1019"
         },
         {
@@ -257,8 +277,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:08:00",
-          "train_no" : "1021"
+          "time_at_station" : "13:42:30",
+          "train_no" : "1021F"
         },
         {
           "color" : "#E30A16",
@@ -267,7 +287,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:45:00",
+          "time_at_station" : "14:46:30",
           "train_no" : "1023"
         },
         {
@@ -277,7 +297,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:15:00",
+          "time_at_station" : "15:11:00",
           "train_no" : "1025"
         },
         {
@@ -287,17 +307,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:20:00",
-          "train_no" : "1027A"
+          "time_at_station" : "15:32:30",
+          "train_no" : "1027"
         },
         {
           "color" : "#E30A16",
           "dest_station" : "MRI",
           "dest_station_name" : "MANGGARAI",
           "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
+          "route" : "DEPOK-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:03:00",
+          "time_at_station" : "16:07:30",
           "train_no" : "1029"
         },
         {
@@ -307,7 +327,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:09:00",
+          "time_at_station" : "16:37:30",
           "train_no" : "1031"
         },
         {
@@ -317,7 +337,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:32:00",
+          "time_at_station" : "17:07:00",
           "train_no" : "1033"
         },
         {
@@ -325,9 +345,19 @@
           "dest_station" : "MRI",
           "dest_station_name" : "MANGGARAI",
           "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-MANGGARAI",
+          "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "16:18:30",
+          "time_at_station" : "17:44:30",
+          "train_no" : "1035"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:26:30",
           "train_no" : "1037"
         },
         {
@@ -337,7 +367,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "16:39:00",
+          "time_at_station" : "19:10:30",
           "train_no" : "1039"
         },
         {
@@ -347,7 +377,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:26:00",
+          "time_at_station" : "19:46:30",
+          "train_no" : "1041"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-MANGGARAI",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:25:30",
           "train_no" : "1043"
         },
         {
@@ -357,58 +397,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-MANGGARAI",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:46:00",
+          "time_at_station" : "21:21:30",
           "train_no" : "1045A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:10:00",
-          "train_no" : "1047"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:25:00",
-          "train_no" : "1049"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:45:00",
-          "train_no" : "1051"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:05:00",
-          "train_no" : "1053"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-MANGGARAI",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:33:00",
-          "train_no" : "1055"
         }
       ]
     },
@@ -423,1317 +413,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "00:03:00",
-          "train_no" : "1468"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "00:20:00",
-          "train_no" : "1470"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:15:30",
-          "train_no" : "1000"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:32:30",
-          "train_no" : "1002"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:48:00",
-          "train_no" : "1150F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:55:00",
-          "train_no" : "1152"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:59:30",
-          "train_no" : "1004"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:03:00",
-          "train_no" : "1154"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:10:00",
-          "train_no" : "1156A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:18:00",
-          "train_no" : "1158A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:31:30",
-          "train_no" : "1006"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:44:00",
-          "train_no" : "1164"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:53:00",
-          "train_no" : "1166"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:57:00",
-          "train_no" : "1168"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:01:30",
-          "train_no" : "1008"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:05:00",
-          "train_no" : "1170"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:10:00",
-          "train_no" : "1172"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:22:30",
-          "train_no" : "1010"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:26:00",
-          "train_no" : "1176"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:33:00",
-          "train_no" : "1178"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:38:00",
-          "train_no" : "1180"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:43:30",
-          "train_no" : "1012"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:48:00",
-          "train_no" : "1182"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "07:57:00",
-          "train_no" : "1186"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:04:00",
-          "train_no" : "1188"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:12:00",
-          "train_no" : "1190"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:22:00",
-          "train_no" : "1194"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:42:30",
-          "train_no" : "1014"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:48:00",
-          "train_no" : "1200"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:52:00",
-          "train_no" : "1202"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:03:30",
-          "train_no" : "1016"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:08:00",
-          "train_no" : "1206"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:23:00",
-          "train_no" : "1210"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:27:30",
-          "train_no" : "1018"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:30:00",
-          "train_no" : "1212"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:37:00",
-          "train_no" : "1214"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:42:00",
-          "train_no" : "1216"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:51:30",
-          "train_no" : "1020"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:00:00",
-          "train_no" : "1222"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:12:00",
-          "train_no" : "1226"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:24:00",
-          "train_no" : "1230"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:33:30",
-          "train_no" : "1022"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:49:00",
-          "train_no" : "1236"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:53:00",
-          "train_no" : "1238"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "11:02:00",
-          "train_no" : "1242"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "11:08:00",
-          "train_no" : "1244"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "11:17:00",
-          "train_no" : "1248A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "11:28:00",
-          "train_no" : "1250A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "11:33:00",
-          "train_no" : "1252A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "11:54:00",
-          "train_no" : "1260"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:01:00",
-          "train_no" : "1262"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:12:00",
-          "train_no" : "1266"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:16:30",
-          "train_no" : "1024"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:21:00",
-          "train_no" : "1268"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:36:30",
-          "train_no" : "1026"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:42:00",
-          "train_no" : "1272"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:52:00",
-          "train_no" : "1276"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "12:57:00",
-          "train_no" : "1278"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:07:00",
-          "train_no" : "1282"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:18:00",
-          "train_no" : "1286"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:26:00",
-          "train_no" : "1290"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:41:30",
-          "train_no" : "1028"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:52:00",
-          "train_no" : "1296"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:03:00",
-          "train_no" : "1300"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:08:00",
-          "train_no" : "1302"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:19:00",
-          "train_no" : "1306"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:23:30",
-          "train_no" : "1030"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:28:00",
-          "train_no" : "1308"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:34:00",
-          "train_no" : "1310"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:39:00",
-          "train_no" : "1312"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:47:00",
-          "train_no" : "1314"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:06:00",
-          "train_no" : "1322"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:09:30",
-          "train_no" : "1324"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1326"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:22:00",
-          "train_no" : "1328"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:26:00",
-          "train_no" : "1330"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:31:30",
-          "train_no" : "1032"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:36:00",
-          "train_no" : "1332"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:41:00",
-          "train_no" : "1334"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:52:00",
-          "train_no" : "1336A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:59:30",
-          "train_no" : "1034"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:04:00",
-          "train_no" : "1340"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:09:00",
-          "train_no" : "1342A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:14:00",
-          "train_no" : "1344A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:21:00",
-          "train_no" : "1346A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:29:00",
-          "train_no" : "1348"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:36:00",
-          "train_no" : "1350"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:40:30",
-          "train_no" : "1038"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:44:00",
-          "train_no" : "1352"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:48:00",
-          "train_no" : "1354"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:59:30",
-          "train_no" : "1040"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:04:00",
-          "train_no" : "1356"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:11:00",
-          "train_no" : "1358"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:21:00",
-          "train_no" : "1360"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:26:00",
-          "train_no" : "1362"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:30:00",
-          "train_no" : "1364"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:35:00",
-          "train_no" : "1366"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:42:00",
-          "train_no" : "1368"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:46:30",
-          "train_no" : "1044"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "17:51:00",
-          "train_no" : "1370"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:03:00",
-          "train_no" : "1374F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:06:30",
-          "train_no" : "1046"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:14:00",
-          "train_no" : "1376"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:19:00",
-          "train_no" : "1378"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:26:00",
-          "train_no" : "1380"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:30:30",
-          "train_no" : "1048"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:34:00",
-          "train_no" : "1382"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:43:00",
-          "train_no" : "1384"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:46:30",
-          "train_no" : "1050"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:50:00",
-          "train_no" : "1386"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:54:00",
-          "train_no" : "1388"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:02:00",
-          "train_no" : "1390"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:05:30",
-          "train_no" : "1052"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:09:00",
-          "train_no" : "1392"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:24:30",
-          "train_no" : "1054"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:30:00",
-          "train_no" : "1396"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:37:00",
-          "train_no" : "1398"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:53:00",
-          "train_no" : "1404"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "MANGGARAI-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:57:30",
-          "train_no" : "1056"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:01:00",
-          "train_no" : "1406"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:05:00",
-          "train_no" : "1408"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:15:00",
-          "train_no" : "1410A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:22:00",
-          "train_no" : "1412A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:26:00",
-          "train_no" : "1414A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:32:00",
-          "train_no" : "1416A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:48:00",
-          "train_no" : "1418"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:54:00",
-          "train_no" : "1420"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "21:03:00",
-          "train_no" : "1422"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "21:15:00",
-          "train_no" : "1426F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "21:21:00",
-          "train_no" : "1428"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "21:25:00",
-          "train_no" : "1430"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "21:32:00",
+          "time_at_station" : "00:09:00",
           "train_no" : "1432"
         },
         {
@@ -1743,17 +423,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:39:00",
-          "train_no" : "1434"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "CAWANG",
-          "time_at_station" : "21:49:00",
+          "time_at_station" : "00:28:00",
           "train_no" : "1436"
         },
         {
@@ -1763,8 +433,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:58:00",
-          "train_no" : "1438"
+          "time_at_station" : "05:06:00",
+          "train_no" : "1120"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:21:00",
+          "train_no" : "1000"
         },
         {
           "color" : "#E30A16",
@@ -1773,8 +453,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:13:00",
-          "train_no" : "1442"
+          "time_at_station" : "05:29:00",
+          "train_no" : "1122"
         },
         {
           "color" : "#E30A16",
@@ -1783,8 +463,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:30:00",
-          "train_no" : "1446"
+          "time_at_station" : "05:41:00",
+          "train_no" : "1126"
         },
         {
           "color" : "#E30A16",
@@ -1793,8 +473,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:38:00",
-          "train_no" : "1448"
+          "time_at_station" : "05:46:00",
+          "train_no" : "1128"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:51:00",
+          "train_no" : "1002"
         },
         {
           "color" : "#E30A16",
@@ -1803,8 +493,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:49:00",
-          "train_no" : "1452"
+          "time_at_station" : "06:02:00",
+          "train_no" : "1132"
         },
         {
           "color" : "#E30A16",
@@ -1813,8 +503,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "23:15:00",
-          "train_no" : "1458"
+          "time_at_station" : "06:07:00",
+          "train_no" : "1134"
         },
         {
           "color" : "#E30A16",
@@ -1823,8 +513,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "23:28:00",
-          "train_no" : "1460"
+          "time_at_station" : "06:13:00",
+          "train_no" : "1138"
         },
         {
           "color" : "#E30A16",
@@ -1833,8 +523,1524 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "CAWANG",
-          "time_at_station" : "23:43:00",
-          "train_no" : "1462"
+          "time_at_station" : "06:20:00",
+          "train_no" : "1140"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "06:29:00",
+          "train_no" : "1142"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "06:33:00",
+          "train_no" : "1004"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "06:38:00",
+          "train_no" : "1146"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "06:50:00",
+          "train_no" : "1150F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "06:57:00",
+          "train_no" : "1152"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:01:00",
+          "train_no" : "1006"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:06:00",
+          "train_no" : "1154"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:12:00",
+          "train_no" : "1156"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:19:00",
+          "train_no" : "1158"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:22:00",
+          "train_no" : "1008"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:26:00",
+          "train_no" : "1160"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:31:00",
+          "train_no" : "1162"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:39:00",
+          "train_no" : "1164"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:42:00",
+          "train_no" : "1010"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:53:00",
+          "train_no" : "1166"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:01:00",
+          "train_no" : "1170"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:11:00",
+          "train_no" : "1174"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:20:00",
+          "train_no" : "1176F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:29:00",
+          "train_no" : "1012"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:34:00",
+          "train_no" : "1180"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:38:00",
+          "train_no" : "1182"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:42:00",
+          "train_no" : "1184"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:46:00",
+          "train_no" : "1186"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:55:00",
+          "train_no" : "1188"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:11:00",
+          "train_no" : "1014"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:20:00",
+          "train_no" : "1192"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:29:00",
+          "train_no" : "1194"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:37:00",
+          "train_no" : "1198"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:45:00",
+          "train_no" : "1200"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:51:00",
+          "train_no" : "1202"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:54:00",
+          "train_no" : "1016"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:01:00",
+          "train_no" : "1204"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:08:30",
+          "train_no" : "1018"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:13:00",
+          "train_no" : "1206"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:22:00",
+          "train_no" : "1210"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:36:00",
+          "train_no" : "1216"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:44:00",
+          "train_no" : "1218"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:58:00",
+          "train_no" : "1222"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:02:00",
+          "train_no" : "1224"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:16:00",
+          "train_no" : "1226"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:23:00",
+          "train_no" : "1228"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:32:00",
+          "train_no" : "1230F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:43:00",
+          "train_no" : "1234"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:48:00",
+          "train_no" : "1236"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:53:00",
+          "train_no" : "1238"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:01:00",
+          "train_no" : "1240"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:06:00",
+          "train_no" : "1242"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:11:00",
+          "train_no" : "1244"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:26:00",
+          "train_no" : "1246"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:31:00",
+          "train_no" : "1248"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:41:00",
+          "train_no" : "1252"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:46:00",
+          "train_no" : "1020"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:51:00",
+          "train_no" : "1254"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:01:00",
+          "train_no" : "1256"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:07:00",
+          "train_no" : "1258"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:19:00",
+          "train_no" : "1260"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:31:00",
+          "train_no" : "1262"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:41:00",
+          "train_no" : "1264"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:51:00",
+          "train_no" : "1268"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "13:58:00",
+          "train_no" : "1270"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:06:00",
+          "train_no" : "1022F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:14:00",
+          "train_no" : "1274"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:29:00",
+          "train_no" : "1276"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:34:00",
+          "train_no" : "1278"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:40:00",
+          "train_no" : "1280"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:50:00",
+          "train_no" : "1282"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:55:00",
+          "train_no" : "1284"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:02:00",
+          "train_no" : "1286"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:07:00",
+          "train_no" : "1288"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:12:00",
+          "train_no" : "1024"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:17:00",
+          "train_no" : "1290"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:27:00",
+          "train_no" : "1292"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:37:00",
+          "train_no" : "1026"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:41:00",
+          "train_no" : "1294"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:48:00",
+          "train_no" : "1296"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:51:00",
+          "train_no" : "1028"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:56:00",
+          "train_no" : "1298"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:01:00",
+          "train_no" : "1300"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:07:00",
+          "train_no" : "1302"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:13:00",
+          "train_no" : "1304"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:23:00",
+          "train_no" : "1306"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:36:00",
+          "train_no" : "1030"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:41:00",
+          "train_no" : "1308"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:45:00",
+          "train_no" : "1310"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:53:00",
+          "train_no" : "1312"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:57:00",
+          "train_no" : "1314"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:01:00",
+          "train_no" : "1032"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:07:00",
+          "train_no" : "1316"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:14:00",
+          "train_no" : "1318"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:22:00",
+          "train_no" : "1320"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:34:00",
+          "train_no" : "1034"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:39:00",
+          "train_no" : "1322"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:44:00",
+          "train_no" : "1324"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:52:00",
+          "train_no" : "1326"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:55:00",
+          "train_no" : "1462A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:00:00",
+          "train_no" : "1328"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:04:00",
+          "train_no" : "1036"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:09:00",
+          "train_no" : "1330"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:14:00",
+          "train_no" : "1332"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:19:00",
+          "train_no" : "1334"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:29:00",
+          "train_no" : "1336"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:41:30",
+          "train_no" : "1338"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:45:30",
+          "train_no" : "1340"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:54:00",
+          "train_no" : "1038"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:58:00",
+          "train_no" : "1342"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:03:00",
+          "train_no" : "1344"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:12:00",
+          "train_no" : "1346"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:16:00",
+          "train_no" : "1046A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:20:00",
+          "train_no" : "1348"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:33:00",
+          "train_no" : "1040"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:37:00",
+          "train_no" : "1350F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:42:00",
+          "train_no" : "1354"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:49:00",
+          "train_no" : "1356"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "19:54:00",
+          "train_no" : "1358"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:02:00",
+          "train_no" : "1360"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:07:00",
+          "train_no" : "1362"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:13:00",
+          "train_no" : "1364"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:20:00",
+          "train_no" : "1042"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:34:00",
+          "train_no" : "1368"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:40:30",
+          "train_no" : "1370"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "MANGGARAI-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:45:00",
+          "train_no" : "1044"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:54:00",
+          "train_no" : "1372"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "20:59:00",
+          "train_no" : "1374"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:05:00",
+          "train_no" : "1376"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:11:00",
+          "train_no" : "1378"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:19:00",
+          "train_no" : "1380"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:25:00",
+          "train_no" : "1384"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:30:00",
+          "train_no" : "1386"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:35:00",
+          "train_no" : "1388"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "21:55:00",
+          "train_no" : "1394"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:07:00",
+          "train_no" : "1396"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:12:00",
+          "train_no" : "1398"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:26:00",
+          "train_no" : "1402"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:44:00",
+          "train_no" : "1406"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "23:02:00",
+          "train_no" : "1412"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "23:11:00",
+          "train_no" : "1416"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "23:26:00",
+          "train_no" : "1422"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "23:36:00",
+          "train_no" : "1424"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "CAWANG",
+          "time_at_station" : "23:50:00",
+          "train_no" : "1428"
+        }
+      ]
+    },
+    {
+      "dest_station" : "DP",
+      "dest_station_name" : "DEPOK",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:06:00",
+          "train_no" : "1172"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:25:00",
+          "train_no" : "1178"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "09:33:00",
+          "train_no" : "1196"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:18:00",
+          "train_no" : "1208F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:26:00",
+          "train_no" : "1212"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:31:30",
+          "train_no" : "1214"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:53:00",
+          "train_no" : "1220"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:37:00",
+          "train_no" : "1250"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:20:00",
+          "train_no" : "1400"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:34:00",
+          "train_no" : "1404"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "22:54:00",
+          "train_no" : "1410"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "CAWANG",
+          "time_at_station" : "23:56:00",
+          "train_no" : "1430"
         }
       ]
     },
@@ -1849,8 +2055,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "00:05:30",
-          "train_no" : "1469"
+          "time_at_station" : "00:10:30",
+          "train_no" : "1449"
         },
         {
           "color" : "#E30A16",
@@ -1859,118 +2065,118 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "04:34:00",
+          "time_at_station" : "04:35:30",
+          "train_no" : "1125"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "04:40:30",
+          "train_no" : "1127"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "04:50:30",
+          "train_no" : "1129"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "04:57:30",
+          "train_no" : "1131"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:02:30",
+          "train_no" : "1133"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:07:30",
+          "train_no" : "1137"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:12:30",
+          "train_no" : "1139"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:17:30",
+          "train_no" : "1143"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:27:30",
+          "train_no" : "1145"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:32:00",
+          "train_no" : "1147"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:37:30",
+          "train_no" : "1149F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "05:42:30",
           "train_no" : "1151"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "04:39:00",
-          "train_no" : "1153F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "04:49:00",
-          "train_no" : "1155"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "04:59:00",
-          "train_no" : "1157"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:04:00",
-          "train_no" : "1159"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:14:00",
-          "train_no" : "1161"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:19:00",
-          "train_no" : "1163F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:24:00",
-          "train_no" : "1165"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:29:00",
-          "train_no" : "1167"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:34:00",
-          "train_no" : "1169"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:44:00",
-          "train_no" : "1171"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:49:00",
-          "train_no" : "1173"
         },
         {
           "color" : "#E30A16",
@@ -1979,7 +2185,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "05:52:30",
+          "time_at_station" : "05:53:30",
           "train_no" : "1501"
         },
         {
@@ -1989,8 +2195,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "05:59:00",
-          "train_no" : "1175"
+          "time_at_station" : "05:58:30",
+          "train_no" : "1155"
         },
         {
           "color" : "#E30A16",
@@ -2000,17 +2206,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
           "time_at_station" : "06:05:00",
-          "train_no" : "1177"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:14:00",
-          "train_no" : "1179"
+          "train_no" : "1157"
         },
         {
           "color" : "#E30A16",
@@ -2019,8 +2215,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:19:00",
-          "train_no" : "1181"
+          "time_at_station" : "06:16:30",
+          "train_no" : "1159"
         },
         {
           "color" : "#E30A16",
@@ -2029,8 +2225,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:26:00",
-          "train_no" : "1183"
+          "time_at_station" : "06:21:30",
+          "train_no" : "1161"
         },
         {
           "color" : "#E30A16",
@@ -2039,8 +2235,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:31:00",
-          "train_no" : "1185"
+          "time_at_station" : "06:29:00",
+          "train_no" : "1163"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "06:38:30",
+          "train_no" : "1165"
         },
         {
           "color" : "#E30A16",
@@ -2049,8 +2255,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:40:00",
-          "train_no" : "1187"
+          "time_at_station" : "06:43:30",
+          "train_no" : "1167"
         },
         {
           "color" : "#E30A16",
@@ -2059,18 +2265,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:46:00",
-          "train_no" : "1189"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "06:50:00",
-          "train_no" : "1191"
+          "time_at_station" : "06:48:30",
+          "train_no" : "1169"
         },
         {
           "color" : "#E30A16",
@@ -2089,8 +2285,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:05:00",
-          "train_no" : "1193"
+          "time_at_station" : "06:58:30",
+          "train_no" : "1173"
         },
         {
           "color" : "#E30A16",
@@ -2099,8 +2295,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:09:00",
-          "train_no" : "1195F"
+          "time_at_station" : "07:08:30",
+          "train_no" : "1175F"
         },
         {
           "color" : "#E30A16",
@@ -2109,8 +2305,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:14:00",
-          "train_no" : "1197"
+          "time_at_station" : "07:13:30",
+          "train_no" : "1177"
         },
         {
           "color" : "#E30A16",
@@ -2119,8 +2315,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:23:00",
-          "train_no" : "1199F"
+          "time_at_station" : "07:18:30",
+          "train_no" : "1179"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "07:29:30",
+          "train_no" : "1181"
         },
         {
           "color" : "#E30A16",
@@ -2129,8 +2335,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:34:00",
-          "train_no" : "1203"
+          "time_at_station" : "07:36:30",
+          "train_no" : "1183"
         },
         {
           "color" : "#E30A16",
@@ -2139,8 +2345,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:40:00",
-          "train_no" : "1205"
+          "time_at_station" : "07:41:30",
+          "train_no" : "1185"
         },
         {
           "color" : "#E30A16",
@@ -2149,8 +2355,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:44:00",
-          "train_no" : "1207"
+          "time_at_station" : "07:47:30",
+          "train_no" : "1187"
         },
         {
           "color" : "#E30A16",
@@ -2159,8 +2365,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:51:00",
-          "train_no" : "1209"
+          "time_at_station" : "07:52:30",
+          "train_no" : "1189"
         },
         {
           "color" : "#E30A16",
@@ -2169,7 +2375,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "07:54:30",
+          "time_at_station" : "07:59:00",
           "train_no" : "1505"
         },
         {
@@ -2179,28 +2385,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:00:00",
-          "train_no" : "1211A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "08:05:00",
-          "train_no" : "1213A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
           "time_at_station" : "08:10:00",
-          "train_no" : "1215A"
+          "train_no" : "1191"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:15:00",
+          "train_no" : "1193"
         },
         {
           "color" : "#E30A16",
@@ -2210,7 +2406,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
           "time_at_station" : "08:20:00",
-          "train_no" : "1217A"
+          "train_no" : "1195"
         },
         {
           "color" : "#E30A16",
@@ -2220,7 +2416,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
           "time_at_station" : "08:25:00",
-          "train_no" : "1219"
+          "train_no" : "1197"
         },
         {
           "color" : "#E30A16",
@@ -2229,8 +2425,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:38:30",
-          "train_no" : "1225"
+          "time_at_station" : "08:32:30",
+          "train_no" : "1199"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:37:30",
+          "train_no" : "1201"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:42:30",
+          "train_no" : "1203"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "08:47:30",
+          "train_no" : "1205"
         },
         {
           "color" : "#E30A16",
@@ -2239,7 +2465,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:46:30",
+          "time_at_station" : "08:57:00",
           "train_no" : "1507"
         },
         {
@@ -2249,8 +2475,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:54:00",
-          "train_no" : "1227"
+          "time_at_station" : "09:01:00",
+          "train_no" : "1207F"
         },
         {
           "color" : "#E30A16",
@@ -2259,8 +2485,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:59:00",
-          "train_no" : "1229"
+          "time_at_station" : "09:07:30",
+          "train_no" : "1209"
         },
         {
           "color" : "#E30A16",
@@ -2269,8 +2495,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:09:00",
-          "train_no" : "1231"
+          "time_at_station" : "09:13:30",
+          "train_no" : "1211"
         },
         {
           "color" : "#E30A16",
@@ -2279,8 +2505,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:13:00",
-          "train_no" : "1233"
+          "time_at_station" : "09:21:30",
+          "train_no" : "1213"
         },
         {
           "color" : "#E30A16",
@@ -2289,8 +2515,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:17:00",
-          "train_no" : "1235"
+          "time_at_station" : "09:31:30",
+          "train_no" : "1215"
         },
         {
           "color" : "#E30A16",
@@ -2299,8 +2525,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:34:00",
-          "train_no" : "1239"
+          "time_at_station" : "09:36:30",
+          "train_no" : "1217"
         },
         {
           "color" : "#E30A16",
@@ -2309,8 +2535,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:39:00",
-          "train_no" : "1241"
+          "time_at_station" : "09:41:30",
+          "train_no" : "1219"
         },
         {
           "color" : "#E30A16",
@@ -2319,8 +2545,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:44:00",
-          "train_no" : "1243"
+          "time_at_station" : "09:49:00",
+          "train_no" : "1221"
         },
         {
           "color" : "#E30A16",
@@ -2329,28 +2555,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:48:00",
-          "train_no" : "1245"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "09:53:00",
-          "train_no" : "1247"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "10:03:00",
-          "train_no" : "1251"
+          "time_at_station" : "09:56:00",
+          "train_no" : "1223"
         },
         {
           "color" : "#E30A16",
@@ -2359,7 +2565,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:11:30",
+          "time_at_station" : "10:04:30",
           "train_no" : "1509"
         },
         {
@@ -2369,8 +2575,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:19:00",
-          "train_no" : "1253"
+          "time_at_station" : "10:09:30",
+          "train_no" : "1225"
         },
         {
           "color" : "#E30A16",
@@ -2379,8 +2585,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:24:00",
-          "train_no" : "1255"
+          "time_at_station" : "10:14:30",
+          "train_no" : "1227"
         },
         {
           "color" : "#E30A16",
@@ -2389,8 +2595,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:48:00",
-          "train_no" : "1263"
+          "time_at_station" : "10:20:30",
+          "train_no" : "1229F"
         },
         {
           "color" : "#E30A16",
@@ -2399,8 +2605,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:53:00",
-          "train_no" : "1265"
+          "time_at_station" : "10:31:30",
+          "train_no" : "1233"
         },
         {
           "color" : "#E30A16",
@@ -2409,8 +2615,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:06:00",
-          "train_no" : "1269"
+          "time_at_station" : "10:37:30",
+          "train_no" : "1235"
         },
         {
           "color" : "#E30A16",
@@ -2419,8 +2625,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:11:00",
-          "train_no" : "1271"
+          "time_at_station" : "10:43:00",
+          "train_no" : "1237"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "10:49:30",
+          "train_no" : "1239"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:01:30",
+          "train_no" : "1241"
         },
         {
           "color" : "#E30A16",
@@ -2429,7 +2655,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:15:30",
+          "time_at_station" : "11:06:30",
           "train_no" : "1511"
         },
         {
@@ -2439,8 +2665,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:27:00",
-          "train_no" : "1275"
+          "time_at_station" : "11:12:30",
+          "train_no" : "1243"
         },
         {
           "color" : "#E30A16",
@@ -2449,8 +2675,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:37:00",
-          "train_no" : "1279"
+          "time_at_station" : "11:21:00",
+          "train_no" : "1245"
         },
         {
           "color" : "#E30A16",
@@ -2459,8 +2685,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:41:00",
-          "train_no" : "1281"
+          "time_at_station" : "11:26:00",
+          "train_no" : "1247"
         },
         {
           "color" : "#E30A16",
@@ -2469,8 +2695,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:55:00",
-          "train_no" : "1285"
+          "time_at_station" : "11:31:30",
+          "train_no" : "1249"
         },
         {
           "color" : "#E30A16",
@@ -2479,8 +2705,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:06:00",
-          "train_no" : "1289"
+          "time_at_station" : "11:37:30",
+          "train_no" : "1251"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:47:30",
+          "train_no" : "1253"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "11:53:30",
+          "train_no" : "1255"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "12:02:30",
+          "train_no" : "1257"
         },
         {
           "color" : "#E30A16",
@@ -2489,7 +2745,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:17:30",
+          "time_at_station" : "12:13:00",
           "train_no" : "1513"
         },
         {
@@ -2499,8 +2755,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:29:00",
-          "train_no" : "1295"
+          "time_at_station" : "12:19:00",
+          "train_no" : "1259"
         },
         {
           "color" : "#E30A16",
@@ -2509,8 +2765,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:38:00",
-          "train_no" : "1299"
+          "time_at_station" : "12:25:00",
+          "train_no" : "1261"
         },
         {
           "color" : "#E30A16",
@@ -2519,8 +2775,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:49:00",
-          "train_no" : "1303"
+          "time_at_station" : "12:32:30",
+          "train_no" : "1263"
         },
         {
           "color" : "#E30A16",
@@ -2529,8 +2785,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:53:00",
-          "train_no" : "1305"
+          "time_at_station" : "12:44:30",
+          "train_no" : "1267"
         },
         {
           "color" : "#E30A16",
@@ -2539,8 +2795,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:04:00",
-          "train_no" : "1309"
+          "time_at_station" : "12:52:00",
+          "train_no" : "1269"
         },
         {
           "color" : "#E30A16",
@@ -2549,28 +2805,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:09:00",
-          "train_no" : "1311A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:12:30",
-          "train_no" : "1313"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "13:29:00",
-          "train_no" : "1315A"
+          "time_at_station" : "13:08:30",
+          "train_no" : "1273"
         },
         {
           "color" : "#E30A16",
@@ -2579,8 +2815,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:32:30",
-          "train_no" : "1515A"
+          "time_at_station" : "13:13:30",
+          "train_no" : "1515"
         },
         {
           "color" : "#E30A16",
@@ -2589,8 +2825,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:39:00",
-          "train_no" : "1317A"
+          "time_at_station" : "13:19:30",
+          "train_no" : "1275"
         },
         {
           "color" : "#E30A16",
@@ -2599,8 +2835,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:57:00",
-          "train_no" : "1325"
+          "time_at_station" : "13:27:30",
+          "train_no" : "1277"
         },
         {
           "color" : "#E30A16",
@@ -2609,8 +2845,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:12:00",
-          "train_no" : "1329"
+          "time_at_station" : "13:33:30",
+          "train_no" : "1279"
         },
         {
           "color" : "#E30A16",
@@ -2619,8 +2855,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:17:00",
-          "train_no" : "1331"
+          "time_at_station" : "13:38:30",
+          "train_no" : "1281"
         },
         {
           "color" : "#E30A16",
@@ -2629,18 +2865,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:22:00",
-          "train_no" : "1333"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "14:30:30",
-          "train_no" : "1335"
+          "time_at_station" : "13:49:30",
+          "train_no" : "1283"
         },
         {
           "color" : "#E30A16",
@@ -2649,8 +2875,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:37:00",
-          "train_no" : "1337"
+          "time_at_station" : "13:57:30",
+          "train_no" : "1285"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:02:30",
+          "train_no" : "1287"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:12:30",
+          "train_no" : "1289"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "14:22:30",
+          "train_no" : "1291"
         },
         {
           "color" : "#E30A16",
@@ -2659,7 +2915,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:41:30",
+          "time_at_station" : "14:27:30",
           "train_no" : "1517"
         },
         {
@@ -2669,8 +2925,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:47:00",
-          "train_no" : "1339"
+          "time_at_station" : "14:32:30",
+          "train_no" : "1293"
         },
         {
           "color" : "#E30A16",
@@ -2679,8 +2935,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:56:00",
-          "train_no" : "1343"
+          "time_at_station" : "14:37:30",
+          "train_no" : "1295"
         },
         {
           "color" : "#E30A16",
@@ -2689,28 +2945,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:00:00",
-          "train_no" : "1345"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:03:30",
-          "train_no" : "1347"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:14:30",
-          "train_no" : "1349"
+          "time_at_station" : "14:42:30",
+          "train_no" : "1297"
         },
         {
           "color" : "#E30A16",
@@ -2719,8 +2955,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:21:00",
-          "train_no" : "1351"
+          "time_at_station" : "14:52:00",
+          "train_no" : "1299"
         },
         {
           "color" : "#E30A16",
@@ -2729,18 +2965,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:25:30",
-          "train_no" : "1353"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:34:30",
-          "train_no" : "1355"
+          "time_at_station" : "14:57:30",
+          "train_no" : "1301"
         },
         {
           "color" : "#E30A16",
@@ -2749,8 +2975,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:42:00",
-          "train_no" : "1357"
+          "time_at_station" : "15:06:30",
+          "train_no" : "1303"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:17:30",
+          "train_no" : "1305"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:22:30",
+          "train_no" : "1307"
         },
         {
           "color" : "#E30A16",
@@ -2759,7 +3005,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:46:30",
+          "time_at_station" : "15:28:30",
           "train_no" : "1519"
         },
         {
@@ -2769,8 +3015,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:53:30",
-          "train_no" : "1359"
+          "time_at_station" : "15:37:30",
+          "train_no" : "1309"
         },
         {
           "color" : "#E30A16",
@@ -2779,68 +3025,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "15:59:00",
-          "train_no" : "1361"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:09:00",
-          "train_no" : "1363"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:14:00",
-          "train_no" : "1365"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:25:00",
-          "train_no" : "1367"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:29:00",
-          "train_no" : "1369"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:34:00",
-          "train_no" : "1371"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:43:00",
-          "train_no" : "1373"
+          "time_at_station" : "15:42:30",
+          "train_no" : "1311"
         },
         {
           "color" : "#E30A16",
@@ -2849,8 +3035,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "16:50:30",
-          "train_no" : "1377F"
+          "time_at_station" : "15:49:30",
+          "train_no" : "1313"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "15:57:30",
+          "train_no" : "1315"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:02:30",
+          "train_no" : "1317"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:16:30",
+          "train_no" : "1319"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "16:21:30",
+          "train_no" : "1321"
         },
         {
           "color" : "#E30A16",
@@ -2859,7 +3085,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "16:58:30",
+          "time_at_station" : "16:28:30",
           "train_no" : "1521"
         },
         {
@@ -2869,8 +3095,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1379"
+          "time_at_station" : "16:33:30",
+          "train_no" : "1323"
         },
         {
           "color" : "#E30A16",
@@ -2879,8 +3105,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:10:00",
-          "train_no" : "1381"
+          "time_at_station" : "16:40:30",
+          "train_no" : "1461A"
         },
         {
           "color" : "#E30A16",
@@ -2889,8 +3115,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:16:00",
-          "train_no" : "1383"
+          "time_at_station" : "16:46:30",
+          "train_no" : "1325"
         },
         {
           "color" : "#E30A16",
@@ -2899,8 +3125,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:21:00",
-          "train_no" : "1385"
+          "time_at_station" : "16:53:30",
+          "train_no" : "1327"
         },
         {
           "color" : "#E30A16",
@@ -2909,8 +3135,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:31:00",
-          "train_no" : "1387"
+          "time_at_station" : "16:58:00",
+          "train_no" : "1329"
         },
         {
           "color" : "#E30A16",
@@ -2919,8 +3145,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:36:00",
-          "train_no" : "1389"
+          "time_at_station" : "17:03:00",
+          "train_no" : "1331"
         },
         {
           "color" : "#E30A16",
@@ -2929,8 +3155,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:40:00",
-          "train_no" : "1391A"
+          "time_at_station" : "17:14:00",
+          "train_no" : "1333"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:19:30",
+          "train_no" : "1335"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "17:28:30",
+          "train_no" : "1337"
         },
         {
           "color" : "#E30A16",
@@ -2939,7 +3185,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:50:30",
+          "time_at_station" : "17:35:30",
           "train_no" : "1523"
         },
         {
@@ -2949,8 +3195,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "17:56:00",
-          "train_no" : "1393"
+          "time_at_station" : "17:39:30",
+          "train_no" : "1339"
         },
         {
           "color" : "#E30A16",
@@ -2959,8 +3205,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:05:00",
-          "train_no" : "1397A"
+          "time_at_station" : "17:50:30",
+          "train_no" : "1341"
         },
         {
           "color" : "#E30A16",
@@ -2969,8 +3215,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:15:00",
-          "train_no" : "1399"
+          "time_at_station" : "17:56:30",
+          "train_no" : "1343"
         },
         {
           "color" : "#E30A16",
@@ -2979,8 +3225,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:20:00",
-          "train_no" : "1401"
+          "time_at_station" : "18:02:30",
+          "train_no" : "1345"
         },
         {
           "color" : "#E30A16",
@@ -2989,8 +3235,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:37:00",
-          "train_no" : "1405"
+          "time_at_station" : "18:09:30",
+          "train_no" : "1347"
         },
         {
           "color" : "#E30A16",
@@ -2999,8 +3245,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:41:00",
-          "train_no" : "1407"
+          "time_at_station" : "18:14:30",
+          "train_no" : "1349"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "CAWANG",
+          "time_at_station" : "18:20:30",
+          "train_no" : "1351F"
         },
         {
           "color" : "#E30A16",
@@ -3009,8 +3265,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:50:00",
-          "train_no" : "1409"
+          "time_at_station" : "18:31:30",
+          "train_no" : "1353"
         },
         {
           "color" : "#E30A16",
@@ -3019,8 +3275,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:55:00",
-          "train_no" : "1411"
+          "time_at_station" : "18:37:30",
+          "train_no" : "1355"
         },
         {
           "color" : "#E30A16",
@@ -3029,7 +3285,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "18:59:30",
+          "time_at_station" : "18:44:30",
           "train_no" : "1525"
         },
         {
@@ -3039,8 +3295,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:10:00",
-          "train_no" : "1413"
+          "time_at_station" : "18:49:30",
+          "train_no" : "1357"
         },
         {
           "color" : "#E30A16",
@@ -3049,8 +3305,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:16:00",
-          "train_no" : "1415"
+          "time_at_station" : "18:53:30",
+          "train_no" : "1359"
         },
         {
           "color" : "#E30A16",
@@ -3059,8 +3315,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:26:00",
-          "train_no" : "1419"
+          "time_at_station" : "18:59:30",
+          "train_no" : "1361"
         },
         {
           "color" : "#E30A16",
@@ -3069,8 +3325,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:38:00",
-          "train_no" : "1421"
+          "time_at_station" : "19:05:30",
+          "train_no" : "1363"
         },
         {
           "color" : "#E30A16",
@@ -3079,8 +3335,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:46:00",
-          "train_no" : "1423"
+          "time_at_station" : "19:15:00",
+          "train_no" : "1365"
         },
         {
           "color" : "#E30A16",
@@ -3089,8 +3345,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "19:51:00",
-          "train_no" : "1425"
+          "time_at_station" : "19:20:00",
+          "train_no" : "1367"
         },
         {
           "color" : "#E30A16",
@@ -3099,8 +3355,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:03:00",
-          "train_no" : "1429F"
+          "time_at_station" : "19:31:30",
+          "train_no" : "1371"
         },
         {
           "color" : "#E30A16",
@@ -3109,7 +3365,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:11:30",
+          "time_at_station" : "19:36:30",
           "train_no" : "1527"
         },
         {
@@ -3119,8 +3375,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:17:00",
-          "train_no" : "1431"
+          "time_at_station" : "19:43:30",
+          "train_no" : "1373"
         },
         {
           "color" : "#E30A16",
@@ -3129,8 +3385,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:22:00",
-          "train_no" : "1433"
+          "time_at_station" : "19:55:30",
+          "train_no" : "1377"
         },
         {
           "color" : "#E30A16",
@@ -3139,8 +3395,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:28:00",
-          "train_no" : "1435"
+          "time_at_station" : "20:00:30",
+          "train_no" : "1379"
         },
         {
           "color" : "#E30A16",
@@ -3149,8 +3405,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:43:00",
-          "train_no" : "1437"
+          "time_at_station" : "20:10:30",
+          "train_no" : "1383"
         },
         {
           "color" : "#E30A16",
@@ -3159,8 +3415,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "20:51:00",
-          "train_no" : "1439"
+          "time_at_station" : "20:17:30",
+          "train_no" : "1385"
         },
         {
           "color" : "#E30A16",
@@ -3169,8 +3425,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:01:00",
-          "train_no" : "1443"
+          "time_at_station" : "20:30:30",
+          "train_no" : "1387"
         },
         {
           "color" : "#E30A16",
@@ -3179,7 +3435,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:22:30",
+          "time_at_station" : "20:35:30",
           "train_no" : "1529"
         },
         {
@@ -3189,8 +3445,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:28:00",
-          "train_no" : "1447"
+          "time_at_station" : "20:49:00",
+          "train_no" : "1393"
         },
         {
           "color" : "#E30A16",
@@ -3199,8 +3455,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:32:00",
-          "train_no" : "1449"
+          "time_at_station" : "21:02:30",
+          "train_no" : "1395"
         },
         {
           "color" : "#E30A16",
@@ -3209,8 +3465,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "21:39:00",
-          "train_no" : "1451"
+          "time_at_station" : "21:07:30",
+          "train_no" : "1397"
         },
         {
           "color" : "#E30A16",
@@ -3219,8 +3475,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:01:00",
-          "train_no" : "1455"
+          "time_at_station" : "21:12:30",
+          "train_no" : "1399"
         },
         {
           "color" : "#E30A16",
@@ -3229,8 +3485,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:09:00",
-          "train_no" : "1457A"
+          "time_at_station" : "21:17:30",
+          "train_no" : "1401"
         },
         {
           "color" : "#E30A16",
@@ -3239,18 +3495,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:18:00",
-          "train_no" : "1459A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "CAWANG",
-          "time_at_station" : "22:27:00",
-          "train_no" : "1461A"
+          "time_at_station" : "21:29:30",
+          "train_no" : "1403"
         },
         {
           "color" : "#E30A16",
@@ -3259,7 +3505,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:50:30",
+          "time_at_station" : "21:39:30",
           "train_no" : "1531"
         },
         {
@@ -3269,8 +3515,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "22:57:00",
-          "train_no" : "1465"
+          "time_at_station" : "21:49:30",
+          "train_no" : "1409"
         },
         {
           "color" : "#E30A16",
@@ -3279,157 +3525,91 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "23:14:30",
-          "train_no" : "1467"
-        }
-      ]
-    },
-    {
-      "dest_station" : "NMO",
-      "dest_station_name" : "NAMBO",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
-          "station_name" : "CAWANG",
-          "time_at_station" : "05:41:00",
-          "train_no" : "1504"
+          "time_at_station" : "21:57:30",
+          "train_no" : "1411"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "06:38:00",
-          "train_no" : "1506"
+          "time_at_station" : "22:07:30",
+          "train_no" : "1415"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "08:07:00",
-          "train_no" : "1508"
+          "time_at_station" : "22:21:30",
+          "train_no" : "1421"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "09:11:00",
-          "train_no" : "1510"
+          "time_at_station" : "22:32:00",
+          "train_no" : "1423"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "10:03:00",
-          "train_no" : "1512"
+          "time_at_station" : "22:45:30",
+          "train_no" : "1427"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "11:21:00",
-          "train_no" : "1514"
+          "time_at_station" : "22:51:30",
+          "train_no" : "1533"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "12:27:00",
-          "train_no" : "1516"
+          "time_at_station" : "23:01:30",
+          "train_no" : "1431"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "13:36:00",
-          "train_no" : "1518"
+          "time_at_station" : "23:10:30",
+          "train_no" : "1435"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "CAWANG",
-          "time_at_station" : "14:42:00",
-          "train_no" : "1520"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
-          "station_name" : "CAWANG",
-          "time_at_station" : "15:47:00",
-          "train_no" : "1522"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
-          "station_name" : "CAWANG",
-          "time_at_station" : "16:54:00",
-          "train_no" : "1524"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
-          "station_name" : "CAWANG",
-          "time_at_station" : "18:09:00",
-          "train_no" : "1526"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
-          "station_name" : "CAWANG",
-          "time_at_station" : "19:20:00",
-          "train_no" : "1528"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "NMO",
-          "dest_station_name" : "NAMBO",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-NAMBO",
-          "station_name" : "CAWANG",
-          "time_at_station" : "20:39:00",
-          "train_no" : "1530"
+          "time_at_station" : "23:38:30",
+          "train_no" : "1443"
         }
       ]
     }
   ],
-  "timestamp" : 1794990188
+  "timestamp" : 1796389479
 }

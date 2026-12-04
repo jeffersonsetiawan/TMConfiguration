@@ -11,8 +11,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "05:37:00",
-          "train_no" : "1612D"
+          "time_at_station" : "05:36:00",
+          "train_no" : "1606F"
         },
         {
           "color" : "#16812B",
@@ -21,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "06:38:00",
-          "train_no" : "1620D"
+          "time_at_station" : "06:39:00",
+          "train_no" : "1614"
         },
         {
           "color" : "#16812B",
@@ -31,8 +31,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "07:01:00",
-          "train_no" : "1624D"
+          "time_at_station" : "07:05:00",
+          "train_no" : "1618"
         },
         {
           "color" : "#16812B",
@@ -41,8 +41,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "08:01:00",
-          "train_no" : "1636D"
+          "time_at_station" : "08:05:00",
+          "train_no" : "1630"
         },
         {
           "color" : "#16812B",
@@ -51,8 +51,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "08:43:00",
-          "train_no" : "1644D"
+          "time_at_station" : "08:45:00",
+          "train_no" : "1638"
         },
         {
           "color" : "#16812B",
@@ -61,8 +61,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "09:23:00",
-          "train_no" : "1652D"
+          "time_at_station" : "09:26:00",
+          "train_no" : "1646"
         },
         {
           "color" : "#16812B",
@@ -71,8 +71,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "10:01:00",
-          "train_no" : "1660D"
+          "time_at_station" : "10:12:00",
+          "train_no" : "1654"
         },
         {
           "color" : "#16812B",
@@ -81,8 +81,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "10:44:00",
-          "train_no" : "1668D"
+          "time_at_station" : "10:52:00",
+          "train_no" : "1662"
         },
         {
           "color" : "#16812B",
@@ -91,8 +91,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "17:45:00",
-          "train_no" : "1746D"
+          "time_at_station" : "17:35:00",
+          "train_no" : "1730"
         },
         {
           "color" : "#16812B",
@@ -101,8 +101,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "18:24:00",
-          "train_no" : "1754D"
+          "time_at_station" : "18:15:00",
+          "train_no" : "1738"
         },
         {
           "color" : "#16812B",
@@ -111,8 +111,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "19:04:00",
-          "train_no" : "1762D"
+          "time_at_station" : "18:55:00",
+          "train_no" : "1746"
         },
         {
           "color" : "#16812B",
@@ -121,8 +121,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "20:24:00",
-          "train_no" : "1776D"
+          "time_at_station" : "20:22:00",
+          "train_no" : "1762"
         },
         {
           "color" : "#16812B",
@@ -131,8 +131,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
-          "time_at_station" : "20:44:00",
-          "train_no" : "1780D"
+          "time_at_station" : "20:42:00",
+          "train_no" : "1766"
         },
         {
           "color" : "#16812B",
@@ -142,7 +142,665 @@
           "route" : "TANAHABANG-TIGARAKSA",
           "station_name" : "DARU",
           "time_at_station" : "21:04:00",
-          "train_no" : "1784D"
+          "train_no" : "1770"
+        }
+      ]
+    },
+    {
+      "dest_station" : "SRP",
+      "dest_station_name" : "SERPONG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TIGARAKSA-SERPONG",
+          "station_name" : "DARU",
+          "time_at_station" : "21:28:00",
+          "train_no" : "1797"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-SERPONG",
+          "station_name" : "DARU",
+          "time_at_station" : "22:50:00",
+          "train_no" : "1807"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-SERPONG",
+          "station_name" : "DARU",
+          "time_at_station" : "23:03:00",
+          "train_no" : "1809"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "SRP",
+          "dest_station_name" : "SERPONG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-SERPONG",
+          "station_name" : "DARU",
+          "time_at_station" : "23:41:00",
+          "train_no" : "1813"
+        }
+      ]
+    },
+    {
+      "dest_station" : "PRP",
+      "dest_station_name" : "PARUNGPANJANG",
+      "trains" : [
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-PARUNGPANJANG",
+          "station_name" : "DARU",
+          "time_at_station" : "00:12:00",
+          "train_no" : "1815"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "PRP",
+          "dest_station_name" : "PARUNGPANJANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-PARUNGPANJANG",
+          "station_name" : "DARU",
+          "time_at_station" : "23:16:00",
+          "train_no" : "1811"
+        }
+      ]
+    },
+    {
+      "dest_station" : "RK",
+      "dest_station_name" : "RANGKASBITUNG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "00:04:00",
+          "train_no" : "1798"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "00:15:00",
+          "train_no" : "1800"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "00:35:00",
+          "train_no" : "1804"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "04:24:00",
+          "train_no" : "1600"
+        },
+        {
+          "color" : "#93ca3e",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "PARUNGPANJANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "04:47:00",
+          "train_no" : "1602"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "SERPONG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "05:26:00",
+          "train_no" : "1604"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "05:53:00",
+          "train_no" : "1608"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "06:15:00",
+          "train_no" : "1610"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "06:28:00",
+          "train_no" : "1612"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "06:55:00",
+          "train_no" : "1616"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "07:15:00",
+          "train_no" : "1620"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "07:35:00",
+          "train_no" : "1624"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "07:55:00",
+          "train_no" : "1628"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "08:15:00",
+          "train_no" : "1632"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "08:35:00",
+          "train_no" : "1636"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "08:56:00",
+          "train_no" : "1640"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "09:16:00",
+          "train_no" : "1644"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "09:40:00",
+          "train_no" : "1648"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "10:02:00",
+          "train_no" : "1652"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "10:22:00",
+          "train_no" : "1656"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "10:42:00",
+          "train_no" : "1660"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "11:02:00",
+          "train_no" : "1664"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "11:22:00",
+          "train_no" : "1668"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "11:42:00",
+          "train_no" : "1672"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "12:04:00",
+          "train_no" : "1676"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "12:24:00",
+          "train_no" : "1680"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "12:42:00",
+          "train_no" : "1682"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "13:08:00",
+          "train_no" : "1686"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "13:32:00",
+          "train_no" : "1690"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "13:57:00",
+          "train_no" : "1694"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "14:24:00",
+          "train_no" : "1698"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "14:48:00",
+          "train_no" : "1700"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "15:01:00",
+          "train_no" : "1702"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "15:24:00",
+          "train_no" : "1706"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "15:44:00",
+          "train_no" : "1710"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "16:05:00",
+          "train_no" : "1714"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "16:18:00",
+          "train_no" : "1716"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "16:41:00",
+          "train_no" : "1720"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "17:05:00",
+          "train_no" : "1724"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "17:25:00",
+          "train_no" : "1728"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "17:45:00",
+          "train_no" : "1732"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "18:05:00",
+          "train_no" : "1736"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "18:25:00",
+          "train_no" : "1740"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "18:46:00",
+          "train_no" : "1744"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "19:05:00",
+          "train_no" : "1748"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "19:25:00",
+          "train_no" : "1752"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "19:52:00",
+          "train_no" : "1756"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "20:12:00",
+          "train_no" : "1760"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "20:32:00",
+          "train_no" : "1764"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "20:54:00",
+          "train_no" : "1768"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "21:15:00",
+          "train_no" : "1772"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "21:28:00",
+          "train_no" : "1774"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "21:48:00",
+          "train_no" : "1778"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "22:15:00",
+          "train_no" : "1782"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "22:30:00",
+          "train_no" : "1784"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "22:46:00",
+          "train_no" : "1786"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "23:15:00",
+          "train_no" : "1792"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "DARU",
+          "time_at_station" : "23:29:00",
+          "train_no" : "1794"
         }
       ]
     },
@@ -158,7 +816,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
           "time_at_station" : "04:35:00",
-          "train_no" : "1621D"
+          "train_no" : "1615"
         },
         {
           "color" : "#16812B",
@@ -167,8 +825,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "04:53:00",
-          "train_no" : "1625D"
+          "time_at_station" : "04:54:00",
+          "train_no" : "1619"
         },
         {
           "color" : "#16812B",
@@ -177,8 +835,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "05:03:00",
-          "train_no" : "1627D"
+          "time_at_station" : "05:04:00",
+          "train_no" : "1621F"
         },
         {
           "color" : "#16812B",
@@ -187,8 +845,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "05:13:00",
-          "train_no" : "1629D"
+          "time_at_station" : "05:14:00",
+          "train_no" : "1623"
         },
         {
           "color" : "#16812B",
@@ -197,8 +855,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "05:33:00",
-          "train_no" : "1633D"
+          "time_at_station" : "05:34:00",
+          "train_no" : "1627"
         },
         {
           "color" : "#16812B",
@@ -207,8 +865,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "05:52:00",
-          "train_no" : "1637D"
+          "time_at_station" : "05:54:00",
+          "train_no" : "1631"
         },
         {
           "color" : "#16812B",
@@ -218,7 +876,7 @@
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
           "time_at_station" : "06:04:00",
-          "train_no" : "1639D"
+          "train_no" : "1633F"
         },
         {
           "color" : "#16812B",
@@ -227,8 +885,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "06:16:00",
-          "train_no" : "1641D"
+          "time_at_station" : "06:14:00",
+          "train_no" : "1635"
         },
         {
           "color" : "#16812B",
@@ -237,8 +895,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "06:35:00",
-          "train_no" : "1645D"
+          "time_at_station" : "06:34:00",
+          "train_no" : "1639"
         },
         {
           "color" : "#16812B",
@@ -248,7 +906,7 @@
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
           "time_at_station" : "06:54:00",
-          "train_no" : "1649D"
+          "train_no" : "1643"
         },
         {
           "color" : "#16812B",
@@ -257,8 +915,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "07:04:00",
-          "train_no" : "1651D"
+          "time_at_station" : "07:06:00",
+          "train_no" : "1645"
         },
         {
           "color" : "#16812B",
@@ -267,8 +925,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "07:15:00",
-          "train_no" : "1653D"
+          "time_at_station" : "07:20:00",
+          "train_no" : "1647"
         },
         {
           "color" : "#16812B",
@@ -277,8 +935,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "07:36:00",
-          "train_no" : "1657D"
+          "time_at_station" : "07:41:00",
+          "train_no" : "1651"
         },
         {
           "color" : "#16812B",
@@ -287,8 +945,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "07:46:00",
-          "train_no" : "1659D"
+          "time_at_station" : "07:51:00",
+          "train_no" : "1653"
         },
         {
           "color" : "#16812B",
@@ -297,8 +955,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "07:57:00",
-          "train_no" : "1661D"
+          "time_at_station" : "08:01:00",
+          "train_no" : "1655"
         },
         {
           "color" : "#16812B",
@@ -307,8 +965,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "08:17:00",
-          "train_no" : "1665D"
+          "time_at_station" : "08:21:00",
+          "train_no" : "1659"
         },
         {
           "color" : "#16812B",
@@ -317,8 +975,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "08:27:00",
-          "train_no" : "1667D"
+          "time_at_station" : "08:31:00",
+          "train_no" : "1661"
         },
         {
           "color" : "#16812B",
@@ -327,8 +985,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "08:37:00",
-          "train_no" : "1669D"
+          "time_at_station" : "08:41:00",
+          "train_no" : "1663"
         },
         {
           "color" : "#16812B",
@@ -337,8 +995,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "08:56:00",
-          "train_no" : "1673D"
+          "time_at_station" : "09:02:00",
+          "train_no" : "1667"
         },
         {
           "color" : "#16812B",
@@ -347,8 +1005,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "09:09:00",
-          "train_no" : "1675D"
+          "time_at_station" : "09:12:00",
+          "train_no" : "1669"
         },
         {
           "color" : "#16812B",
@@ -357,8 +1015,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "09:19:00",
-          "train_no" : "1677D"
+          "time_at_station" : "09:22:00",
+          "train_no" : "1671"
         },
         {
           "color" : "#16812B",
@@ -367,8 +1025,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "09:40:00",
-          "train_no" : "1681D"
+          "time_at_station" : "09:44:00",
+          "train_no" : "1675"
         },
         {
           "color" : "#16812B",
@@ -377,8 +1035,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "09:50:00",
-          "train_no" : "1683D"
+          "time_at_station" : "09:54:00",
+          "train_no" : "1677"
         },
         {
           "color" : "#16812B",
@@ -387,8 +1045,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "10:02:00",
-          "train_no" : "1685D"
+          "time_at_station" : "10:04:00",
+          "train_no" : "1679"
         },
         {
           "color" : "#16812B",
@@ -397,8 +1055,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "10:15:00",
-          "train_no" : "1689D"
+          "time_at_station" : "10:22:00",
+          "train_no" : "1681"
         },
         {
           "color" : "#16812B",
@@ -407,8 +1065,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "10:27:00",
-          "train_no" : "1691D"
+          "time_at_station" : "10:38:00",
+          "train_no" : "1683"
         },
         {
           "color" : "#16812B",
@@ -417,8 +1075,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "10:41:00",
-          "train_no" : "1693D"
+          "time_at_station" : "10:48:00",
+          "train_no" : "1685"
         },
         {
           "color" : "#16812B",
@@ -427,8 +1085,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "11:02:00",
-          "train_no" : "1701D"
+          "time_at_station" : "11:12:00",
+          "train_no" : "1689"
         },
         {
           "color" : "#16812B",
@@ -437,8 +1095,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "11:16:00",
-          "train_no" : "1699D"
+          "time_at_station" : "11:22:00",
+          "train_no" : "1691"
         },
         {
           "color" : "#16812B",
@@ -446,1030 +1104,372 @@
           "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "11:36:00",
-          "train_no" : "1703D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "12:03:00",
-          "train_no" : "1707D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "12:16:00",
-          "train_no" : "1711D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "12:37:00",
-          "train_no" : "1715D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "13:06:00",
-          "train_no" : "1719D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "13:26:00",
-          "train_no" : "1723D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "13:47:00",
-          "train_no" : "1725D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "14:06:00",
-          "train_no" : "1729D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "14:32:00",
-          "train_no" : "1733D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "14:46:00",
-          "train_no" : "1737D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "15:07:00",
-          "train_no" : "1741D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "15:26:00",
-          "train_no" : "1745D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "15:44:00",
-          "train_no" : "1749D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "16:05:00",
-          "train_no" : "1753D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "16:25:00",
-          "train_no" : "1757D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "16:44:00",
-          "train_no" : "1761D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1765D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "17:29:00",
-          "train_no" : "1769D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "17:41:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "18:04:00",
-          "train_no" : "1775D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "18:14:00",
-          "train_no" : "1777D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "18:24:00",
-          "train_no" : "1779D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "18:44:00",
-          "train_no" : "1783D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "18:54:00",
-          "train_no" : "1785D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "19:05:00",
-          "train_no" : "1787D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "19:25:00",
-          "train_no" : "1791D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "19:46:00",
-          "train_no" : "1793D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "19:56:00",
-          "train_no" : "1795D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "20:17:00",
-          "train_no" : "1799D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "20:39:00",
-          "train_no" : "1801D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "20:50:00",
-          "train_no" : "1803D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "21:02:00",
-          "train_no" : "1805D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "21:24:00",
-          "train_no" : "1809D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "21:47:00",
-          "train_no" : "1813D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "21:57:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "DARU",
-          "time_at_station" : "22:40:00",
-          "train_no" : "1819D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "SRP",
-      "dest_station_name" : "SERPONG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-SERPONG",
-          "station_name" : "DARU",
-          "time_at_station" : "21:13:00",
-          "train_no" : "1807D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
-          "station_name" : "DARU",
-          "time_at_station" : "22:12:00",
-          "train_no" : "1817D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
-          "station_name" : "DARU",
-          "time_at_station" : "22:57:00",
-          "train_no" : "1821D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "SRP",
-          "dest_station_name" : "SERPONG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-SERPONG",
-          "station_name" : "DARU",
-          "time_at_station" : "23:32:00",
-          "train_no" : "1825D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "RK",
-      "dest_station_name" : "RANGKASBITUNG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "00:05:00",
-          "train_no" : "1814D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "00:23:00",
-          "train_no" : "1816D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "04:26:00",
-          "train_no" : "1602D"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "PARUNGPANJANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "04:47:00",
-          "train_no" : "1606A"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "SERPONG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "05:27:00",
-          "train_no" : "1610D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "05:54:00",
-          "train_no" : "1614D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "06:15:00",
-          "train_no" : "1616D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "06:28:00",
-          "train_no" : "1618D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "06:52:00",
-          "train_no" : "1622D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "07:11:00",
-          "train_no" : "1626D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "07:31:00",
-          "train_no" : "1630D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "07:52:00",
-          "train_no" : "1634D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "08:13:00",
-          "train_no" : "1638D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "08:32:00",
-          "train_no" : "1642D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "08:54:00",
-          "train_no" : "1646D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "09:14:00",
-          "train_no" : "1650D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "09:35:00",
-          "train_no" : "1654D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "09:52:00",
-          "train_no" : "1658D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "10:15:00",
-          "train_no" : "1662D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "10:35:00",
-          "train_no" : "1666D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "10:55:00",
-          "train_no" : "1670D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "11:16:00",
-          "train_no" : "1674D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "DARU",
           "time_at_station" : "11:37:00",
-          "train_no" : "1678D"
+          "train_no" : "1693"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "11:56:00",
-          "train_no" : "1682D"
+          "time_at_station" : "11:54:00",
+          "train_no" : "1695"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "12:21:00",
-          "train_no" : "1686D"
+          "time_at_station" : "12:24:00",
+          "train_no" : "1699"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "12:35:00",
-          "train_no" : "1690D"
+          "time_at_station" : "12:50:00",
+          "train_no" : "1703"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "12:58:00",
-          "train_no" : "1694D"
+          "time_at_station" : "13:14:00",
+          "train_no" : "1707"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "13:22:00",
-          "train_no" : "1702D"
+          "time_at_station" : "13:34:00",
+          "train_no" : "1713"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "13:53:00",
-          "train_no" : "1704D"
+          "time_at_station" : "13:50:00",
+          "train_no" : "1715"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "14:19:00",
-          "train_no" : "1708D"
+          "time_at_station" : "14:07:00",
+          "train_no" : "1717"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "14:36:00",
-          "train_no" : "1712D"
+          "time_at_station" : "14:30:00",
+          "train_no" : "1721"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "14:57:00",
-          "train_no" : "1716D"
+          "time_at_station" : "14:43:00",
+          "train_no" : "1723"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1718D"
+          "time_at_station" : "15:03:00",
+          "train_no" : "1727"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "15:35:00",
-          "train_no" : "1722D"
+          "time_at_station" : "15:32:00",
+          "train_no" : "1733"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "15:48:00",
-          "train_no" : "1724D"
+          "time_at_station" : "15:52:00",
+          "train_no" : "1737"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "16:12:00",
-          "train_no" : "1728D"
+          "time_at_station" : "16:14:00",
+          "train_no" : "1741"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "16:37:00",
-          "train_no" : "1732D"
+          "time_at_station" : "16:34:00",
+          "train_no" : "1745"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "16:50:00",
-          "train_no" : "1736D"
+          "time_at_station" : "16:54:00",
+          "train_no" : "1749"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "17:15:00",
-          "train_no" : "1740D"
+          "time_at_station" : "17:14:00",
+          "train_no" : "1753"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "17:35:00",
-          "train_no" : "1744D"
+          "time_at_station" : "17:32:00",
+          "train_no" : "1755"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "17:55:00",
-          "train_no" : "1748D"
+          "time_at_station" : "17:52:00",
+          "train_no" : "1759"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "18:14:00",
-          "train_no" : "1752D"
+          "time_at_station" : "18:02:00",
+          "train_no" : "1761"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "18:34:00",
-          "train_no" : "1756D"
+          "time_at_station" : "18:12:00",
+          "train_no" : "1763"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "18:54:00",
-          "train_no" : "1760D"
+          "time_at_station" : "18:32:00",
+          "train_no" : "1767"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "19:15:00",
-          "train_no" : "1764D"
+          "time_at_station" : "18:42:00",
+          "train_no" : "1769"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "19:34:00",
-          "train_no" : "1768D"
+          "time_at_station" : "18:52:00",
+          "train_no" : "1771"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "19:57:00",
-          "train_no" : "1770D"
+          "time_at_station" : "19:12:00",
+          "train_no" : "1775"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
+          "station_name" : "DARU",
+          "time_at_station" : "19:22:00",
+          "train_no" : "1777"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "DARU",
+          "time_at_station" : "19:32:00",
+          "train_no" : "1779"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "DARU",
+          "time_at_station" : "19:53:00",
+          "train_no" : "1783"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
           "time_at_station" : "20:14:00",
-          "train_no" : "1774D"
+          "train_no" : "1787"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "20:35:00",
-          "train_no" : "1778D"
+          "time_at_station" : "20:34:00",
+          "train_no" : "1789"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "20:54:00",
-          "train_no" : "1782D"
+          "time_at_station" : "20:52:00",
+          "train_no" : "1791"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "21:16:00",
-          "train_no" : "1786D"
+          "time_at_station" : "21:02:00",
+          "train_no" : "1793"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "21:29:00",
-          "train_no" : "1790D"
+          "time_at_station" : "21:18:00",
+          "train_no" : "1795"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "21:56:00",
-          "train_no" : "1792D"
+          "time_at_station" : "21:38:00",
+          "train_no" : "1799"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "TIGARAKSA-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "22:17:00",
-          "train_no" : "1794D"
+          "time_at_station" : "21:48:00",
+          "train_no" : "1801"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "22:44:00",
-          "train_no" : "1798D"
+          "time_at_station" : "22:02:00",
+          "train_no" : "1803"
         },
         {
           "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
           "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
+          "route" : "RANGKASBITUNG-TANAHABANG",
           "station_name" : "DARU",
-          "time_at_station" : "23:02:00",
-          "train_no" : "1802D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "23:13:00",
-          "train_no" : "1804D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "DARU",
-          "time_at_station" : "23:42:00",
-          "train_no" : "1810D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "PRP",
-      "dest_station_name" : "PARUNGPANJANG",
-      "trains" : [
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-PARUNGPANJANG",
-          "station_name" : "DARU",
-          "time_at_station" : "00:09:00",
-          "train_no" : "1831"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TIGARAKSA-PARUNGPANJANG",
-          "station_name" : "DARU",
-          "time_at_station" : "21:35:00",
-          "train_no" : "1811A"
-        },
-        {
-          "color" : "#93ca3e",
-          "dest_station" : "PRP",
-          "dest_station_name" : "PARUNGPANJANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-PARUNGPANJANG",
-          "station_name" : "DARU",
-          "time_at_station" : "23:12:00",
-          "train_no" : "1823"
+          "time_at_station" : "22:37:00",
+          "train_no" : "1805"
         }
       ]
     }
   ],
-  "timestamp" : 1794990188
+  "timestamp" : 1796389479
 }

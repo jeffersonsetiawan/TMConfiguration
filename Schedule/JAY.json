@@ -1,152 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "DP",
-      "dest_station_name" : "DEPOK",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:53:00",
-          "train_no" : "1174"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:28:00",
-          "train_no" : "1184"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:52:00",
-          "train_no" : "1192F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:07:00",
-          "train_no" : "1196F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:55:00",
-          "train_no" : "1208F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:31:00",
-          "train_no" : "1220F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:44:00",
-          "train_no" : "1224"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:52:00",
-          "train_no" : "1228"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:05:00",
-          "train_no" : "1232"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:32:00",
-          "train_no" : "1240"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:24:00",
-          "train_no" : "1402"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:20:00",
-          "train_no" : "1450"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:45:00",
-          "train_no" : "1456"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:34:00",
-          "train_no" : "1466"
-        }
-      ]
-    },
-    {
       "dest_station" : "BOO",
       "dest_station_name" : "BOGOR",
       "trains" : [
@@ -157,7 +11,107 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:25:00",
+          "time_at_station" : "04:41:00",
+          "train_no" : "1120"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:04:00",
+          "train_no" : "1122"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:15:00",
+          "train_no" : "1126"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:21:00",
+          "train_no" : "1128"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:37:00",
+          "train_no" : "1132"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:42:00",
+          "train_no" : "1134"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:47:00",
+          "train_no" : "1138"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:57:00",
+          "train_no" : "1140"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "06:05:00",
+          "train_no" : "1142"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "06:13:00",
+          "train_no" : "1146"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "06:23:00",
           "train_no" : "1150F"
         },
         {
@@ -167,7 +121,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:32:00",
+          "time_at_station" : "06:33:00",
           "train_no" : "1152"
         },
         {
@@ -177,7 +131,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:40:00",
+          "time_at_station" : "06:39:00",
           "train_no" : "1154"
         },
         {
@@ -187,8 +141,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:44:00",
-          "train_no" : "1156A"
+          "time_at_station" : "06:48:00",
+          "train_no" : "1156"
         },
         {
           "color" : "#E30A16",
@@ -197,8 +151,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:55:00",
-          "train_no" : "1158A"
+          "time_at_station" : "06:53:00",
+          "train_no" : "1158"
         },
         {
           "color" : "#E30A16",
@@ -207,7 +161,27 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:20:00",
+          "time_at_station" : "07:01:00",
+          "train_no" : "1160"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "07:05:00",
+          "train_no" : "1162"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "07:14:00",
           "train_no" : "1164"
         },
         {
@@ -217,7 +191,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:29:00",
+          "time_at_station" : "07:22:00",
           "train_no" : "1166"
         },
         {
@@ -227,17 +201,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1168"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:37:00",
+          "time_at_station" : "07:36:00",
           "train_no" : "1170"
         },
         {
@@ -247,8 +211,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:45:00",
-          "train_no" : "1172"
+          "time_at_station" : "07:47:00",
+          "train_no" : "1174"
         },
         {
           "color" : "#E30A16",
@@ -257,8 +221,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:57:00",
-          "train_no" : "1176"
+          "time_at_station" : "07:53:00",
+          "train_no" : "1176F"
         },
         {
           "color" : "#E30A16",
@@ -267,17 +231,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:07:00",
-          "train_no" : "1178"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:13:00",
+          "time_at_station" : "08:09:00",
           "train_no" : "1180"
         },
         {
@@ -287,7 +241,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:24:00",
+          "time_at_station" : "08:13:00",
           "train_no" : "1182"
         },
         {
@@ -297,7 +251,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:32:00",
+          "time_at_station" : "08:17:00",
+          "train_no" : "1184"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "08:21:00",
           "train_no" : "1186"
         },
         {
@@ -307,7 +271,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:39:00",
+          "time_at_station" : "08:30:00",
           "train_no" : "1188"
         },
         {
@@ -317,8 +281,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:48:00",
-          "train_no" : "1190"
+          "time_at_station" : "08:54:00",
+          "train_no" : "1192"
         },
         {
           "color" : "#E30A16",
@@ -327,7 +291,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:58:00",
+          "time_at_station" : "09:04:00",
           "train_no" : "1194"
         },
         {
@@ -337,7 +301,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:22:00",
+          "time_at_station" : "09:12:00",
+          "train_no" : "1198"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "09:21:00",
           "train_no" : "1200"
         },
         {
@@ -347,7 +321,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:26:00",
+          "time_at_station" : "09:27:00",
           "train_no" : "1202"
         },
         {
@@ -357,7 +331,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:43:00",
+          "time_at_station" : "09:33:00",
+          "train_no" : "1204"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "09:45:00",
           "train_no" : "1206"
         },
         {
@@ -367,7 +351,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:59:00",
+          "time_at_station" : "09:57:00",
           "train_no" : "1210"
         },
         {
@@ -377,27 +361,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:03:00",
-          "train_no" : "1212"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:09:00",
-          "train_no" : "1214"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:18:00",
+          "time_at_station" : "10:13:00",
           "train_no" : "1216"
         },
         {
@@ -407,7 +371,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:36:00",
+          "time_at_station" : "10:21:00",
+          "train_no" : "1218"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "10:33:00",
           "train_no" : "1222"
         },
         {
@@ -417,7 +391,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:48:00",
+          "time_at_station" : "10:37:00",
+          "train_no" : "1224"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "10:51:00",
           "train_no" : "1226"
         },
         {
@@ -427,8 +411,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:00:00",
-          "train_no" : "1230"
+          "time_at_station" : "11:00:00",
+          "train_no" : "1228"
         },
         {
           "color" : "#E30A16",
@@ -437,7 +421,27 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:24:00",
+          "time_at_station" : "11:07:00",
+          "train_no" : "1230F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:18:00",
+          "train_no" : "1234"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:23:00",
           "train_no" : "1236"
         },
         {
@@ -447,7 +451,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:28:00",
+          "time_at_station" : "11:28:00",
           "train_no" : "1238"
         },
         {
@@ -457,7 +461,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:37:00",
+          "time_at_station" : "11:36:00",
+          "train_no" : "1240"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:41:00",
           "train_no" : "1242"
         },
         {
@@ -467,7 +481,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:43:00",
+          "time_at_station" : "11:46:00",
           "train_no" : "1244"
         },
         {
@@ -477,8 +491,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:53:00",
-          "train_no" : "1248A"
+          "time_at_station" : "12:01:00",
+          "train_no" : "1246"
         },
         {
           "color" : "#E30A16",
@@ -487,8 +501,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:04:00",
-          "train_no" : "1250A"
+          "time_at_station" : "12:07:00",
+          "train_no" : "1248"
         },
         {
           "color" : "#E30A16",
@@ -497,58 +511,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:09:00",
-          "train_no" : "1252A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:30:00",
-          "train_no" : "1260"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:37:00",
-          "train_no" : "1262"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:48:00",
-          "train_no" : "1266"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:57:00",
-          "train_no" : "1268"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:18:00",
-          "train_no" : "1272"
+          "time_at_station" : "12:17:00",
+          "train_no" : "1252"
         },
         {
           "color" : "#E30A16",
@@ -558,7 +522,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "12:27:00",
-          "train_no" : "1276"
+          "train_no" : "1254"
         },
         {
           "color" : "#E30A16",
@@ -567,8 +531,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:32:00",
-          "train_no" : "1278"
+          "time_at_station" : "12:36:00",
+          "train_no" : "1256"
         },
         {
           "color" : "#E30A16",
@@ -578,7 +542,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "12:42:00",
-          "train_no" : "1282"
+          "train_no" : "1258"
         },
         {
           "color" : "#E30A16",
@@ -588,6 +552,116 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "12:54:00",
+          "train_no" : "1260"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "13:06:00",
+          "train_no" : "1262"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "13:16:00",
+          "train_no" : "1264"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "13:26:00",
+          "train_no" : "1268"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "13:34:00",
+          "train_no" : "1270"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "13:49:00",
+          "train_no" : "1274"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:04:00",
+          "train_no" : "1276"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:09:00",
+          "train_no" : "1278"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:15:00",
+          "train_no" : "1280"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:26:00",
+          "train_no" : "1282"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:31:00",
+          "train_no" : "1284"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:37:00",
           "train_no" : "1286"
         },
         {
@@ -597,7 +671,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:03:00",
+          "time_at_station" : "14:42:00",
+          "train_no" : "1288"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:52:00",
           "train_no" : "1290"
         },
         {
@@ -607,7 +691,27 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:28:00",
+          "time_at_station" : "15:02:00",
+          "train_no" : "1292"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "15:16:00",
+          "train_no" : "1294"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "15:23:00",
           "train_no" : "1296"
         },
         {
@@ -617,7 +721,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:39:00",
+          "time_at_station" : "15:31:00",
+          "train_no" : "1298"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "15:36:00",
           "train_no" : "1300"
         },
         {
@@ -627,7 +741,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:44:00",
+          "time_at_station" : "15:42:00",
           "train_no" : "1302"
         },
         {
@@ -637,7 +751,17 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:54:00",
+          "time_at_station" : "15:48:00",
+          "train_no" : "1304"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "15:58:00",
           "train_no" : "1306"
         },
         {
@@ -647,7 +771,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:02:00",
+          "time_at_station" : "16:16:00",
           "train_no" : "1308"
         },
         {
@@ -657,7 +781,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:07:00",
+          "time_at_station" : "16:20:00",
           "train_no" : "1310"
         },
         {
@@ -667,7 +791,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:13:00",
+          "time_at_station" : "16:28:00",
           "train_no" : "1312"
         },
         {
@@ -677,7 +801,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:23:00",
+          "time_at_station" : "16:32:00",
           "train_no" : "1314"
         },
         {
@@ -687,158 +811,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:41:00",
-          "train_no" : "1322"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:51:00",
-          "train_no" : "1326"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:57:00",
-          "train_no" : "1328"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:03:00",
-          "train_no" : "1330"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:12:00",
-          "train_no" : "1332"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:17:00",
-          "train_no" : "1334"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:29:00",
-          "train_no" : "1336A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:40:00",
-          "train_no" : "1340"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:45:00",
-          "train_no" : "1342A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:49:00",
-          "train_no" : "1344A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:56:00",
-          "train_no" : "1346A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:05:00",
-          "train_no" : "1348"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:12:00",
-          "train_no" : "1350"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:20:00",
-          "train_no" : "1352"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:24:00",
-          "train_no" : "1354"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:39:00",
-          "train_no" : "1356"
+          "time_at_station" : "16:41:00",
+          "train_no" : "1316"
         },
         {
           "color" : "#E30A16",
@@ -848,7 +822,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "16:47:00",
-          "train_no" : "1358"
+          "train_no" : "1318"
         },
         {
           "color" : "#E30A16",
@@ -857,8 +831,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:55:00",
-          "train_no" : "1360"
+          "time_at_station" : "16:57:00",
+          "train_no" : "1320"
         },
         {
           "color" : "#E30A16",
@@ -867,8 +841,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:00:00",
-          "train_no" : "1362"
+          "time_at_station" : "17:14:00",
+          "train_no" : "1322"
         },
         {
           "color" : "#E30A16",
@@ -877,28 +851,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1364"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:10:00",
-          "train_no" : "1366"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:17:00",
-          "train_no" : "1368"
+          "time_at_station" : "17:19:00",
+          "train_no" : "1324"
         },
         {
           "color" : "#E30A16",
@@ -908,7 +862,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "17:27:00",
-          "train_no" : "1370"
+          "train_no" : "1326"
         },
         {
           "color" : "#E30A16",
@@ -917,8 +871,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:37:00",
-          "train_no" : "1374F"
+          "time_at_station" : "17:32:00",
+          "train_no" : "1462A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:36:00",
+          "train_no" : "1328"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:44:00",
+          "train_no" : "1330"
         },
         {
           "color" : "#E30A16",
@@ -928,7 +902,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "17:49:00",
-          "train_no" : "1376"
+          "train_no" : "1332"
         },
         {
           "color" : "#E30A16",
@@ -937,8 +911,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:53:00",
-          "train_no" : "1378"
+          "time_at_station" : "17:54:00",
+          "train_no" : "1334"
         },
         {
           "color" : "#E30A16",
@@ -947,8 +921,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:01:00",
-          "train_no" : "1380"
+          "time_at_station" : "18:04:00",
+          "train_no" : "1336"
         },
         {
           "color" : "#E30A16",
@@ -957,8 +931,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:10:00",
-          "train_no" : "1382"
+          "time_at_station" : "18:18:00",
+          "train_no" : "1338"
         },
         {
           "color" : "#E30A16",
@@ -967,8 +941,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:19:00",
-          "train_no" : "1384"
+          "time_at_station" : "18:22:00",
+          "train_no" : "1340"
         },
         {
           "color" : "#E30A16",
@@ -977,18 +951,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:26:00",
-          "train_no" : "1386"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:31:00",
-          "train_no" : "1388"
+          "time_at_station" : "18:33:00",
+          "train_no" : "1342"
         },
         {
           "color" : "#E30A16",
@@ -998,7 +962,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "18:37:00",
-          "train_no" : "1390"
+          "train_no" : "1344"
         },
         {
           "color" : "#E30A16",
@@ -1007,8 +971,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:45:00",
-          "train_no" : "1392"
+          "time_at_station" : "18:43:00",
+          "train_no" : "1346"
         },
         {
           "color" : "#E30A16",
@@ -1017,8 +981,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:04:00",
-          "train_no" : "1396"
+          "time_at_station" : "18:55:00",
+          "train_no" : "1348"
         },
         {
           "color" : "#E30A16",
@@ -1027,8 +991,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:13:00",
-          "train_no" : "1398"
+          "time_at_station" : "19:12:00",
+          "train_no" : "1350F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "19:17:00",
+          "train_no" : "1354"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "19:24:00",
+          "train_no" : "1356"
         },
         {
           "color" : "#E30A16",
@@ -1038,7 +1022,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "19:28:00",
-          "train_no" : "1404"
+          "train_no" : "1358"
         },
         {
           "color" : "#E30A16",
@@ -1047,8 +1031,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:32:00",
-          "train_no" : "1406"
+          "time_at_station" : "19:38:00",
+          "train_no" : "1360"
         },
         {
           "color" : "#E30A16",
@@ -1057,8 +1041,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:41:00",
-          "train_no" : "1408"
+          "time_at_station" : "19:42:00",
+          "train_no" : "1362"
         },
         {
           "color" : "#E30A16",
@@ -1068,7 +1052,7 @@
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "19:49:00",
-          "train_no" : "1410A"
+          "train_no" : "1364"
         },
         {
           "color" : "#E30A16",
@@ -1077,8 +1061,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:58:00",
-          "train_no" : "1412A"
+          "time_at_station" : "20:08:00",
+          "train_no" : "1368"
         },
         {
           "color" : "#E30A16",
@@ -1087,8 +1071,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:02:00",
-          "train_no" : "1414A"
+          "time_at_station" : "20:17:00",
+          "train_no" : "1370"
         },
         {
           "color" : "#E30A16",
@@ -1097,8 +1081,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:06:00",
-          "train_no" : "1416A"
+          "time_at_station" : "20:28:00",
+          "train_no" : "1372"
         },
         {
           "color" : "#E30A16",
@@ -1107,8 +1091,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:23:00",
-          "train_no" : "1418"
+          "time_at_station" : "20:34:00",
+          "train_no" : "1374"
         },
         {
           "color" : "#E30A16",
@@ -1117,8 +1101,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:30:00",
-          "train_no" : "1420"
+          "time_at_station" : "20:38:00",
+          "train_no" : "1376"
         },
         {
           "color" : "#E30A16",
@@ -1127,7 +1111,127 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:39:00",
+          "time_at_station" : "20:46:00",
+          "train_no" : "1378"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "20:54:00",
+          "train_no" : "1380"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:00:00",
+          "train_no" : "1384"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:05:00",
+          "train_no" : "1386"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:10:00",
+          "train_no" : "1388"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:30:00",
+          "train_no" : "1394"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:42:00",
+          "train_no" : "1396"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:47:00",
+          "train_no" : "1398"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:01:00",
+          "train_no" : "1402"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:19:00",
+          "train_no" : "1406"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:37:00",
+          "train_no" : "1412"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:47:00",
+          "train_no" : "1416"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "23:00:00",
           "train_no" : "1422"
         },
         {
@@ -1137,8 +1241,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:51:00",
-          "train_no" : "1426F"
+          "time_at_station" : "23:11:00",
+          "train_no" : "1424"
         },
         {
           "color" : "#E30A16",
@@ -1147,7 +1251,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:57:00",
+          "time_at_station" : "23:25:00",
           "train_no" : "1428"
         },
         {
@@ -1157,17 +1261,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:01:00",
-          "train_no" : "1430"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:07:00",
+          "time_at_station" : "23:44:00",
           "train_no" : "1432"
         },
         {
@@ -1177,118 +1271,134 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-BOGOR",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:16:00",
-          "train_no" : "1434"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:23:00",
+          "time_at_station" : "23:59:00",
           "train_no" : "1436"
+        }
+      ]
+    },
+    {
+      "dest_station" : "DP",
+      "dest_station_name" : "DEPOK",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "07:42:00",
+          "train_no" : "1172"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:33:00",
-          "train_no" : "1438"
+          "time_at_station" : "08:01:00",
+          "train_no" : "1178"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:49:00",
-          "train_no" : "1442"
+          "time_at_station" : "09:08:00",
+          "train_no" : "1196"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:06:00",
-          "train_no" : "1446"
+          "time_at_station" : "09:53:00",
+          "train_no" : "1208F"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:14:00",
-          "train_no" : "1448"
+          "time_at_station" : "10:01:00",
+          "train_no" : "1212"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:25:00",
-          "train_no" : "1452"
+          "time_at_station" : "10:09:00",
+          "train_no" : "1214"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:52:00",
-          "train_no" : "1458"
+          "time_at_station" : "10:29:00",
+          "train_no" : "1220"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:04:00",
-          "train_no" : "1460"
+          "time_at_station" : "12:12:00",
+          "train_no" : "1250"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:19:00",
-          "train_no" : "1462"
+          "time_at_station" : "21:55:00",
+          "train_no" : "1400"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:39:00",
-          "train_no" : "1468"
+          "time_at_station" : "22:09:00",
+          "train_no" : "1404"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:54:00",
-          "train_no" : "1470"
+          "time_at_station" : "22:29:00",
+          "train_no" : "1410"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-DEPOK",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "23:31:00",
+          "train_no" : "1430"
         }
       ]
     },
@@ -1303,38 +1413,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "00:34:00",
-          "train_no" : "1469"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:00:00",
-          "train_no" : "1151"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:05:00",
-          "train_no" : "1153F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:15:00",
-          "train_no" : "1155"
+          "time_at_station" : "00:04:00",
+          "train_no" : "1443"
         },
         {
           "color" : "#E30A16",
@@ -1343,8 +1423,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:25:00",
-          "train_no" : "1157"
+          "time_at_station" : "00:40:00",
+          "train_no" : "1449"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:01:00",
+          "train_no" : "1125"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:07:00",
+          "train_no" : "1127"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:17:00",
+          "train_no" : "1129"
         },
         {
           "color" : "#E30A16",
@@ -1353,8 +1463,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:30:00",
-          "train_no" : "1159"
+          "time_at_station" : "05:23:00",
+          "train_no" : "1131"
         },
         {
           "color" : "#E30A16",
@@ -1363,8 +1473,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:40:00",
-          "train_no" : "1161"
+          "time_at_station" : "05:28:00",
+          "train_no" : "1133"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:33:00",
+          "train_no" : "1137"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "05:41:00",
+          "train_no" : "1139"
         },
         {
           "color" : "#E30A16",
@@ -1374,7 +1504,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "05:45:00",
-          "train_no" : "1163F"
+          "train_no" : "1143"
         },
         {
           "color" : "#E30A16",
@@ -1383,8 +1513,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:51:00",
-          "train_no" : "1165"
+          "time_at_station" : "05:53:00",
+          "train_no" : "1145"
         },
         {
           "color" : "#E30A16",
@@ -1393,8 +1523,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:58:00",
-          "train_no" : "1167"
+          "time_at_station" : "05:57:00",
+          "train_no" : "1147"
         },
         {
           "color" : "#E30A16",
@@ -1403,8 +1533,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:02:00",
-          "train_no" : "1169"
+          "time_at_station" : "06:09:00",
+          "train_no" : "1149F"
         },
         {
           "color" : "#E30A16",
@@ -1413,18 +1543,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:12:00",
-          "train_no" : "1171"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:17:00",
-          "train_no" : "1173"
+          "time_at_station" : "06:13:00",
+          "train_no" : "1151"
         },
         {
           "color" : "#E30A16",
@@ -1443,8 +1563,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:27:00",
-          "train_no" : "1175"
+          "time_at_station" : "06:25:00",
+          "train_no" : "1155"
         },
         {
           "color" : "#E30A16",
@@ -1453,18 +1573,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1177"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:41:00",
-          "train_no" : "1179"
+          "time_at_station" : "06:31:00",
+          "train_no" : "1157"
         },
         {
           "color" : "#E30A16",
@@ -1473,8 +1583,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:49:00",
-          "train_no" : "1181"
+          "time_at_station" : "06:43:00",
+          "train_no" : "1159"
         },
         {
           "color" : "#E30A16",
@@ -1483,8 +1593,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:53:00",
-          "train_no" : "1183"
+          "time_at_station" : "06:48:00",
+          "train_no" : "1161"
         },
         {
           "color" : "#E30A16",
@@ -1493,8 +1603,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:03:00",
-          "train_no" : "1185"
+          "time_at_station" : "06:57:00",
+          "train_no" : "1163"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "07:05:00",
+          "train_no" : "1165"
         },
         {
           "color" : "#E30A16",
@@ -1504,7 +1624,7 @@
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "07:09:00",
-          "train_no" : "1187"
+          "train_no" : "1167"
         },
         {
           "color" : "#E30A16",
@@ -1514,17 +1634,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "07:14:00",
-          "train_no" : "1189"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:18:00",
-          "train_no" : "1191"
+          "train_no" : "1169"
         },
         {
           "color" : "#E30A16",
@@ -1533,7 +1643,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:24:00",
+          "time_at_station" : "07:20:00",
           "train_no" : "1503"
         },
         {
@@ -1543,8 +1653,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:31:00",
-          "train_no" : "1193"
+          "time_at_station" : "07:25:00",
+          "train_no" : "1173"
         },
         {
           "color" : "#E30A16",
@@ -1553,8 +1663,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:35:00",
-          "train_no" : "1195F"
+          "time_at_station" : "07:34:00",
+          "train_no" : "1175F"
         },
         {
           "color" : "#E30A16",
@@ -1563,8 +1673,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:44:00",
-          "train_no" : "1197"
+          "time_at_station" : "07:39:00",
+          "train_no" : "1177"
         },
         {
           "color" : "#E30A16",
@@ -1573,8 +1683,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:50:00",
-          "train_no" : "1199F"
+          "time_at_station" : "07:45:00",
+          "train_no" : "1179"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "07:56:00",
+          "train_no" : "1181"
         },
         {
           "color" : "#E30A16",
@@ -1583,8 +1703,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:04:00",
-          "train_no" : "1203"
+          "time_at_station" : "08:01:00",
+          "train_no" : "1183"
         },
         {
           "color" : "#E30A16",
@@ -1593,8 +1713,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:09:00",
-          "train_no" : "1205"
+          "time_at_station" : "08:05:00",
+          "train_no" : "1185"
         },
         {
           "color" : "#E30A16",
@@ -1603,8 +1723,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:14:00",
-          "train_no" : "1207"
+          "time_at_station" : "08:13:00",
+          "train_no" : "1187"
         },
         {
           "color" : "#E30A16",
@@ -1613,8 +1733,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:18:00",
-          "train_no" : "1209"
+          "time_at_station" : "08:21:00",
+          "train_no" : "1189"
         },
         {
           "color" : "#E30A16",
@@ -1623,7 +1743,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:26:00",
+          "time_at_station" : "08:28:00",
           "train_no" : "1505"
         },
         {
@@ -1633,18 +1753,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:31:00",
-          "train_no" : "1211A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
           "time_at_station" : "08:35:00",
-          "train_no" : "1213A"
+          "train_no" : "1191"
         },
         {
           "color" : "#E30A16",
@@ -1653,8 +1763,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:43:00",
-          "train_no" : "1215A"
+          "time_at_station" : "08:41:00",
+          "train_no" : "1193"
         },
         {
           "color" : "#E30A16",
@@ -1663,8 +1773,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:51:00",
-          "train_no" : "1217A"
+          "time_at_station" : "08:46:00",
+          "train_no" : "1195"
         },
         {
           "color" : "#E30A16",
@@ -1673,8 +1783,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:57:00",
-          "train_no" : "1219"
+          "time_at_station" : "08:50:00",
+          "train_no" : "1197"
         },
         {
           "color" : "#E30A16",
@@ -1683,8 +1793,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:09:00",
-          "train_no" : "1225"
+          "time_at_station" : "08:59:00",
+          "train_no" : "1199"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "09:04:00",
+          "train_no" : "1201"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "09:08:00",
+          "train_no" : "1203"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "09:16:00",
+          "train_no" : "1205"
         },
         {
           "color" : "#E30A16",
@@ -1693,7 +1833,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:15:00",
+          "time_at_station" : "09:23:00",
           "train_no" : "1507"
         },
         {
@@ -1703,18 +1843,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:21:00",
-          "train_no" : "1227"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:29:00",
-          "train_no" : "1229"
+          "time_at_station" : "09:28:00",
+          "train_no" : "1207F"
         },
         {
           "color" : "#E30A16",
@@ -1724,7 +1854,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "09:36:00",
-          "train_no" : "1231"
+          "train_no" : "1209"
         },
         {
           "color" : "#E30A16",
@@ -1734,7 +1864,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "09:40:00",
-          "train_no" : "1233"
+          "train_no" : "1211"
         },
         {
           "color" : "#E30A16",
@@ -1743,8 +1873,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "09:44:00",
-          "train_no" : "1235"
+          "time_at_station" : "09:48:00",
+          "train_no" : "1213"
         },
         {
           "color" : "#E30A16",
@@ -1753,8 +1883,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:01:00",
-          "train_no" : "1239"
+          "time_at_station" : "09:58:00",
+          "train_no" : "1215"
         },
         {
           "color" : "#E30A16",
@@ -1764,7 +1894,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "10:05:00",
-          "train_no" : "1241"
+          "train_no" : "1217"
         },
         {
           "color" : "#E30A16",
@@ -1773,8 +1903,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:10:00",
-          "train_no" : "1243"
+          "time_at_station" : "10:09:00",
+          "train_no" : "1219"
         },
         {
           "color" : "#E30A16",
@@ -1783,8 +1913,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:14:00",
-          "train_no" : "1245"
+          "time_at_station" : "10:15:00",
+          "train_no" : "1221"
         },
         {
           "color" : "#E30A16",
@@ -1793,18 +1923,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:20:00",
-          "train_no" : "1247"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:30:00",
-          "train_no" : "1251"
+          "time_at_station" : "10:21:00",
+          "train_no" : "1223"
         },
         {
           "color" : "#E30A16",
@@ -1813,7 +1933,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:39:00",
+          "time_at_station" : "10:29:00",
           "train_no" : "1509"
         },
         {
@@ -1823,8 +1943,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:45:00",
-          "train_no" : "1253"
+          "time_at_station" : "10:35:00",
+          "train_no" : "1225"
         },
         {
           "color" : "#E30A16",
@@ -1833,8 +1953,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:50:00",
-          "train_no" : "1255"
+          "time_at_station" : "10:40:00",
+          "train_no" : "1227"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "10:46:00",
+          "train_no" : "1229F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "10:57:00",
+          "train_no" : "1233"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:03:00",
+          "train_no" : "1235"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:08:00",
+          "train_no" : "1237"
         },
         {
           "color" : "#E30A16",
@@ -1844,7 +2004,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "11:15:00",
-          "train_no" : "1263"
+          "train_no" : "1239"
         },
         {
           "color" : "#E30A16",
@@ -1853,28 +2013,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:23:00",
-          "train_no" : "1265"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:34:00",
-          "train_no" : "1269"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:39:00",
-          "train_no" : "1271"
+          "time_at_station" : "11:27:00",
+          "train_no" : "1241"
         },
         {
           "color" : "#E30A16",
@@ -1883,7 +2023,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:44:00",
+          "time_at_station" : "11:32:00",
           "train_no" : "1511"
         },
         {
@@ -1893,8 +2033,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "11:53:00",
-          "train_no" : "1275"
+          "time_at_station" : "11:37:00",
+          "train_no" : "1243"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:47:00",
+          "train_no" : "1245"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:52:00",
+          "train_no" : "1247"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "11:58:00",
+          "train_no" : "1249"
         },
         {
           "color" : "#E30A16",
@@ -1904,7 +2074,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "12:03:00",
-          "train_no" : "1279"
+          "train_no" : "1251"
         },
         {
           "color" : "#E30A16",
@@ -1913,8 +2083,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:07:00",
-          "train_no" : "1281"
+          "time_at_station" : "12:13:00",
+          "train_no" : "1253"
         },
         {
           "color" : "#E30A16",
@@ -1923,8 +2093,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:23:00",
-          "train_no" : "1285"
+          "time_at_station" : "12:19:00",
+          "train_no" : "1255"
         },
         {
           "color" : "#E30A16",
@@ -1933,8 +2103,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:33:00",
-          "train_no" : "1289"
+          "time_at_station" : "12:28:00",
+          "train_no" : "1257"
         },
         {
           "color" : "#E30A16",
@@ -1943,7 +2113,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:45:00",
+          "time_at_station" : "12:40:00",
           "train_no" : "1513"
         },
         {
@@ -1953,8 +2123,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:55:00",
-          "train_no" : "1295"
+          "time_at_station" : "12:44:00",
+          "train_no" : "1259"
         },
         {
           "color" : "#E30A16",
@@ -1963,8 +2133,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:08:00",
-          "train_no" : "1299"
+          "time_at_station" : "12:51:00",
+          "train_no" : "1261"
         },
         {
           "color" : "#E30A16",
@@ -1973,8 +2143,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:16:00",
-          "train_no" : "1303"
+          "time_at_station" : "12:58:00",
+          "train_no" : "1263"
         },
         {
           "color" : "#E30A16",
@@ -1983,8 +2153,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:20:00",
-          "train_no" : "1305"
+          "time_at_station" : "13:12:00",
+          "train_no" : "1267"
         },
         {
           "color" : "#E30A16",
@@ -1993,8 +2163,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:31:00",
-          "train_no" : "1309"
+          "time_at_station" : "13:17:00",
+          "train_no" : "1269"
         },
         {
           "color" : "#E30A16",
@@ -2003,28 +2173,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:35:00",
-          "train_no" : "1311A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:40:00",
-          "train_no" : "1313"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:54:00",
-          "train_no" : "1315A"
+          "time_at_station" : "13:34:00",
+          "train_no" : "1273"
         },
         {
           "color" : "#E30A16",
@@ -2033,8 +2183,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:59:00",
-          "train_no" : "1515A"
+          "time_at_station" : "13:39:00",
+          "train_no" : "1515"
         },
         {
           "color" : "#E30A16",
@@ -2043,8 +2193,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:04:00",
-          "train_no" : "1317A"
+          "time_at_station" : "13:45:00",
+          "train_no" : "1275"
         },
         {
           "color" : "#E30A16",
@@ -2053,8 +2203,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:25:00",
-          "train_no" : "1325"
+          "time_at_station" : "13:55:00",
+          "train_no" : "1277"
         },
         {
           "color" : "#E30A16",
@@ -2063,8 +2213,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:37:00",
-          "train_no" : "1329"
+          "time_at_station" : "14:01:00",
+          "train_no" : "1279"
         },
         {
           "color" : "#E30A16",
@@ -2073,8 +2223,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:43:00",
-          "train_no" : "1331"
+          "time_at_station" : "14:10:00",
+          "train_no" : "1281"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:14:00",
+          "train_no" : "1283"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:23:00",
+          "train_no" : "1285"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:28:00",
+          "train_no" : "1287"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "14:38:00",
+          "train_no" : "1289"
         },
         {
           "color" : "#E30A16",
@@ -2084,27 +2274,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "14:48:00",
-          "train_no" : "1333"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:58:00",
-          "train_no" : "1335"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:03:00",
-          "train_no" : "1337"
+          "train_no" : "1291"
         },
         {
           "color" : "#E30A16",
@@ -2113,7 +2283,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:09:00",
+          "time_at_station" : "14:53:00",
           "train_no" : "1517"
         },
         {
@@ -2123,8 +2293,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:13:00",
-          "train_no" : "1339"
+          "time_at_station" : "14:58:00",
+          "train_no" : "1293"
         },
         {
           "color" : "#E30A16",
@@ -2133,8 +2303,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:22:00",
-          "train_no" : "1343"
+          "time_at_station" : "15:03:00",
+          "train_no" : "1295"
         },
         {
           "color" : "#E30A16",
@@ -2142,29 +2312,29 @@
           "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "15:08:00",
+          "train_no" : "1297"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "15:16:00",
+          "train_no" : "1299"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "15:26:00",
-          "train_no" : "1345"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:31:00",
-          "train_no" : "1347"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:41:00",
-          "train_no" : "1349"
+          "train_no" : "1301"
         },
         {
           "color" : "#E30A16",
@@ -2173,8 +2343,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:46:00",
-          "train_no" : "1351"
+          "time_at_station" : "15:32:00",
+          "train_no" : "1303"
         },
         {
           "color" : "#E30A16",
@@ -2183,18 +2353,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:54:00",
-          "train_no" : "1353"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:02:00",
-          "train_no" : "1355"
+          "time_at_station" : "15:44:00",
+          "train_no" : "1305"
         },
         {
           "color" : "#E30A16",
@@ -2203,8 +2363,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:08:00",
-          "train_no" : "1357"
+          "time_at_station" : "15:48:00",
+          "train_no" : "1307"
         },
         {
           "color" : "#E30A16",
@@ -2213,7 +2373,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:16:00",
+          "time_at_station" : "15:58:00",
           "train_no" : "1519"
         },
         {
@@ -2223,8 +2383,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:20:00",
-          "train_no" : "1359"
+          "time_at_station" : "16:03:00",
+          "train_no" : "1309"
         },
         {
           "color" : "#E30A16",
@@ -2233,68 +2393,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:28:00",
-          "train_no" : "1361"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:35:00",
-          "train_no" : "1363"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:40:00",
-          "train_no" : "1365"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:52:00",
-          "train_no" : "1367"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:56:00",
-          "train_no" : "1369"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:02:00",
-          "train_no" : "1371"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:10:00",
-          "train_no" : "1373"
+          "time_at_station" : "16:08:00",
+          "train_no" : "1311"
         },
         {
           "color" : "#E30A16",
@@ -2303,8 +2403,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:22:00",
-          "train_no" : "1377F"
+          "time_at_station" : "16:17:00",
+          "train_no" : "1313"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "16:25:00",
+          "train_no" : "1315"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "16:33:00",
+          "train_no" : "1317"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "16:42:00",
+          "train_no" : "1319"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "16:47:00",
+          "train_no" : "1321"
         },
         {
           "color" : "#E30A16",
@@ -2313,7 +2453,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:29:00",
+          "time_at_station" : "16:54:00",
           "train_no" : "1521"
         },
         {
@@ -2323,8 +2463,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:33:00",
-          "train_no" : "1379"
+          "time_at_station" : "16:59:00",
+          "train_no" : "1323"
         },
         {
           "color" : "#E30A16",
@@ -2333,8 +2473,58 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:37:00",
-          "train_no" : "1381"
+          "time_at_station" : "17:06:00",
+          "train_no" : "1461A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:13:00",
+          "train_no" : "1325"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:19:00",
+          "train_no" : "1327"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:24:00",
+          "train_no" : "1329"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:28:00",
+          "train_no" : "1331"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "17:39:00",
+          "train_no" : "1333"
         },
         {
           "color" : "#E30A16",
@@ -2344,7 +2534,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "17:45:00",
-          "train_no" : "1383"
+          "train_no" : "1335"
         },
         {
           "color" : "#E30A16",
@@ -2353,38 +2543,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:49:00",
-          "train_no" : "1385"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:57:00",
-          "train_no" : "1387"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:03:00",
-          "train_no" : "1389"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:07:00",
-          "train_no" : "1391A"
+          "time_at_station" : "17:54:00",
+          "train_no" : "1337"
         },
         {
           "color" : "#E30A16",
@@ -2393,7 +2553,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:18:00",
+          "time_at_station" : "18:01:00",
           "train_no" : "1523"
         },
         {
@@ -2403,8 +2563,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:22:00",
-          "train_no" : "1393"
+          "time_at_station" : "18:05:00",
+          "train_no" : "1339"
         },
         {
           "color" : "#E30A16",
@@ -2413,8 +2573,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:33:00",
-          "train_no" : "1397A"
+          "time_at_station" : "18:16:00",
+          "train_no" : "1341"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "18:21:00",
+          "train_no" : "1343"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "18:29:00",
+          "train_no" : "1345"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "18:35:00",
+          "train_no" : "1347"
         },
         {
           "color" : "#E30A16",
@@ -2424,7 +2614,17 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
           "time_at_station" : "18:41:00",
-          "train_no" : "1399"
+          "train_no" : "1349"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "18:47:00",
+          "train_no" : "1351F"
         },
         {
           "color" : "#E30A16",
@@ -2433,8 +2633,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:48:00",
-          "train_no" : "1401"
+          "time_at_station" : "18:57:00",
+          "train_no" : "1353"
         },
         {
           "color" : "#E30A16",
@@ -2443,38 +2643,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:05:00",
-          "train_no" : "1405"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:09:00",
-          "train_no" : "1407"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:16:00",
-          "train_no" : "1409"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:21:00",
-          "train_no" : "1411"
+          "time_at_station" : "19:07:00",
+          "train_no" : "1355"
         },
         {
           "color" : "#E30A16",
@@ -2483,7 +2653,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:29:00",
+          "time_at_station" : "19:11:00",
           "train_no" : "1525"
         },
         {
@@ -2493,8 +2663,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:39:00",
-          "train_no" : "1413"
+          "time_at_station" : "19:15:00",
+          "train_no" : "1357"
         },
         {
           "color" : "#E30A16",
@@ -2503,8 +2673,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:46:00",
-          "train_no" : "1415"
+          "time_at_station" : "19:19:00",
+          "train_no" : "1359"
         },
         {
           "color" : "#E30A16",
@@ -2513,8 +2683,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "19:58:00",
-          "train_no" : "1419"
+          "time_at_station" : "19:26:00",
+          "train_no" : "1361"
         },
         {
           "color" : "#E30A16",
@@ -2523,8 +2693,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:08:00",
-          "train_no" : "1421"
+          "time_at_station" : "19:31:00",
+          "train_no" : "1363"
         },
         {
           "color" : "#E30A16",
@@ -2533,8 +2703,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:15:00",
-          "train_no" : "1423"
+          "time_at_station" : "19:40:00",
+          "train_no" : "1365"
         },
         {
           "color" : "#E30A16",
@@ -2543,8 +2713,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:19:00",
-          "train_no" : "1425"
+          "time_at_station" : "19:45:00",
+          "train_no" : "1367"
         },
         {
           "color" : "#E30A16",
@@ -2553,8 +2723,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:32:00",
-          "train_no" : "1429F"
+          "time_at_station" : "19:59:00",
+          "train_no" : "1371"
         },
         {
           "color" : "#E30A16",
@@ -2563,7 +2733,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:39:00",
+          "time_at_station" : "20:04:00",
           "train_no" : "1527"
         },
         {
@@ -2573,8 +2743,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
+          "time_at_station" : "20:09:00",
+          "train_no" : "1373"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "20:20:00",
+          "train_no" : "1377"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "20:26:00",
+          "train_no" : "1379"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "20:38:00",
+          "train_no" : "1383"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
           "time_at_station" : "20:43:00",
-          "train_no" : "1431"
+          "train_no" : "1385"
         },
         {
           "color" : "#E30A16",
@@ -2583,48 +2793,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:49:00",
-          "train_no" : "1433"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:53:00",
-          "train_no" : "1435"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:08:00",
-          "train_no" : "1437"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:17:00",
-          "train_no" : "1439"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:29:00",
-          "train_no" : "1443"
+          "time_at_station" : "20:56:00",
+          "train_no" : "1387"
         },
         {
           "color" : "#E30A16",
@@ -2633,7 +2803,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:51:00",
+          "time_at_station" : "21:03:00",
           "train_no" : "1529"
         },
         {
@@ -2643,68 +2813,58 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:16:00",
+          "train_no" : "1393"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:28:00",
+          "train_no" : "1395"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:33:00",
+          "train_no" : "1397"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:38:00",
+          "train_no" : "1399"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:43:00",
+          "train_no" : "1401"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
           "time_at_station" : "21:55:00",
-          "train_no" : "1447"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "21:59:00",
-          "train_no" : "1449"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:06:00",
-          "train_no" : "1451"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:27:00",
-          "train_no" : "1455"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:38:00",
-          "train_no" : "1457A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:44:00",
-          "train_no" : "1459A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "JAYAKARTA",
-          "time_at_station" : "22:54:00",
-          "train_no" : "1461A"
+          "train_no" : "1403"
         },
         {
           "color" : "#E30A16",
@@ -2713,7 +2873,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:19:00",
+          "time_at_station" : "22:05:00",
           "train_no" : "1531"
         },
         {
@@ -2723,8 +2883,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:24:00",
-          "train_no" : "1465"
+          "time_at_station" : "22:15:00",
+          "train_no" : "1409"
         },
         {
           "color" : "#E30A16",
@@ -2733,8 +2893,78 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "23:39:00",
-          "train_no" : "1467"
+          "time_at_station" : "22:23:00",
+          "train_no" : "1411"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:33:00",
+          "train_no" : "1415"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:46:00",
+          "train_no" : "1421"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "22:57:00",
+          "train_no" : "1423"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "23:11:00",
+          "train_no" : "1427"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "NAMBO-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "23:17:00",
+          "train_no" : "1533"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "23:27:00",
+          "train_no" : "1431"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "23:36:00",
+          "train_no" : "1435"
         }
       ]
     },
@@ -2749,7 +2979,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "05:19:00",
+          "time_at_station" : "05:32:00",
           "train_no" : "1504"
         },
         {
@@ -2759,7 +2989,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "06:15:00",
+          "time_at_station" : "06:17:00",
           "train_no" : "1506"
         },
         {
@@ -2769,7 +2999,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "07:44:00",
+          "time_at_station" : "07:32:00",
           "train_no" : "1508"
         },
         {
@@ -2779,7 +3009,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "08:47:00",
+          "time_at_station" : "08:39:00",
           "train_no" : "1510"
         },
         {
@@ -2799,7 +3029,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "10:58:00",
+          "time_at_station" : "10:44:00",
           "train_no" : "1514"
         },
         {
@@ -2809,7 +3039,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "12:01:00",
+          "time_at_station" : "11:51:00",
           "train_no" : "1516"
         },
         {
@@ -2819,7 +3049,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "13:13:00",
+          "time_at_station" : "12:59:00",
           "train_no" : "1518"
         },
         {
@@ -2829,7 +3059,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "14:18:00",
+          "time_at_station" : "13:59:00",
           "train_no" : "1520"
         },
         {
@@ -2839,7 +3069,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "15:25:00",
+          "time_at_station" : "15:07:00",
           "train_no" : "1522"
         },
         {
@@ -2849,7 +3079,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "16:31:00",
+          "time_at_station" : "16:06:00",
           "train_no" : "1524"
         },
         {
@@ -2859,7 +3089,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "17:45:00",
+          "time_at_station" : "17:04:00",
           "train_no" : "1526"
         },
         {
@@ -2869,7 +3099,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "18:56:00",
+          "time_at_station" : "18:09:00",
           "train_no" : "1528"
         },
         {
@@ -2879,11 +3109,31 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "JAYAKARTA",
-          "time_at_station" : "20:14:00",
+          "time_at_station" : "19:04:00",
           "train_no" : "1530"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "20:04:00",
+          "train_no" : "1532"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "JAYAKARTA",
+          "time_at_station" : "21:19:00",
+          "train_no" : "1534"
         }
       ]
     }
   ],
-  "timestamp" : 1794990192
+  "timestamp" : 1796389487
 }

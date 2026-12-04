@@ -78,7 +78,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -108,7 +108,7 @@
         "line" : 1,
         "station_id" : "BUA",
         "station_name" : "Buaran",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -118,7 +118,7 @@
         "line" : 1,
         "station_id" : "KLDB",
         "station_name" : "Klender Baru",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -128,7 +128,7 @@
         "line" : 1,
         "station_id" : "CUK",
         "station_name" : "Cakung",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -138,7 +138,7 @@
         "line" : 1,
         "station_id" : "KRI",
         "station_name" : "Kranji",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -148,7 +148,7 @@
         "line" : 1,
         "station_id" : "BKS",
         "station_name" : "Bekasi",
-        "time" : 5,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -230,7 +230,7 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -280,7 +280,7 @@
         "line" : 11,
         "station_id" : "KMT",
         "station_name" : "Kramat",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -290,7 +290,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -300,7 +300,7 @@
         "line" : 1,
         "station_id" : "JNG",
         "station_name" : "Jatinegara",
-        "time" : 8,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -320,7 +320,7 @@
         "line" : 1,
         "station_id" : "BUA",
         "station_name" : "Buaran",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -330,7 +330,7 @@
         "line" : 1,
         "station_id" : "KLDB",
         "station_name" : "Klender Baru",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -340,7 +340,7 @@
         "line" : 1,
         "station_id" : "CUK",
         "station_name" : "Cakung",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -350,7 +350,7 @@
         "line" : 1,
         "station_id" : "KRI",
         "station_name" : "Kranji",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -360,7 +360,7 @@
         "line" : 1,
         "station_id" : "BKS",
         "station_name" : "Bekasi",
-        "time" : 5,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -442,7 +442,7 @@
         "line" : 4,
         "station_id" : "KPB",
         "station_name" : "Kampung Bandan",
-        "time" : 8,
+        "time" : 7,
         "transit" : true
       },
       {
@@ -472,7 +472,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -482,7 +482,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -492,7 +492,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -502,7 +502,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -512,7 +512,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -522,7 +522,7 @@
         "line" : 2,
         "station_id" : "MRI",
         "station_name" : "Manggarai",
-        "time" : 7,
+        "time" : 5,
         "transit" : true
       },
       {
@@ -532,7 +532,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -562,7 +562,7 @@
         "line" : 1,
         "station_id" : "BUA",
         "station_name" : "Buaran",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -572,7 +572,7 @@
         "line" : 1,
         "station_id" : "KLDB",
         "station_name" : "Klender Baru",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -582,7 +582,7 @@
         "line" : 1,
         "station_id" : "CUK",
         "station_name" : "Cakung",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -592,7 +592,7 @@
         "line" : 1,
         "station_id" : "KRI",
         "station_name" : "Kranji",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -602,7 +602,7 @@
         "line" : 1,
         "station_id" : "BKS",
         "station_name" : "Bekasi",
-        "time" : 5,
+        "time" : 4,
         "transit" : false
       },
       {

@@ -1,916 +1,218 @@
 {
   "data" : [
     {
-      "dest_station" : "AK",
-      "dest_station_name" : "ANGKE",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "04:17:30",
-          "train_no" : "5027C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "04:39:30",
-          "train_no" : "5029C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "05:16:30",
-          "train_no" : "5033C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "05:53:30",
-          "train_no" : "5039D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "06:00:30",
-          "train_no" : "5043D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "06:24:30",
-          "train_no" : "5049C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "07:00:30",
-          "train_no" : "5055D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "08:06:30",
-          "train_no" : "5065C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "09:10:30",
-          "train_no" : "5075C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "09:20:30",
-          "train_no" : "5077C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "09:33:30",
-          "train_no" : "5079C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "10:17:30",
-          "train_no" : "5085C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "10:45:30",
-          "train_no" : "5091C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "11:09:30",
-          "train_no" : "5095C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "11:37:30",
-          "train_no" : "5101D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "12:53:30",
-          "train_no" : "5111D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "13:19:30",
-          "train_no" : "5115C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "15:31:30",
-          "train_no" : "5133D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "15:47:30",
-          "train_no" : "5139C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "15:54:30",
-          "train_no" : "5141C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "16:12:30",
-          "train_no" : "5145C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "16:58:30",
-          "train_no" : "5151D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "18:39:30",
-          "train_no" : "5167C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "18:57:30",
-          "train_no" : "5171D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:03:30",
-          "train_no" : "5173D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "20:15:30",
-          "train_no" : "5181C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:13:30",
-          "train_no" : "5187C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:48:30",
-          "train_no" : "5193C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "AK",
-          "dest_station_name" : "ANGKE",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-ANGKE",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:25:30",
-          "train_no" : "5197D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "JAKK",
-      "dest_station_name" : "JAKARTAKOTA",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-JAKARTAKOTA",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "20:36:00",
-          "train_no" : "6075"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-JAKARTAKOTA",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "23:29:00",
-          "train_no" : "6085A"
-        }
-      ]
-    },
-    {
       "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG",
+      "dest_station_name" : "CIKARANG VIA MRI",
       "trains" : [
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "00:27:00",
-          "train_no" : "5192C"
+          "time_at_station" : "00:34:00",
+          "train_no" : "5174"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "00:55:00",
-          "train_no" : "5198C"
+          "time_at_station" : "08:23:00",
+          "train_no" : "5034"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "BEKASI-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "04:24:00",
-          "train_no" : "5000"
+          "time_at_station" : "09:03:00",
+          "train_no" : "5038"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "04:55:00",
-          "train_no" : "5002"
+          "time_at_station" : "09:39:00",
+          "train_no" : "6018"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "05:23:00",
-          "train_no" : "5500A"
+          "time_at_station" : "10:21:00",
+          "train_no" : "6020"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "05:37:00",
-          "train_no" : "5010"
+          "time_at_station" : "11:47:00",
+          "train_no" : "5062"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "05:56:00",
-          "train_no" : "5014"
+          "time_at_station" : "12:05:00",
+          "train_no" : "6028"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:22:00",
-          "train_no" : "5020A"
+          "time_at_station" : "12:29:00",
+          "train_no" : "6030"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "JAKARTAKOTA-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:28:00",
-          "train_no" : "5504"
+          "time_at_station" : "13:18:00",
+          "train_no" : "6034"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "MANGGARAI-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:45:00",
-          "train_no" : "5026"
+          "time_at_station" : "13:44:00",
+          "train_no" : "5082"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:44:00",
-          "train_no" : "5034D"
+          "time_at_station" : "15:01:00",
+          "train_no" : "6040"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:56:00",
-          "train_no" : "5510A"
+          "time_at_station" : "16:59:00",
+          "train_no" : "6050"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "08:20:00",
-          "train_no" : "5038D"
+          "time_at_station" : "17:30:00",
+          "train_no" : "6052"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "08:25:00",
-          "train_no" : "5044E"
+          "time_at_station" : "17:58:00",
+          "train_no" : "5122"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "08:35:00",
-          "train_no" : "5514B"
+          "time_at_station" : "18:57:00",
+          "train_no" : "6060"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "08:59:00",
-          "train_no" : "5048E"
+          "time_at_station" : "19:28:00",
+          "train_no" : "6062"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "09:10:00",
-          "train_no" : "5050D"
+          "time_at_station" : "20:14:00",
+          "train_no" : "6068"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "09:24:00",
-          "train_no" : "5052D"
+          "time_at_station" : "20:51:00",
+          "train_no" : "6072"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "09:43:00",
-          "train_no" : "5520A"
+          "time_at_station" : "23:15:00",
+          "train_no" : "5166"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "10:08:00",
-          "train_no" : "5522B"
+          "time_at_station" : "23:32:00",
+          "train_no" : "6082"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
+          "dest_station_name" : "CIKARANG VIA MRI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "10:22:00",
-          "train_no" : "5524A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "10:35:00",
-          "train_no" : "5064C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "10:46:00",
-          "train_no" : "5526A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "11:18:00",
-          "train_no" : "5070C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "12:04:00",
-          "train_no" : "5532A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "12:15:00",
-          "train_no" : "5082D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "12:50:00",
-          "train_no" : "5086C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "13:04:00",
-          "train_no" : "5088C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "13:16:00",
-          "train_no" : "5538A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "13:35:00",
-          "train_no" : "5094C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "14:11:00",
-          "train_no" : "5100D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "14:45:00",
-          "train_no" : "5104D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "15:20:00",
-          "train_no" : "5546A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "15:46:00",
-          "train_no" : "5114C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "15:59:00",
-          "train_no" : "5116C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "16:36:00",
-          "train_no" : "5552A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "16:48:00",
-          "train_no" : "5124C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "17:11:00",
-          "train_no" : "5126D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "17:56:00",
-          "train_no" : "5132C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "18:04:00",
-          "train_no" : "5136C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "18:34:00",
-          "train_no" : "5142C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:10:00",
-          "train_no" : "5148C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:16:00",
-          "train_no" : "5562A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:52:00",
-          "train_no" : "5564B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "20:11:00",
-          "train_no" : "5156C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "20:49:00",
-          "train_no" : "5568B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:19:00",
-          "train_no" : "5166D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:32:00",
-          "train_no" : "5168D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:54:00",
-          "train_no" : "5576A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:06:00",
-          "train_no" : "5174C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:17:00",
-          "train_no" : "5578B"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:32:00",
-          "train_no" : "5176C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "ANGKE-CIKARANG",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "23:30:00",
-          "train_no" : "5186D"
-        }
-      ]
-    },
-    {
-      "dest_station" : "MRI",
-      "dest_station_name" : "MANGGARAI",
-      "trains" : [
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-MANGGARAI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:45:00",
-          "train_no" : "5177A"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-MANGGARAI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:10:00",
-          "train_no" : "5195"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-MANGGARAI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:49:00",
-          "train_no" : "5201"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-MANGGARAI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "22:57:00",
-          "train_no" : "5203"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "MRI",
-          "dest_station_name" : "MANGGARAI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-MANGGARAI",
+          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
           "station_name" : "CIBITUNG",
           "time_at_station" : "23:46:00",
-          "train_no" : "5205A"
+          "train_no" : "6084"
         }
       ]
     },
@@ -925,8 +227,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:11:30",
-          "train_no" : "6007A"
+          "time_at_station" : "04:40:30",
+          "train_no" : "6001"
         },
         {
           "color" : "#0084D8",
@@ -935,8 +237,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:43:30",
-          "train_no" : "6009A"
+          "time_at_station" : "05:27:30",
+          "train_no" : "6007"
         },
         {
           "color" : "#0084D8",
@@ -945,8 +247,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:32:30",
-          "train_no" : "6013A"
+          "time_at_station" : "06:45:30",
+          "train_no" : "6013"
         },
         {
           "color" : "#0084D8",
@@ -955,8 +257,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "10:06:30",
-          "train_no" : "6023B"
+          "time_at_station" : "07:56:30",
+          "train_no" : "6019"
         },
         {
           "color" : "#0084D8",
@@ -965,8 +267,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "10:35:30",
-          "train_no" : "6025E"
+          "time_at_station" : "08:49:30",
+          "train_no" : "6023"
         },
         {
           "color" : "#0084D8",
@@ -975,8 +277,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "12:09:30",
-          "train_no" : "6031A"
+          "time_at_station" : "09:49:30",
+          "train_no" : "6027"
         },
         {
           "color" : "#0084D8",
@@ -985,8 +287,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "14:11:30",
-          "train_no" : "6043B"
+          "time_at_station" : "10:10:30",
+          "train_no" : "6029"
         },
         {
           "color" : "#0084D8",
@@ -995,8 +297,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "14:21:30",
-          "train_no" : "6045A"
+          "time_at_station" : "10:55:30",
+          "train_no" : "6033"
         },
         {
           "color" : "#0084D8",
@@ -1005,8 +307,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "15:10:30",
-          "train_no" : "6049B"
+          "time_at_station" : "12:14:30",
+          "train_no" : "6037"
         },
         {
           "color" : "#0084D8",
@@ -1015,8 +317,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "16:06:30",
-          "train_no" : "6053A"
+          "time_at_station" : "13:19:30",
+          "train_no" : "6041"
         },
         {
           "color" : "#0084D8",
@@ -1025,8 +327,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "16:37:30",
-          "train_no" : "6057A"
+          "time_at_station" : "14:07:30",
+          "train_no" : "6045"
         },
         {
           "color" : "#0084D8",
@@ -1035,8 +337,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "17:03:30",
-          "train_no" : "6059B"
+          "time_at_station" : "15:42:30",
+          "train_no" : "6053"
         },
         {
           "color" : "#0084D8",
@@ -1045,8 +347,260 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "17:26:30",
-          "train_no" : "6061A"
+          "time_at_station" : "16:56:30",
+          "train_no" : "6061"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "18:07:30",
+          "train_no" : "6069"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "18:20:30",
+          "train_no" : "6071"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "18:51:30",
+          "train_no" : "6073"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "KPB",
+          "dest_station_name" : "KAMPUNGBANDAN VIA PSE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-KAMPUNGBANDAN VIA PSE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "21:32:30",
+          "train_no" : "6085"
+        }
+      ]
+    },
+    {
+      "dest_station" : "JAKK",
+      "dest_station_name" : "JAKARTAKOTA",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-JAKARTAKOTA",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "20:50:30",
+          "train_no" : "6089"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-JAKARTAKOTA",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "22:24:30",
+          "train_no" : "6091"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-JAKARTAKOTA",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "23:27:30",
+          "train_no" : "6093"
+        }
+      ]
+    },
+    {
+      "dest_station" : "AK",
+      "dest_station_name" : "ANGKE",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "04:23:30",
+          "train_no" : "5025"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "05:06:30",
+          "train_no" : "5031"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "06:24:30",
+          "train_no" : "5039"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "07:08:30",
+          "train_no" : "5047"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "08:30:30",
+          "train_no" : "5059"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "09:06:30",
+          "train_no" : "5063"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "11:48:30",
+          "train_no" : "5087A"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "12:53:30",
+          "train_no" : "5093"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "13:42:30",
+          "train_no" : "5101"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "13:54:30",
+          "train_no" : "5105"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "14:35:30",
+          "train_no" : "5111"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "15:22:30",
+          "train_no" : "5119"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "16:11:30",
+          "train_no" : "5127"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "16:33:30",
+          "train_no" : "5131"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "17:46:30",
+          "train_no" : "5143"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "19:29:30",
+          "train_no" : "5155"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "AK",
+          "dest_station_name" : "ANGKE",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-ANGKE",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "21:07:30",
+          "train_no" : "5167"
         }
       ]
     },
@@ -1061,8 +615,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "04:33:30",
-          "train_no" : "5505C"
+          "time_at_station" : "04:17:30",
+          "train_no" : "5505"
         },
         {
           "color" : "#0084D8",
@@ -1071,8 +625,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "04:49:30",
-          "train_no" : "5507C"
+          "time_at_station" : "04:35:30",
+          "train_no" : "5507"
         },
         {
           "color" : "#0084D8",
@@ -1081,8 +635,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "05:24:30",
-          "train_no" : "5509C"
+          "time_at_station" : "05:20:30",
+          "train_no" : "5511"
         },
         {
           "color" : "#0084D8",
@@ -1091,8 +645,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "05:38:30",
-          "train_no" : "5511D"
+          "time_at_station" : "05:51:30",
+          "train_no" : "5515"
         },
         {
           "color" : "#0084D8",
@@ -1101,8 +655,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:50:30",
-          "train_no" : "5517C"
+          "time_at_station" : "06:02:30",
+          "train_no" : "5517"
         },
         {
           "color" : "#0084D8",
@@ -1111,8 +665,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:15:30",
-          "train_no" : "5519D"
+          "time_at_station" : "06:37:30",
+          "train_no" : "5521"
         },
         {
           "color" : "#0084D8",
@@ -1121,8 +675,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:55:30",
-          "train_no" : "5063D"
+          "time_at_station" : "06:52:30",
+          "train_no" : "5523"
         },
         {
           "color" : "#0084D8",
@@ -1131,8 +685,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "08:31:30",
-          "train_no" : "5069D"
+          "time_at_station" : "07:34:30",
+          "train_no" : "5527"
         },
         {
           "color" : "#0084D8",
@@ -1141,8 +695,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "08:50:30",
-          "train_no" : "5527C"
+          "time_at_station" : "09:33:30",
+          "train_no" : "5539"
         },
         {
           "color" : "#0084D8",
@@ -1151,8 +705,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "09:05:30",
-          "train_no" : "5073C"
+          "time_at_station" : "10:49:30",
+          "train_no" : "5077"
         },
         {
           "color" : "#0084D8",
@@ -1161,8 +715,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "09:51:30",
-          "train_no" : "5531D"
+          "time_at_station" : "11:22:30",
+          "train_no" : "5547"
         },
         {
           "color" : "#0084D8",
@@ -1171,8 +725,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "11:19:30",
-          "train_no" : "5539C"
+          "time_at_station" : "12:42:30",
+          "train_no" : "5553"
         },
         {
           "color" : "#0084D8",
@@ -1181,8 +735,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "11:48:30",
-          "train_no" : "5541D"
+          "time_at_station" : "15:11:30",
+          "train_no" : "5117"
         },
         {
           "color" : "#0084D8",
@@ -1191,8 +745,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "12:25:30",
-          "train_no" : "5543C"
+          "time_at_station" : "16:47:30",
+          "train_no" : "5133"
         },
         {
           "color" : "#0084D8",
@@ -1201,8 +755,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "12:43:30",
-          "train_no" : "5109C"
+          "time_at_station" : "17:32:30",
+          "train_no" : "5575"
         },
         {
           "color" : "#0084D8",
@@ -1211,8 +765,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "13:25:30",
-          "train_no" : "5547C"
+          "time_at_station" : "19:02:30",
+          "train_no" : "5585"
         },
         {
           "color" : "#0084D8",
@@ -1221,8 +775,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "13:41:30",
-          "train_no" : "5119D"
+          "time_at_station" : "19:46:30",
+          "train_no" : "5589"
         },
         {
           "color" : "#0084D8",
@@ -1231,8 +785,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "13:59:30",
-          "train_no" : "5549C"
+          "time_at_station" : "20:09:30",
+          "train_no" : "5591"
         },
         {
           "color" : "#0084D8",
@@ -1241,8 +795,8 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "14:44:30",
-          "train_no" : "5553C"
+          "time_at_station" : "20:36:30",
+          "train_no" : "5165"
         },
         {
           "color" : "#0084D8",
@@ -1251,337 +805,443 @@
           "line_name" : "Commuter Line Cikarang",
           "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "16:31:30",
-          "train_no" : "5147D"
+          "time_at_station" : "22:01:30",
+          "train_no" : "5173"
+        }
+      ]
+    },
+    {
+      "dest_station" : "MRI",
+      "dest_station_name" : "MANGGARAI",
+      "trains" : [
+        {
+          "color" : "#0084D8",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "CIKARANG-MANGGARAI",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "00:01:30",
+          "train_no" : "5187"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "route" : "CIKARANG-MANGGARAI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "17:46:30",
-          "train_no" : "5159C"
+          "time_at_station" : "22:49:30",
+          "train_no" : "5181"
         },
         {
           "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
+          "dest_station" : "MRI",
+          "dest_station_name" : "MANGGARAI",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
+          "route" : "CIKARANG-MANGGARAI",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "18:01:30",
-          "train_no" : "5565D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "18:19:30",
-          "train_no" : "5567C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:28:30",
-          "train_no" : "5575D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "19:51:30",
-          "train_no" : "5577C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "20:02:30",
-          "train_no" : "5179C"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:01:30",
-          "train_no" : "5581D"
-        },
-        {
-          "color" : "#0084D8",
-          "dest_station" : "KPB",
-          "dest_station_name" : "KAMPUNGBANDAN VIA MRI",
-          "line_name" : "Commuter Line Cikarang",
-          "route" : "CIKARANG-KAMPUNGBANDAN VIA MRI",
-          "station_name" : "CIBITUNG",
-          "time_at_station" : "21:34:30",
-          "train_no" : "5191C"
+          "time_at_station" : "23:01:30",
+          "train_no" : "5185"
         }
       ]
     },
     {
       "dest_station" : "CKR",
-      "dest_station_name" : "CIKARANG VIA MRI",
+      "dest_station_name" : "CIKARANG",
       "trains" : [
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "00:14:00",
-          "train_no" : "6082C"
+          "time_at_station" : "00:54:00",
+          "train_no" : "5176"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "00:38:00",
-          "train_no" : "5194C"
+          "time_at_station" : "01:02:00",
+          "train_no" : "5178"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "BEKASI-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "06:16:00",
-          "train_no" : "5018C"
+          "time_at_station" : "04:36:00",
+          "train_no" : "5000"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "MANGGARAI-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:07:00",
-          "train_no" : "6002C"
+          "time_at_station" : "04:55:30",
+          "train_no" : "5002"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "07:28:00",
-          "train_no" : "6004D"
+          "time_at_station" : "05:25:00",
+          "train_no" : "5500"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "MANGGARAI-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "10:16:00",
-          "train_no" : "6016C"
+          "time_at_station" : "05:32:00",
+          "train_no" : "5010"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "MANGGARAI-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "11:33:00",
-          "train_no" : "6020C"
+          "time_at_station" : "05:50:00",
+          "train_no" : "5016"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "JAKARTAKOTA-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "11:49:00",
-          "train_no" : "5074C"
+          "time_at_station" : "06:25:00",
+          "train_no" : "5504"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "12:27:00",
-          "train_no" : "5084D"
+          "time_at_station" : "06:39:00",
+          "train_no" : "5506"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "12:40:00",
-          "train_no" : "6024D"
+          "time_at_station" : "06:50:00",
+          "train_no" : "5026"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "13:26:00",
-          "train_no" : "6028D"
+          "time_at_station" : "07:27:00",
+          "train_no" : "5510"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "14:54:00",
-          "train_no" : "6036D"
+          "time_at_station" : "08:02:00",
+          "train_no" : "5032"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "15:11:00",
-          "train_no" : "6038C"
+          "time_at_station" : "08:28:00",
+          "train_no" : "5518"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "15:32:00",
-          "train_no" : "5112C"
+          "time_at_station" : "08:43:00",
+          "train_no" : "5036"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "16:28:00",
-          "train_no" : "5122D"
+          "time_at_station" : "09:23:00",
+          "train_no" : "5524"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "16:57:00",
-          "train_no" : "6048C"
+          "time_at_station" : "10:29:00",
+          "train_no" : "5050"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "18:26:00",
-          "train_no" : "6054C"
+          "time_at_station" : "10:46:00",
+          "train_no" : "5052"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "18:47:00",
-          "train_no" : "6056C"
+          "time_at_station" : "10:53:00",
+          "train_no" : "5054"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "19:41:00",
-          "train_no" : "6060C"
+          "time_at_station" : "11:18:00",
+          "train_no" : "5538"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "20:33:00",
-          "train_no" : "5158C"
+          "time_at_station" : "12:51:00",
+          "train_no" : "5544"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "21:04:00",
-          "train_no" : "6066C"
+          "time_at_station" : "14:08:00",
+          "train_no" : "5086"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "23:00:00",
-          "train_no" : "5182C"
+          "time_at_station" : "14:42:00",
+          "train_no" : "5552"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "23:07:00",
-          "train_no" : "6078C"
+          "time_at_station" : "15:28:00",
+          "train_no" : "5096"
         },
         {
           "color" : "#0084D8",
           "dest_station" : "CKR",
-          "dest_station_name" : "CIKARANG VIA MRI",
+          "dest_station_name" : "CIKARANG",
           "line_name" : "Commuter Line Cikarang",
-          "route" : "KAMPUNGBANDAN-CIKARANG VIA MRI",
+          "route" : "ANGKE-CIKARANG",
           "station_name" : "CIBITUNG",
-          "time_at_station" : "23:56:00",
-          "train_no" : "6080C"
+          "time_at_station" : "15:57:00",
+          "train_no" : "5100"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "16:08:00",
+          "train_no" : "5560"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "16:31:00",
+          "train_no" : "5562"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "16:42:00",
+          "train_no" : "5108"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "18:10:00",
+          "train_no" : "5570"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "18:33:00",
+          "train_no" : "5128"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "19:17:00",
+          "train_no" : "5574"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "19:53:00",
+          "train_no" : "5142"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "20:38:00",
+          "train_no" : "5148"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "21:11:00",
+          "train_no" : "5150"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "21:30:00",
+          "train_no" : "5152"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "21:50:00",
+          "train_no" : "5588"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "22:08:00",
+          "train_no" : "5590"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "ANGKE-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "22:23:00",
+          "train_no" : "5160"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "22:42:00",
+          "train_no" : "5592"
+        },
+        {
+          "color" : "#0084D8",
+          "dest_station" : "CKR",
+          "dest_station_name" : "CIKARANG",
+          "line_name" : "Commuter Line Cikarang",
+          "route" : "KAMPUNGBANDAN-CIKARANG",
+          "station_name" : "CIBITUNG",
+          "time_at_station" : "23:25:00",
+          "train_no" : "5596"
         }
       ]
     }
   ],
-  "timestamp" : 1794990184
+  "timestamp" : 1796389476
 }

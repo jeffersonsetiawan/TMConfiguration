@@ -18,7 +18,7 @@
         "line" : 1,
         "station_id" : "KLDB",
         "station_name" : "Klender Baru",
-        "time" : 1,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 1,
         "station_id" : "CUK",
         "station_name" : "Cakung",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -38,7 +38,7 @@
         "line" : 1,
         "station_id" : "KRI",
         "station_name" : "Kranji",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -48,7 +48,7 @@
         "line" : 1,
         "station_id" : "BKS",
         "station_name" : "Bekasi",
-        "time" : 5,
+        "time" : 4,
         "transit" : false
       }
     ]

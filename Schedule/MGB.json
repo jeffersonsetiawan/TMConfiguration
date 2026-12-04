@@ -1,1148 +1,128 @@
 {
   "data" : [
     {
-      "dest_station" : "BOO",
-      "dest_station_name" : "BOGOR",
+      "dest_station" : "DP",
+      "dest_station_name" : "DEPOK",
       "trains" : [
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:27:00",
-          "train_no" : "1150F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:34:00",
-          "train_no" : "1152"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:42:00",
-          "train_no" : "1154"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:46:00",
-          "train_no" : "1156A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:57:00",
-          "train_no" : "1158A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:22:00",
-          "train_no" : "1164"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:31:00",
-          "train_no" : "1166"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:35:00",
-          "train_no" : "1168"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:39:00",
-          "train_no" : "1170"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:47:00",
+          "time_at_station" : "07:44:30",
           "train_no" : "1172"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:59:00",
-          "train_no" : "1176"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:09:00",
+          "time_at_station" : "08:03:30",
           "train_no" : "1178"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:15:00",
-          "train_no" : "1180"
+          "time_at_station" : "09:10:30",
+          "train_no" : "1196"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:26:00",
-          "train_no" : "1182"
+          "time_at_station" : "09:55:30",
+          "train_no" : "1208F"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:34:00",
-          "train_no" : "1186"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:41:00",
-          "train_no" : "1188"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:50:00",
-          "train_no" : "1190"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:00:00",
-          "train_no" : "1194"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:24:00",
-          "train_no" : "1200"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:28:00",
-          "train_no" : "1202"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:45:00",
-          "train_no" : "1206"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:01:00",
-          "train_no" : "1210"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:05:00",
+          "time_at_station" : "10:03:30",
           "train_no" : "1212"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:11:00",
+          "time_at_station" : "10:11:30",
           "train_no" : "1214"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:20:00",
-          "train_no" : "1216"
+          "time_at_station" : "10:31:30",
+          "train_no" : "1220"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:38:00",
-          "train_no" : "1222"
+          "time_at_station" : "12:14:30",
+          "train_no" : "1250"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:50:00",
-          "train_no" : "1226"
+          "time_at_station" : "21:57:30",
+          "train_no" : "1400"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:02:00",
-          "train_no" : "1230"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:26:00",
-          "train_no" : "1236"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:30:00",
-          "train_no" : "1238"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:39:00",
-          "train_no" : "1242"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:45:00",
-          "train_no" : "1244"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:55:00",
-          "train_no" : "1248A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:06:00",
-          "train_no" : "1250A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:11:00",
-          "train_no" : "1252A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:32:00",
-          "train_no" : "1260"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:39:00",
-          "train_no" : "1262"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:50:00",
-          "train_no" : "1266"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:59:00",
-          "train_no" : "1268"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:20:00",
-          "train_no" : "1272"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:29:00",
-          "train_no" : "1276"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:34:00",
-          "train_no" : "1278"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:44:00",
-          "train_no" : "1282"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:56:00",
-          "train_no" : "1286"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:05:00",
-          "train_no" : "1290"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:30:00",
-          "train_no" : "1296"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:41:00",
-          "train_no" : "1300"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:46:00",
-          "train_no" : "1302"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:56:00",
-          "train_no" : "1306"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:04:00",
-          "train_no" : "1308"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:09:00",
-          "train_no" : "1310"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:15:00",
-          "train_no" : "1312"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:25:00",
-          "train_no" : "1314"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:43:00",
-          "train_no" : "1322"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:53:00",
-          "train_no" : "1326"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:59:00",
-          "train_no" : "1328"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:05:00",
-          "train_no" : "1330"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:14:00",
-          "train_no" : "1332"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:19:00",
-          "train_no" : "1334"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:31:00",
-          "train_no" : "1336A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:42:00",
-          "train_no" : "1340"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:47:00",
-          "train_no" : "1342A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:51:00",
-          "train_no" : "1344A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:58:00",
-          "train_no" : "1346A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:07:00",
-          "train_no" : "1348"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:14:00",
-          "train_no" : "1350"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:22:00",
-          "train_no" : "1352"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:26:00",
-          "train_no" : "1354"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:41:00",
-          "train_no" : "1356"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:49:00",
-          "train_no" : "1358"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:57:00",
-          "train_no" : "1360"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:02:00",
-          "train_no" : "1362"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:08:00",
-          "train_no" : "1364"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:12:00",
-          "train_no" : "1366"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:19:00",
-          "train_no" : "1368"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:29:00",
-          "train_no" : "1370"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:39:00",
-          "train_no" : "1374F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:51:00",
-          "train_no" : "1376"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:55:00",
-          "train_no" : "1378"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:03:00",
-          "train_no" : "1380"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:12:00",
-          "train_no" : "1382"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:21:00",
-          "train_no" : "1384"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:28:00",
-          "train_no" : "1386"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:33:00",
-          "train_no" : "1388"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:39:00",
-          "train_no" : "1390"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:47:00",
-          "train_no" : "1392"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:06:00",
-          "train_no" : "1396"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:15:00",
-          "train_no" : "1398"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:30:00",
+          "time_at_station" : "22:11:30",
           "train_no" : "1404"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:34:00",
-          "train_no" : "1406"
+          "time_at_station" : "22:31:30",
+          "train_no" : "1410"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
+          "dest_station" : "DP",
+          "dest_station_name" : "DEPOK",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
+          "route" : "JAKARTAKOTA-DEPOK",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:43:00",
-          "train_no" : "1408"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:51:00",
-          "train_no" : "1410A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:00:00",
-          "train_no" : "1412A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:04:00",
-          "train_no" : "1414A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:08:00",
-          "train_no" : "1416A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:25:00",
-          "train_no" : "1418"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:32:00",
-          "train_no" : "1420"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:41:00",
-          "train_no" : "1422"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:53:00",
-          "train_no" : "1426F"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:59:00",
-          "train_no" : "1428"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:03:00",
+          "time_at_station" : "23:33:30",
           "train_no" : "1430"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:09:00",
-          "train_no" : "1432"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:18:00",
-          "train_no" : "1434"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:25:00",
-          "train_no" : "1436"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:35:00",
-          "train_no" : "1438"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:51:00",
-          "train_no" : "1442"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:08:00",
-          "train_no" : "1446"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:16:00",
-          "train_no" : "1448"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:27:00",
-          "train_no" : "1452"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:53:30",
-          "train_no" : "1458"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:06:00",
-          "train_no" : "1460"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:21:00",
-          "train_no" : "1462"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:41:00",
-          "train_no" : "1468"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "BOO",
-          "dest_station_name" : "BOGOR",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-BOGOR",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:56:00",
-          "train_no" : "1470"
         }
       ]
     },
@@ -1157,8 +137,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "00:27:00",
-          "train_no" : "1469"
+          "time_at_station" : "00:00:00",
+          "train_no" : "1443"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "00:37:00",
+          "train_no" : "1449"
         },
         {
           "color" : "#E30A16",
@@ -1167,8 +157,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "04:54:00",
-          "train_no" : "1151"
+          "time_at_station" : "04:57:00",
+          "train_no" : "1125"
         },
         {
           "color" : "#E30A16",
@@ -1177,8 +167,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "04:59:00",
-          "train_no" : "1153F"
+          "time_at_station" : "05:02:00",
+          "train_no" : "1127"
         },
         {
           "color" : "#E30A16",
@@ -1187,8 +177,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:09:00",
-          "train_no" : "1155"
+          "time_at_station" : "05:12:00",
+          "train_no" : "1129"
         },
         {
           "color" : "#E30A16",
@@ -1198,7 +188,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "05:19:00",
-          "train_no" : "1157"
+          "train_no" : "1131"
         },
         {
           "color" : "#E30A16",
@@ -1208,7 +198,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "05:24:00",
-          "train_no" : "1159"
+          "train_no" : "1133"
         },
         {
           "color" : "#E30A16",
@@ -1217,8 +207,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:34:00",
-          "train_no" : "1161"
+          "time_at_station" : "05:29:00",
+          "train_no" : "1137"
         },
         {
           "color" : "#E30A16",
@@ -1227,8 +217,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:39:00",
-          "train_no" : "1163F"
+          "time_at_station" : "05:36:00",
+          "train_no" : "1139"
         },
         {
           "color" : "#E30A16",
@@ -1237,8 +227,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:44:00",
-          "train_no" : "1165"
+          "time_at_station" : "05:40:00",
+          "train_no" : "1143"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:49:00",
+          "train_no" : "1145"
         },
         {
           "color" : "#E30A16",
@@ -1247,18 +247,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:51:00",
-          "train_no" : "1167"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:55:00",
-          "train_no" : "1169"
+          "time_at_station" : "05:53:00",
+          "train_no" : "1147"
         },
         {
           "color" : "#E30A16",
@@ -1268,7 +258,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "06:04:00",
-          "train_no" : "1171"
+          "train_no" : "1149F"
         },
         {
           "color" : "#E30A16",
@@ -1277,8 +267,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:10:00",
-          "train_no" : "1173"
+          "time_at_station" : "06:08:00",
+          "train_no" : "1151"
         },
         {
           "color" : "#E30A16",
@@ -1287,7 +277,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:14:00",
+          "time_at_station" : "06:16:00",
           "train_no" : "1501"
         },
         {
@@ -1297,8 +287,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:19:00",
-          "train_no" : "1175"
+          "time_at_station" : "06:20:00",
+          "train_no" : "1155"
         },
         {
           "color" : "#E30A16",
@@ -1307,18 +297,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:26:00",
-          "train_no" : "1177"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:33:00",
-          "train_no" : "1179"
+          "time_at_station" : "06:28:00",
+          "train_no" : "1157"
         },
         {
           "color" : "#E30A16",
@@ -1327,8 +307,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOJONGGEDE-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:41:00",
-          "train_no" : "1181"
+          "time_at_station" : "06:39:00",
+          "train_no" : "1159"
         },
         {
           "color" : "#E30A16",
@@ -1337,8 +317,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:45:00",
-          "train_no" : "1183"
+          "time_at_station" : "06:44:00",
+          "train_no" : "1161"
         },
         {
           "color" : "#E30A16",
@@ -1347,18 +327,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:54:00",
-          "train_no" : "1185"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOJONGGEDE-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:01:00",
-          "train_no" : "1187"
+          "time_at_station" : "06:52:30",
+          "train_no" : "1163"
         },
         {
           "color" : "#E30A16",
@@ -1367,8 +337,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:06:00",
-          "train_no" : "1189"
+          "time_at_station" : "07:00:00",
+          "train_no" : "1165"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOJONGGEDE-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:05:00",
+          "train_no" : "1167"
         },
         {
           "color" : "#E30A16",
@@ -1378,7 +358,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "07:10:00",
-          "train_no" : "1191"
+          "train_no" : "1169"
         },
         {
           "color" : "#E30A16",
@@ -1387,7 +367,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:16:00",
+          "time_at_station" : "07:15:00",
           "train_no" : "1503"
         },
         {
@@ -1397,8 +377,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:24:00",
-          "train_no" : "1193"
+          "time_at_station" : "07:20:00",
+          "train_no" : "1173"
         },
         {
           "color" : "#E30A16",
@@ -1407,8 +387,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:28:00",
-          "train_no" : "1195F"
+          "time_at_station" : "07:30:00",
+          "train_no" : "1175F"
         },
         {
           "color" : "#E30A16",
@@ -1417,8 +397,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:37:00",
-          "train_no" : "1197"
+          "time_at_station" : "07:35:00",
+          "train_no" : "1177"
         },
         {
           "color" : "#E30A16",
@@ -1427,8 +407,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:43:00",
-          "train_no" : "1199F"
+          "time_at_station" : "07:40:00",
+          "train_no" : "1179"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:50:00",
+          "train_no" : "1181"
         },
         {
           "color" : "#E30A16",
@@ -1437,8 +427,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:56:00",
-          "train_no" : "1203"
+          "time_at_station" : "07:57:00",
+          "train_no" : "1183"
         },
         {
           "color" : "#E30A16",
@@ -1447,8 +437,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:00:00",
-          "train_no" : "1205"
+          "time_at_station" : "08:02:00",
+          "train_no" : "1185"
         },
         {
           "color" : "#E30A16",
@@ -1457,8 +447,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:06:00",
-          "train_no" : "1207"
+          "time_at_station" : "08:09:00",
+          "train_no" : "1187"
         },
         {
           "color" : "#E30A16",
@@ -1467,8 +457,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:10:00",
-          "train_no" : "1209"
+          "time_at_station" : "08:18:00",
+          "train_no" : "1189"
         },
         {
           "color" : "#E30A16",
@@ -1477,7 +467,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:16:00",
+          "time_at_station" : "08:24:00",
           "train_no" : "1505"
         },
         {
@@ -1487,18 +477,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:22:00",
-          "train_no" : "1211A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:26:00",
-          "train_no" : "1213A"
+          "time_at_station" : "08:31:00",
+          "train_no" : "1191"
         },
         {
           "color" : "#E30A16",
@@ -1508,7 +488,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "08:36:00",
-          "train_no" : "1215A"
+          "train_no" : "1193"
         },
         {
           "color" : "#E30A16",
@@ -1518,7 +498,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "08:41:00",
-          "train_no" : "1217A"
+          "train_no" : "1195"
         },
         {
           "color" : "#E30A16",
@@ -1527,8 +507,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:48:00",
-          "train_no" : "1219"
+          "time_at_station" : "08:46:00",
+          "train_no" : "1197"
         },
         {
           "color" : "#E30A16",
@@ -1537,8 +517,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:01:00",
-          "train_no" : "1225"
+          "time_at_station" : "08:54:00",
+          "train_no" : "1199"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:59:00",
+          "train_no" : "1201"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:04:00",
+          "train_no" : "1203"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:10:00",
+          "train_no" : "1205"
         },
         {
           "color" : "#E30A16",
@@ -1547,7 +557,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:07:00",
+          "time_at_station" : "09:19:00",
           "train_no" : "1507"
         },
         {
@@ -1557,8 +567,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:13:00",
-          "train_no" : "1227"
+          "time_at_station" : "09:24:00",
+          "train_no" : "1207F"
         },
         {
           "color" : "#E30A16",
@@ -1567,8 +577,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:22:00",
-          "train_no" : "1229"
+          "time_at_station" : "09:31:00",
+          "train_no" : "1209"
         },
         {
           "color" : "#E30A16",
@@ -1577,8 +587,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:29:00",
-          "train_no" : "1231"
+          "time_at_station" : "09:35:00",
+          "train_no" : "1211"
         },
         {
           "color" : "#E30A16",
@@ -1587,18 +597,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:33:00",
-          "train_no" : "1233"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:37:00",
-          "train_no" : "1235"
+          "time_at_station" : "09:43:00",
+          "train_no" : "1213"
         },
         {
           "color" : "#E30A16",
@@ -1608,7 +608,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "09:54:00",
-          "train_no" : "1239"
+          "train_no" : "1215"
         },
         {
           "color" : "#E30A16",
@@ -1617,8 +617,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:58:00",
-          "train_no" : "1241"
+          "time_at_station" : "09:59:00",
+          "train_no" : "1217"
         },
         {
           "color" : "#E30A16",
@@ -1627,8 +627,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:03:00",
-          "train_no" : "1243"
+          "time_at_station" : "10:05:00",
+          "train_no" : "1219"
         },
         {
           "color" : "#E30A16",
@@ -1637,8 +637,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:07:00",
-          "train_no" : "1245"
+          "time_at_station" : "10:10:00",
+          "train_no" : "1221"
         },
         {
           "color" : "#E30A16",
@@ -1647,18 +647,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:13:00",
-          "train_no" : "1247"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:23:00",
-          "train_no" : "1251"
+          "time_at_station" : "10:17:00",
+          "train_no" : "1223"
         },
         {
           "color" : "#E30A16",
@@ -1667,7 +657,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:32:00",
+          "time_at_station" : "10:25:00",
           "train_no" : "1509"
         },
         {
@@ -1677,8 +667,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:38:00",
-          "train_no" : "1253"
+          "time_at_station" : "10:30:00",
+          "train_no" : "1225"
         },
         {
           "color" : "#E30A16",
@@ -1687,8 +677,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:43:00",
-          "train_no" : "1255"
+          "time_at_station" : "10:37:00",
+          "train_no" : "1227"
         },
         {
           "color" : "#E30A16",
@@ -1697,8 +687,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:08:00",
-          "train_no" : "1263"
+          "time_at_station" : "10:42:00",
+          "train_no" : "1229F"
         },
         {
           "color" : "#E30A16",
@@ -1707,8 +697,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:16:00",
-          "train_no" : "1265"
+          "time_at_station" : "10:53:00",
+          "train_no" : "1233"
         },
         {
           "color" : "#E30A16",
@@ -1717,8 +707,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:27:00",
-          "train_no" : "1269"
+          "time_at_station" : "10:59:00",
+          "train_no" : "1235"
         },
         {
           "color" : "#E30A16",
@@ -1727,8 +717,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:32:00",
-          "train_no" : "1271"
+          "time_at_station" : "11:04:00",
+          "train_no" : "1237"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:11:00",
+          "train_no" : "1239"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:23:00",
+          "train_no" : "1241"
         },
         {
           "color" : "#E30A16",
@@ -1737,7 +747,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:37:00",
+          "time_at_station" : "11:28:00",
           "train_no" : "1511"
         },
         {
@@ -1747,8 +757,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:46:00",
-          "train_no" : "1275"
+          "time_at_station" : "11:33:00",
+          "train_no" : "1243"
         },
         {
           "color" : "#E30A16",
@@ -1757,8 +767,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:56:00",
-          "train_no" : "1279"
+          "time_at_station" : "11:42:00",
+          "train_no" : "1245"
         },
         {
           "color" : "#E30A16",
@@ -1767,8 +777,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:00:00",
-          "train_no" : "1281"
+          "time_at_station" : "11:47:00",
+          "train_no" : "1247"
         },
         {
           "color" : "#E30A16",
@@ -1777,8 +787,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:16:00",
-          "train_no" : "1285"
+          "time_at_station" : "11:54:00",
+          "train_no" : "1249"
         },
         {
           "color" : "#E30A16",
@@ -1787,8 +797,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:26:00",
-          "train_no" : "1289"
+          "time_at_station" : "11:59:00",
+          "train_no" : "1251"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:09:00",
+          "train_no" : "1253"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:15:00",
+          "train_no" : "1255"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:24:00",
+          "train_no" : "1257"
         },
         {
           "color" : "#E30A16",
@@ -1797,7 +837,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:38:00",
+          "time_at_station" : "12:35:00",
           "train_no" : "1513"
         },
         {
@@ -1807,8 +847,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:40:00",
+          "train_no" : "1259"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
           "time_at_station" : "12:48:00",
-          "train_no" : "1295"
+          "train_no" : "1261"
         },
         {
           "color" : "#E30A16",
@@ -1817,8 +867,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:01:00",
-          "train_no" : "1299"
+          "time_at_station" : "12:54:00",
+          "train_no" : "1263"
         },
         {
           "color" : "#E30A16",
@@ -1827,8 +877,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:09:00",
-          "train_no" : "1303"
+          "time_at_station" : "13:08:00",
+          "train_no" : "1267"
         },
         {
           "color" : "#E30A16",
@@ -1838,7 +888,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "13:13:00",
-          "train_no" : "1305"
+          "train_no" : "1269"
         },
         {
           "color" : "#E30A16",
@@ -1847,38 +897,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:24:00",
-          "train_no" : "1309"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:28:00",
-          "train_no" : "1311A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:33:00",
-          "train_no" : "1313"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:48:00",
-          "train_no" : "1315A"
+          "time_at_station" : "13:30:00",
+          "train_no" : "1273"
         },
         {
           "color" : "#E30A16",
@@ -1887,8 +907,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:53:00",
-          "train_no" : "1515A"
+          "time_at_station" : "13:35:00",
+          "train_no" : "1515"
         },
         {
           "color" : "#E30A16",
@@ -1897,8 +917,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:58:00",
-          "train_no" : "1317A"
+          "time_at_station" : "13:41:00",
+          "train_no" : "1275"
         },
         {
           "color" : "#E30A16",
@@ -1907,8 +927,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:18:00",
-          "train_no" : "1325"
+          "time_at_station" : "13:52:00",
+          "train_no" : "1277"
         },
         {
           "color" : "#E30A16",
@@ -1917,8 +937,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:31:00",
-          "train_no" : "1329"
+          "time_at_station" : "13:56:00",
+          "train_no" : "1279"
         },
         {
           "color" : "#E30A16",
@@ -1927,8 +947,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:36:00",
-          "train_no" : "1331"
+          "time_at_station" : "14:04:00",
+          "train_no" : "1281"
         },
         {
           "color" : "#E30A16",
@@ -1937,18 +957,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:41:00",
-          "train_no" : "1333"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:51:00",
-          "train_no" : "1335"
+          "time_at_station" : "14:11:00",
+          "train_no" : "1283"
         },
         {
           "color" : "#E30A16",
@@ -1957,8 +967,38 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:56:00",
-          "train_no" : "1337"
+          "time_at_station" : "14:19:00",
+          "train_no" : "1285"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:24:00",
+          "train_no" : "1287"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:34:00",
+          "train_no" : "1289"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:44:00",
+          "train_no" : "1291"
         },
         {
           "color" : "#E30A16",
@@ -1967,7 +1007,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:02:00",
+          "time_at_station" : "14:49:00",
           "train_no" : "1517"
         },
         {
@@ -1977,8 +1017,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:06:00",
-          "train_no" : "1339"
+          "time_at_station" : "14:54:00",
+          "train_no" : "1293"
         },
         {
           "color" : "#E30A16",
@@ -1987,8 +1027,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:15:00",
-          "train_no" : "1343"
+          "time_at_station" : "14:59:00",
+          "train_no" : "1295"
         },
         {
           "color" : "#E30A16",
@@ -1997,28 +1037,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:19:00",
-          "train_no" : "1345"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:24:00",
-          "train_no" : "1347"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:35:00",
-          "train_no" : "1349"
+          "time_at_station" : "15:04:00",
+          "train_no" : "1297"
         },
         {
           "color" : "#E30A16",
@@ -2027,8 +1047,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:40:00",
-          "train_no" : "1351"
+          "time_at_station" : "15:12:00",
+          "train_no" : "1299"
         },
         {
           "color" : "#E30A16",
@@ -2037,18 +1057,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:47:00",
-          "train_no" : "1353"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "DEPOK-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:55:00",
-          "train_no" : "1355"
+          "time_at_station" : "15:20:00",
+          "train_no" : "1301"
         },
         {
           "color" : "#E30A16",
@@ -2057,8 +1067,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:01:00",
-          "train_no" : "1357"
+          "time_at_station" : "15:28:00",
+          "train_no" : "1303"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:39:00",
+          "train_no" : "1305"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:44:00",
+          "train_no" : "1307"
         },
         {
           "color" : "#E30A16",
@@ -2067,7 +1097,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:10:00",
+          "time_at_station" : "15:54:00",
           "train_no" : "1519"
         },
         {
@@ -2077,8 +1107,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:14:00",
-          "train_no" : "1359"
+          "time_at_station" : "15:59:00",
+          "train_no" : "1309"
         },
         {
           "color" : "#E30A16",
@@ -2087,8 +1117,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:20:00",
-          "train_no" : "1361"
+          "time_at_station" : "16:04:00",
+          "train_no" : "1311"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:11:00",
+          "train_no" : "1313"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:21:00",
+          "train_no" : "1315"
         },
         {
           "color" : "#E30A16",
@@ -2098,7 +1148,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "16:28:00",
-          "train_no" : "1363"
+          "train_no" : "1317"
         },
         {
           "color" : "#E30A16",
@@ -2107,48 +1157,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:33:00",
-          "train_no" : "1365"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:45:00",
-          "train_no" : "1367"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:49:00",
-          "train_no" : "1369"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:54:00",
-          "train_no" : "1371"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:03:00",
-          "train_no" : "1373"
+          "time_at_station" : "16:38:00",
+          "train_no" : "1319"
         },
         {
           "color" : "#E30A16",
@@ -2157,8 +1167,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "DEPOK-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:14:00",
-          "train_no" : "1377F"
+          "time_at_station" : "16:43:00",
+          "train_no" : "1321"
         },
         {
           "color" : "#E30A16",
@@ -2167,7 +1177,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:22:00",
+          "time_at_station" : "16:50:00",
           "train_no" : "1521"
         },
         {
@@ -2177,8 +1187,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:26:00",
-          "train_no" : "1379"
+          "time_at_station" : "16:55:00",
+          "train_no" : "1323"
         },
         {
           "color" : "#E30A16",
@@ -2187,8 +1197,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:30:00",
-          "train_no" : "1381"
+          "time_at_station" : "17:00:00",
+          "train_no" : "1461A"
         },
         {
           "color" : "#E30A16",
@@ -2197,8 +1207,48 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:37:00",
-          "train_no" : "1383"
+          "time_at_station" : "17:09:00",
+          "train_no" : "1325"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:15:00",
+          "train_no" : "1327"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:19:00",
+          "train_no" : "1329"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:24:00",
+          "train_no" : "1331"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:35:00",
+          "train_no" : "1333"
         },
         {
           "color" : "#E30A16",
@@ -2208,7 +1258,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "17:41:00",
-          "train_no" : "1385"
+          "train_no" : "1335"
         },
         {
           "color" : "#E30A16",
@@ -2218,27 +1268,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "17:50:00",
-          "train_no" : "1387"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:56:00",
-          "train_no" : "1389"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:00:00",
-          "train_no" : "1391A"
+          "train_no" : "1337"
         },
         {
           "color" : "#E30A16",
@@ -2247,7 +1277,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:11:00",
+          "time_at_station" : "17:57:00",
           "train_no" : "1523"
         },
         {
@@ -2257,8 +1287,28 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:15:00",
-          "train_no" : "1393"
+          "time_at_station" : "18:01:00",
+          "train_no" : "1339"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:11:00",
+          "train_no" : "1341"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "BOGOR-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:18:00",
+          "train_no" : "1343"
         },
         {
           "color" : "#E30A16",
@@ -2268,7 +1318,7 @@
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
           "time_at_station" : "18:26:00",
-          "train_no" : "1397A"
+          "train_no" : "1345"
         },
         {
           "color" : "#E30A16",
@@ -2277,8 +1327,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:34:00",
-          "train_no" : "1399"
+          "time_at_station" : "18:31:00",
+          "train_no" : "1347"
         },
         {
           "color" : "#E30A16",
@@ -2287,8 +1337,18 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:41:00",
-          "train_no" : "1401"
+          "time_at_station" : "18:36:00",
+          "train_no" : "1349"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "DEPOK-JAKARTAKOTA",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:42:00",
+          "train_no" : "1351F"
         },
         {
           "color" : "#E30A16",
@@ -2297,8 +1357,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:57:00",
-          "train_no" : "1405"
+          "time_at_station" : "18:53:00",
+          "train_no" : "1353"
         },
         {
           "color" : "#E30A16",
@@ -2307,28 +1367,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:01:00",
-          "train_no" : "1407"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:09:00",
-          "train_no" : "1409"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:14:00",
-          "train_no" : "1411"
+          "time_at_station" : "19:03:00",
+          "train_no" : "1355"
         },
         {
           "color" : "#E30A16",
@@ -2337,7 +1377,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:22:00",
+          "time_at_station" : "19:07:00",
           "train_no" : "1525"
         },
         {
@@ -2347,8 +1387,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:32:00",
-          "train_no" : "1413"
+          "time_at_station" : "19:11:00",
+          "train_no" : "1357"
         },
         {
           "color" : "#E30A16",
@@ -2357,8 +1397,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:38:00",
-          "train_no" : "1415"
+          "time_at_station" : "19:15:00",
+          "train_no" : "1359"
         },
         {
           "color" : "#E30A16",
@@ -2367,8 +1407,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:51:00",
-          "train_no" : "1419"
+          "time_at_station" : "19:21:00",
+          "train_no" : "1361"
         },
         {
           "color" : "#E30A16",
@@ -2377,8 +1417,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:01:00",
-          "train_no" : "1421"
+          "time_at_station" : "19:27:00",
+          "train_no" : "1363"
         },
         {
           "color" : "#E30A16",
@@ -2387,8 +1427,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:07:00",
-          "train_no" : "1423"
+          "time_at_station" : "19:36:00",
+          "train_no" : "1365"
         },
         {
           "color" : "#E30A16",
@@ -2397,8 +1437,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:11:00",
-          "train_no" : "1425"
+          "time_at_station" : "19:40:00",
+          "train_no" : "1367"
         },
         {
           "color" : "#E30A16",
@@ -2407,8 +1447,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:25:00",
-          "train_no" : "1429F"
+          "time_at_station" : "19:54:00",
+          "train_no" : "1371"
         },
         {
           "color" : "#E30A16",
@@ -2417,7 +1457,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:32:00",
+          "time_at_station" : "20:00:00",
           "train_no" : "1527"
         },
         {
@@ -2427,8 +1467,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:36:00",
-          "train_no" : "1431"
+          "time_at_station" : "20:05:00",
+          "train_no" : "1373"
         },
         {
           "color" : "#E30A16",
@@ -2437,8 +1477,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:42:00",
-          "train_no" : "1433"
+          "time_at_station" : "20:17:00",
+          "train_no" : "1377"
         },
         {
           "color" : "#E30A16",
@@ -2447,8 +1487,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:46:00",
-          "train_no" : "1435"
+          "time_at_station" : "20:22:00",
+          "train_no" : "1379"
         },
         {
           "color" : "#E30A16",
@@ -2457,8 +1497,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:02:00",
-          "train_no" : "1437"
+          "time_at_station" : "20:34:00",
+          "train_no" : "1383"
         },
         {
           "color" : "#E30A16",
@@ -2467,8 +1507,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:10:00",
-          "train_no" : "1439"
+          "time_at_station" : "20:39:00",
+          "train_no" : "1385"
         },
         {
           "color" : "#E30A16",
@@ -2477,8 +1517,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:22:00",
-          "train_no" : "1443"
+          "time_at_station" : "20:52:00",
+          "train_no" : "1387"
         },
         {
           "color" : "#E30A16",
@@ -2487,7 +1527,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:44:00",
+          "time_at_station" : "20:59:00",
           "train_no" : "1529"
         },
         {
@@ -2497,8 +1537,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:48:00",
-          "train_no" : "1447"
+          "time_at_station" : "21:10:00",
+          "train_no" : "1393"
         },
         {
           "color" : "#E30A16",
@@ -2507,8 +1547,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:52:00",
-          "train_no" : "1449"
+          "time_at_station" : "21:24:00",
+          "train_no" : "1395"
         },
         {
           "color" : "#E30A16",
@@ -2517,8 +1557,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "21:59:00",
-          "train_no" : "1451"
+          "time_at_station" : "21:29:00",
+          "train_no" : "1397"
         },
         {
           "color" : "#E30A16",
@@ -2527,8 +1567,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:20:00",
-          "train_no" : "1455"
+          "time_at_station" : "21:34:00",
+          "train_no" : "1399"
         },
         {
           "color" : "#E30A16",
@@ -2537,8 +1577,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:31:00",
-          "train_no" : "1457A"
+          "time_at_station" : "21:39:00",
+          "train_no" : "1401"
         },
         {
           "color" : "#E30A16",
@@ -2547,18 +1587,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:37:00",
-          "train_no" : "1459A"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "JAKK",
-          "dest_station_name" : "JAKARTAKOTA",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "BOGOR-JAKARTAKOTA",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:48:00",
-          "train_no" : "1461A"
+          "time_at_station" : "21:51:00",
+          "train_no" : "1403"
         },
         {
           "color" : "#E30A16",
@@ -2567,7 +1597,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:12:00",
+          "time_at_station" : "22:01:00",
           "train_no" : "1531"
         },
         {
@@ -2577,8 +1607,8 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:17:00",
-          "train_no" : "1465"
+          "time_at_station" : "22:11:00",
+          "train_no" : "1409"
         },
         {
           "color" : "#E30A16",
@@ -2587,154 +1617,78 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:33:00",
-          "train_no" : "1467"
-        }
-      ]
-    },
-    {
-      "dest_station" : "DP",
-      "dest_station_name" : "DEPOK",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:55:00",
-          "train_no" : "1174"
+          "time_at_station" : "22:19:00",
+          "train_no" : "1411"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:29:30",
-          "train_no" : "1184"
+          "time_at_station" : "22:29:00",
+          "train_no" : "1415"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:54:00",
-          "train_no" : "1192F"
+          "time_at_station" : "22:43:00",
+          "train_no" : "1421"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:08:30",
-          "train_no" : "1196F"
+          "time_at_station" : "22:53:00",
+          "train_no" : "1423"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:56:30",
-          "train_no" : "1208F"
+          "time_at_station" : "23:07:00",
+          "train_no" : "1427"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "NAMBO-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:32:30",
-          "train_no" : "1220F"
+          "time_at_station" : "23:13:00",
+          "train_no" : "1533"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:45:30",
-          "train_no" : "1224"
+          "time_at_station" : "23:23:00",
+          "train_no" : "1431"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
+          "dest_station" : "JAKK",
+          "dest_station_name" : "JAKARTAKOTA",
           "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
+          "route" : "BOGOR-JAKARTAKOTA",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:53:30",
-          "train_no" : "1228"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:06:30",
-          "train_no" : "1232"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "10:33:30",
-          "train_no" : "1240"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "19:25:30",
-          "train_no" : "1402"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:21:30",
-          "train_no" : "1450"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "22:46:30",
-          "train_no" : "1456"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "DP",
-          "dest_station_name" : "DEPOK",
-          "line_name" : "Commuter Line Bogor",
-          "route" : "JAKARTAKOTA-DEPOK",
-          "station_name" : "MANGGA BESAR",
-          "time_at_station" : "23:36:00",
-          "train_no" : "1466"
+          "time_at_station" : "23:32:00",
+          "train_no" : "1435"
         }
       ]
     },
@@ -2749,7 +1703,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "05:21:00",
+          "time_at_station" : "05:34:30",
           "train_no" : "1504"
         },
         {
@@ -2759,7 +1713,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "06:17:00",
+          "time_at_station" : "06:19:30",
           "train_no" : "1506"
         },
         {
@@ -2769,7 +1723,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "07:46:00",
+          "time_at_station" : "07:34:30",
           "train_no" : "1508"
         },
         {
@@ -2779,7 +1733,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "08:49:00",
+          "time_at_station" : "08:41:30",
           "train_no" : "1510"
         },
         {
@@ -2789,7 +1743,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "09:42:00",
+          "time_at_station" : "09:42:30",
           "train_no" : "1512"
         },
         {
@@ -2799,7 +1753,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "11:00:00",
+          "time_at_station" : "10:46:30",
           "train_no" : "1514"
         },
         {
@@ -2809,7 +1763,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "12:03:00",
+          "time_at_station" : "11:53:30",
           "train_no" : "1516"
         },
         {
@@ -2819,7 +1773,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "13:15:00",
+          "time_at_station" : "13:01:30",
           "train_no" : "1518"
         },
         {
@@ -2829,7 +1783,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "14:20:00",
+          "time_at_station" : "14:01:30",
           "train_no" : "1520"
         },
         {
@@ -2839,7 +1793,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "15:27:00",
+          "time_at_station" : "15:09:30",
           "train_no" : "1522"
         },
         {
@@ -2849,7 +1803,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "16:33:00",
+          "time_at_station" : "16:08:30",
           "train_no" : "1524"
         },
         {
@@ -2859,7 +1813,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "17:47:00",
+          "time_at_station" : "17:06:30",
           "train_no" : "1526"
         },
         {
@@ -2869,7 +1823,7 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "18:58:00",
+          "time_at_station" : "18:11:30",
           "train_no" : "1528"
         },
         {
@@ -2879,11 +1833,1307 @@
           "line_name" : "Commuter Line Bogor",
           "route" : "JAKARTAKOTA-NAMBO",
           "station_name" : "MANGGA BESAR",
-          "time_at_station" : "20:16:00",
+          "time_at_station" : "19:06:30",
           "train_no" : "1530"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:06:30",
+          "train_no" : "1532"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "NMO",
+          "dest_station_name" : "NAMBO",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-NAMBO",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:21:30",
+          "train_no" : "1534"
+        }
+      ]
+    },
+    {
+      "dest_station" : "BOO",
+      "dest_station_name" : "BOGOR",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "00:01:30",
+          "train_no" : "1436"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "04:43:30",
+          "train_no" : "1120"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:06:30",
+          "train_no" : "1122"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:17:30",
+          "train_no" : "1126"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:23:30",
+          "train_no" : "1128"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:39:30",
+          "train_no" : "1132"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:44:30",
+          "train_no" : "1134"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:49:30",
+          "train_no" : "1138"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "05:59:30",
+          "train_no" : "1140"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:07:30",
+          "train_no" : "1142"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:15:30",
+          "train_no" : "1146"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:25:30",
+          "train_no" : "1150F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:35:30",
+          "train_no" : "1152"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:41:30",
+          "train_no" : "1154"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:50:30",
+          "train_no" : "1156"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "06:55:30",
+          "train_no" : "1158"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:03:30",
+          "train_no" : "1160"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:07:30",
+          "train_no" : "1162"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:16:30",
+          "train_no" : "1164"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:24:30",
+          "train_no" : "1166"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:38:30",
+          "train_no" : "1170"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:49:30",
+          "train_no" : "1174"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "07:55:30",
+          "train_no" : "1176F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:11:30",
+          "train_no" : "1180"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:15:30",
+          "train_no" : "1182"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:19:30",
+          "train_no" : "1184"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:23:30",
+          "train_no" : "1186"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:32:30",
+          "train_no" : "1188"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "08:56:30",
+          "train_no" : "1192"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:06:30",
+          "train_no" : "1194"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:14:30",
+          "train_no" : "1198"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:23:30",
+          "train_no" : "1200"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:29:30",
+          "train_no" : "1202"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:35:30",
+          "train_no" : "1204"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:47:30",
+          "train_no" : "1206"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "09:59:30",
+          "train_no" : "1210"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "10:15:30",
+          "train_no" : "1216"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "10:23:00",
+          "train_no" : "1218"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "10:35:30",
+          "train_no" : "1222"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "10:39:30",
+          "train_no" : "1224"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "10:53:30",
+          "train_no" : "1226"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:01:30",
+          "train_no" : "1228"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:09:30",
+          "train_no" : "1230F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:20:30",
+          "train_no" : "1234"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:25:30",
+          "train_no" : "1236"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:30:30",
+          "train_no" : "1238"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:38:30",
+          "train_no" : "1240"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:43:30",
+          "train_no" : "1242"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "11:48:30",
+          "train_no" : "1244"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:03:30",
+          "train_no" : "1246"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:09:30",
+          "train_no" : "1248"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:19:30",
+          "train_no" : "1252"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:29:30",
+          "train_no" : "1254"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:38:30",
+          "train_no" : "1256"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:44:30",
+          "train_no" : "1258"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "12:56:30",
+          "train_no" : "1260"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "13:08:30",
+          "train_no" : "1262"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "13:18:30",
+          "train_no" : "1264"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "13:28:30",
+          "train_no" : "1268"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "13:36:30",
+          "train_no" : "1270"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "13:51:30",
+          "train_no" : "1274"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:06:30",
+          "train_no" : "1276"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:11:30",
+          "train_no" : "1278"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:17:30",
+          "train_no" : "1280"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:28:30",
+          "train_no" : "1282"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:33:30",
+          "train_no" : "1284"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:39:30",
+          "train_no" : "1286"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:44:30",
+          "train_no" : "1288"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "14:54:30",
+          "train_no" : "1290"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:04:30",
+          "train_no" : "1292"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:18:30",
+          "train_no" : "1294"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:25:30",
+          "train_no" : "1296"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:33:30",
+          "train_no" : "1298"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:38:30",
+          "train_no" : "1300"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:44:30",
+          "train_no" : "1302"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "15:50:30",
+          "train_no" : "1304"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:00:30",
+          "train_no" : "1306"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:18:00",
+          "train_no" : "1308"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:22:30",
+          "train_no" : "1310"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:30:30",
+          "train_no" : "1312"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:34:30",
+          "train_no" : "1314"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:43:30",
+          "train_no" : "1316"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:49:30",
+          "train_no" : "1318"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "16:59:30",
+          "train_no" : "1320"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:16:30",
+          "train_no" : "1322"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:21:30",
+          "train_no" : "1324"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:29:30",
+          "train_no" : "1326"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:34:00",
+          "train_no" : "1462A"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:38:30",
+          "train_no" : "1328"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:46:30",
+          "train_no" : "1330"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:51:30",
+          "train_no" : "1332"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "17:56:30",
+          "train_no" : "1334"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:06:30",
+          "train_no" : "1336"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:20:30",
+          "train_no" : "1338"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:24:30",
+          "train_no" : "1340"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:35:30",
+          "train_no" : "1342"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:39:30",
+          "train_no" : "1344"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:45:30",
+          "train_no" : "1346"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "18:57:30",
+          "train_no" : "1348"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:14:30",
+          "train_no" : "1350F"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:19:30",
+          "train_no" : "1354"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:26:30",
+          "train_no" : "1356"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:30:30",
+          "train_no" : "1358"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:40:30",
+          "train_no" : "1360"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:44:30",
+          "train_no" : "1362"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "19:51:30",
+          "train_no" : "1364"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:10:30",
+          "train_no" : "1368"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:19:30",
+          "train_no" : "1370"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:30:30",
+          "train_no" : "1372"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:36:30",
+          "train_no" : "1374"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:40:30",
+          "train_no" : "1376"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:48:30",
+          "train_no" : "1378"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "20:56:30",
+          "train_no" : "1380"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:02:30",
+          "train_no" : "1384"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:07:30",
+          "train_no" : "1386"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:12:30",
+          "train_no" : "1388"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:32:30",
+          "train_no" : "1394"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:44:30",
+          "train_no" : "1396"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "21:49:30",
+          "train_no" : "1398"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "22:03:30",
+          "train_no" : "1402"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "22:21:30",
+          "train_no" : "1406"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "22:39:30",
+          "train_no" : "1412"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "22:49:30",
+          "train_no" : "1416"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "23:02:30",
+          "train_no" : "1422"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "23:13:30",
+          "train_no" : "1424"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "23:27:30",
+          "train_no" : "1428"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "BOO",
+          "dest_station_name" : "BOGOR",
+          "line_name" : "Commuter Line Bogor",
+          "route" : "JAKARTAKOTA-BOGOR",
+          "station_name" : "MANGGA BESAR",
+          "time_at_station" : "23:46:30",
+          "train_no" : "1432"
         }
       ]
     }
   ],
-  "timestamp" : 1794990199
+  "timestamp" : 1796389504
 }

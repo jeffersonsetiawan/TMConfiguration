@@ -68,7 +68,7 @@
         "line" : 2,
         "station_id" : "POC",
         "station_name" : "Pondok Cina",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -78,7 +78,7 @@
         "line" : 2,
         "station_id" : "UI",
         "station_name" : "Universitas Indonesia",
-        "time" : 4,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -88,7 +88,7 @@
         "line" : 2,
         "station_id" : "UP",
         "station_name" : "Universitas Pancasila",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -98,7 +98,7 @@
         "line" : 2,
         "station_id" : "LNA",
         "station_name" : "Lenteng Agung",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -108,7 +108,7 @@
         "line" : 2,
         "station_id" : "TNT",
         "station_name" : "Tanjung Barat",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -118,7 +118,7 @@
         "line" : 2,
         "station_id" : "PSM",
         "station_name" : "Pasar Minggu",
-        "time" : 7,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -128,7 +128,7 @@
         "line" : 2,
         "station_id" : "PSMB",
         "station_name" : "Pasar Minggu Baru",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       }
     ]

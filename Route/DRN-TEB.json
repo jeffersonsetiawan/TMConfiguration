@@ -18,7 +18,7 @@
         "line" : 2,
         "station_id" : "CW",
         "station_name" : "Cawang",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 2,
         "station_id" : "TEB",
         "station_name" : "Tebet",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       }
     ]

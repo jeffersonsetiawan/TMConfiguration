@@ -48,7 +48,7 @@
         "line" : 7,
         "station_id" : "GW",
         "station_name" : "Gawok",
-        "time" : 6,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -58,7 +58,7 @@
         "line" : 7,
         "station_id" : "PWS",
         "station_name" : "Purwosari",
-        "time" : 8,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -68,7 +68,7 @@
         "line" : 7,
         "station_id" : "SLO",
         "station_name" : "Solo Balapan",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -78,7 +78,7 @@
         "line" : 7,
         "station_id" : "SK",
         "station_name" : "Solo Jebres",
-        "time" : 6,
+        "time" : 5,
         "transit" : false
       }
     ]

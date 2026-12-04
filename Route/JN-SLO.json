@@ -68,7 +68,7 @@
         "line" : 0,
         "station_id" : "BBN",
         "station_name" : "Brambanan",
-        "time" : 8,
+        "time" : 9,
         "transit" : false
       },
       {
@@ -78,7 +78,7 @@
         "line" : 7,
         "station_id" : "SWT",
         "station_name" : "Srowot",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -118,7 +118,7 @@
         "line" : 7,
         "station_id" : "GW",
         "station_name" : "Gawok",
-        "time" : 6,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -128,7 +128,7 @@
         "line" : 7,
         "station_id" : "PWS",
         "station_name" : "Purwosari",
-        "time" : 8,
+        "time" : 7,
         "transit" : false
       },
       {
@@ -138,7 +138,7 @@
         "line" : 7,
         "station_id" : "SLO",
         "station_name" : "Solo Balapan",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       }
     ]

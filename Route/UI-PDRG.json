@@ -18,7 +18,7 @@
         "line" : 2,
         "station_id" : "POC",
         "station_name" : "Pondok Cina",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -58,7 +58,7 @@
         "line" : 21,
         "station_id" : "PDRG",
         "station_name" : "Pondok Rajeg",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       }
     ]

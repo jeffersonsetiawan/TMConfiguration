@@ -18,7 +18,7 @@
         "line" : 2,
         "station_id" : "PSMB",
         "station_name" : "Pasar Minggu Baru",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -28,7 +28,7 @@
         "line" : 2,
         "station_id" : "PSM",
         "station_name" : "Pasar Minggu",
-        "time" : 6,
+        "time" : 4,
         "transit" : false
       }
     ]

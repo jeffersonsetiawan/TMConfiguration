@@ -1,532 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "THB",
-      "dest_station_name" : "TANAHABANG",
-      "trains" : [
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "04:19:00",
-          "train_no" : "1621D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "04:37:00",
-          "train_no" : "1625D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "04:56:00",
-          "train_no" : "1629D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "05:17:00",
-          "train_no" : "1633D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "05:36:00",
-          "train_no" : "1637D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "06:00:00",
-          "train_no" : "1641D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "06:19:00",
-          "train_no" : "1645D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "06:38:00",
-          "train_no" : "1649D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "06:59:00",
-          "train_no" : "1653D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "07:20:00",
-          "train_no" : "1657D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "07:41:00",
-          "train_no" : "1661D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "08:01:00",
-          "train_no" : "1665D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "08:21:00",
-          "train_no" : "1669D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "08:40:00",
-          "train_no" : "1673D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "09:02:00",
-          "train_no" : "1677D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "09:23:00",
-          "train_no" : "1681D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "09:46:00",
-          "train_no" : "1685D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "09:59:00",
-          "train_no" : "1689D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "10:25:00",
-          "train_no" : "1693D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "10:46:00",
-          "train_no" : "1701D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "11:20:00",
-          "train_no" : "1703D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "11:45:00",
-          "train_no" : "1707D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "12:00:00",
-          "train_no" : "1711D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "12:21:00",
-          "train_no" : "1715D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "12:50:00",
-          "train_no" : "1719D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "13:10:00",
-          "train_no" : "1723D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "13:30:00",
-          "train_no" : "1725D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "13:50:00",
-          "train_no" : "1729D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "14:16:00",
-          "train_no" : "1733D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "14:30:00",
-          "train_no" : "1737D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "14:51:00",
-          "train_no" : "1741D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "15:10:00",
-          "train_no" : "1745D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "15:28:00",
-          "train_no" : "1749D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "15:49:00",
-          "train_no" : "1753D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "16:09:00",
-          "train_no" : "1757D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "16:28:00",
-          "train_no" : "1761D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "16:50:00",
-          "train_no" : "1765D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "17:13:00",
-          "train_no" : "1769D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "17:25:00",
-          "train_no" : "1771D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "17:48:00",
-          "train_no" : "1775D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "18:08:00",
-          "train_no" : "1779D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "18:28:00",
-          "train_no" : "1783D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "18:49:00",
-          "train_no" : "1787D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "19:09:00",
-          "train_no" : "1791D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "19:40:00",
-          "train_no" : "1795D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "20:01:00",
-          "train_no" : "1799D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "20:23:00",
-          "train_no" : "1801D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "20:45:00",
-          "train_no" : "1805D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "21:08:00",
-          "train_no" : "1809D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "21:29:00",
-          "train_no" : "1813D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "21:41:00",
-          "train_no" : "1815D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "THB",
-          "dest_station_name" : "TANAHABANG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "RANGKASBITUNG-TANAHABANG",
-          "station_name" : "MAJA",
-          "time_at_station" : "22:24:00",
-          "train_no" : "1819D"
-        }
-      ]
-    },
-    {
       "dest_station" : "PRP",
       "dest_station_name" : "PARUNGPANJANG",
       "trains" : [
@@ -537,8 +11,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-PARUNGPANJANG",
           "station_name" : "MAJA",
-          "time_at_station" : "22:56:00",
-          "train_no" : "1823"
+          "time_at_station" : "22:58:00",
+          "train_no" : "1811"
         },
         {
           "color" : "#93ca3e",
@@ -547,8 +21,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-PARUNGPANJANG",
           "station_name" : "MAJA",
-          "time_at_station" : "23:53:00",
-          "train_no" : "1831"
+          "time_at_station" : "23:54:00",
+          "train_no" : "1815"
         }
       ]
     },
@@ -564,7 +38,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
           "time_at_station" : "00:22:00",
-          "train_no" : "1814D"
+          "train_no" : "1798"
         },
         {
           "color" : "#16812B",
@@ -573,8 +47,18 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "00:39:00",
-          "train_no" : "1816D"
+          "time_at_station" : "00:33:00",
+          "train_no" : "1800"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "RK",
+          "dest_station_name" : "RANGKASBITUNG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "TANAHABANG-RANGKASBITUNG",
+          "station_name" : "MAJA",
+          "time_at_station" : "00:53:00",
+          "train_no" : "1804"
         },
         {
           "color" : "#16812B",
@@ -584,7 +68,7 @@
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "MAJA",
           "time_at_station" : "04:42:00",
-          "train_no" : "1602D"
+          "train_no" : "1600"
         },
         {
           "color" : "#93ca3e",
@@ -593,8 +77,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "PARUNGPANJANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "05:03:00",
-          "train_no" : "1606A"
+          "time_at_station" : "05:05:00",
+          "train_no" : "1602"
         },
         {
           "color" : "#16812B",
@@ -603,8 +87,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "SERPONG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "05:43:00",
-          "train_no" : "1610D"
+          "time_at_station" : "05:44:00",
+          "train_no" : "1604"
         },
         {
           "color" : "#16812B",
@@ -613,8 +97,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "06:10:00",
-          "train_no" : "1614D"
+          "time_at_station" : "06:11:00",
+          "train_no" : "1608"
         },
         {
           "color" : "#16812B",
@@ -623,8 +107,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "06:31:00",
-          "train_no" : "1616D"
+          "time_at_station" : "06:33:00",
+          "train_no" : "1610"
         },
         {
           "color" : "#16812B",
@@ -633,8 +117,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "06:45:00",
-          "train_no" : "1618D"
+          "time_at_station" : "06:46:00",
+          "train_no" : "1612"
         },
         {
           "color" : "#16812B",
@@ -643,8 +127,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "07:08:00",
-          "train_no" : "1622D"
+          "time_at_station" : "07:13:00",
+          "train_no" : "1616"
         },
         {
           "color" : "#16812B",
@@ -653,8 +137,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "07:27:00",
-          "train_no" : "1626D"
+          "time_at_station" : "07:33:00",
+          "train_no" : "1620"
         },
         {
           "color" : "#16812B",
@@ -663,8 +147,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "07:47:00",
-          "train_no" : "1630D"
+          "time_at_station" : "07:53:00",
+          "train_no" : "1624"
         },
         {
           "color" : "#16812B",
@@ -673,8 +157,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "08:10:00",
-          "train_no" : "1634D"
+          "time_at_station" : "08:13:00",
+          "train_no" : "1628"
         },
         {
           "color" : "#16812B",
@@ -683,8 +167,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "08:30:00",
-          "train_no" : "1638D"
+          "time_at_station" : "08:33:00",
+          "train_no" : "1632"
         },
         {
           "color" : "#16812B",
@@ -693,8 +177,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "08:49:00",
-          "train_no" : "1642D"
+          "time_at_station" : "08:53:00",
+          "train_no" : "1636"
         },
         {
           "color" : "#16812B",
@@ -703,8 +187,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "09:10:00",
-          "train_no" : "1646D"
+          "time_at_station" : "09:14:00",
+          "train_no" : "1640"
         },
         {
           "color" : "#16812B",
@@ -713,8 +197,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "09:32:00",
-          "train_no" : "1650D"
+          "time_at_station" : "09:34:00",
+          "train_no" : "1644"
         },
         {
           "color" : "#16812B",
@@ -723,8 +207,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "09:52:00",
-          "train_no" : "1654D"
+          "time_at_station" : "09:58:00",
+          "train_no" : "1648"
         },
         {
           "color" : "#16812B",
@@ -733,8 +217,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "10:09:00",
-          "train_no" : "1658D"
+          "time_at_station" : "10:20:00",
+          "train_no" : "1652"
         },
         {
           "color" : "#16812B",
@@ -743,8 +227,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "10:31:00",
-          "train_no" : "1662D"
+          "time_at_station" : "10:40:00",
+          "train_no" : "1656"
         },
         {
           "color" : "#16812B",
@@ -753,8 +237,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "10:51:00",
-          "train_no" : "1666D"
+          "time_at_station" : "11:00:00",
+          "train_no" : "1660"
         },
         {
           "color" : "#16812B",
@@ -763,8 +247,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "11:11:00",
-          "train_no" : "1670D"
+          "time_at_station" : "11:20:00",
+          "train_no" : "1664"
         },
         {
           "color" : "#16812B",
@@ -773,8 +257,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "11:32:00",
-          "train_no" : "1674D"
+          "time_at_station" : "11:40:00",
+          "train_no" : "1668"
         },
         {
           "color" : "#16812B",
@@ -783,8 +267,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "11:53:00",
-          "train_no" : "1678D"
+          "time_at_station" : "12:00:00",
+          "train_no" : "1672"
         },
         {
           "color" : "#16812B",
@@ -793,8 +277,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "12:14:00",
-          "train_no" : "1682D"
+          "time_at_station" : "12:22:00",
+          "train_no" : "1676"
         },
         {
           "color" : "#16812B",
@@ -803,8 +287,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "12:37:00",
-          "train_no" : "1686D"
+          "time_at_station" : "12:42:00",
+          "train_no" : "1680"
         },
         {
           "color" : "#16812B",
@@ -813,8 +297,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "12:53:00",
-          "train_no" : "1690D"
+          "time_at_station" : "13:00:00",
+          "train_no" : "1682"
         },
         {
           "color" : "#16812B",
@@ -823,8 +307,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "13:14:00",
-          "train_no" : "1694D"
+          "time_at_station" : "13:26:00",
+          "train_no" : "1686"
         },
         {
           "color" : "#16812B",
@@ -833,8 +317,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "13:38:00",
-          "train_no" : "1702D"
+          "time_at_station" : "13:50:00",
+          "train_no" : "1690"
         },
         {
           "color" : "#16812B",
@@ -843,8 +327,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "14:09:00",
-          "train_no" : "1704D"
+          "time_at_station" : "14:15:00",
+          "train_no" : "1694"
         },
         {
           "color" : "#16812B",
@@ -853,8 +337,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "14:36:00",
-          "train_no" : "1708D"
+          "time_at_station" : "14:42:00",
+          "train_no" : "1698"
         },
         {
           "color" : "#16812B",
@@ -863,8 +347,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "14:52:00",
-          "train_no" : "1712D"
+          "time_at_station" : "15:06:00",
+          "train_no" : "1700"
         },
         {
           "color" : "#16812B",
@@ -873,8 +357,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "15:13:00",
-          "train_no" : "1716D"
+          "time_at_station" : "15:19:00",
+          "train_no" : "1702"
         },
         {
           "color" : "#16812B",
@@ -883,8 +367,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "15:32:00",
-          "train_no" : "1718D"
+          "time_at_station" : "15:42:00",
+          "train_no" : "1706"
         },
         {
           "color" : "#16812B",
@@ -893,8 +377,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "15:51:00",
-          "train_no" : "1722D"
+          "time_at_station" : "16:02:00",
+          "train_no" : "1710"
         },
         {
           "color" : "#16812B",
@@ -903,8 +387,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "16:04:00",
-          "train_no" : "1724D"
+          "time_at_station" : "16:23:00",
+          "train_no" : "1714"
         },
         {
           "color" : "#16812B",
@@ -913,8 +397,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "16:29:00",
-          "train_no" : "1728D"
+          "time_at_station" : "16:36:00",
+          "train_no" : "1716"
         },
         {
           "color" : "#16812B",
@@ -923,8 +407,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "16:53:00",
-          "train_no" : "1732D"
+          "time_at_station" : "16:59:00",
+          "train_no" : "1720"
         },
         {
           "color" : "#16812B",
@@ -933,8 +417,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "17:06:00",
-          "train_no" : "1736D"
+          "time_at_station" : "17:23:00",
+          "train_no" : "1724"
         },
         {
           "color" : "#16812B",
@@ -943,8 +427,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "17:32:00",
-          "train_no" : "1740D"
+          "time_at_station" : "17:43:00",
+          "train_no" : "1728"
         },
         {
           "color" : "#16812B",
@@ -953,8 +437,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "17:52:00",
-          "train_no" : "1744D"
+          "time_at_station" : "18:03:00",
+          "train_no" : "1732"
         },
         {
           "color" : "#16812B",
@@ -963,8 +447,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "18:12:00",
-          "train_no" : "1748D"
+          "time_at_station" : "18:23:00",
+          "train_no" : "1736"
         },
         {
           "color" : "#16812B",
@@ -973,8 +457,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "18:31:00",
-          "train_no" : "1752D"
+          "time_at_station" : "18:43:00",
+          "train_no" : "1740"
         },
         {
           "color" : "#16812B",
@@ -983,8 +467,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "18:50:00",
-          "train_no" : "1756D"
+          "time_at_station" : "19:04:00",
+          "train_no" : "1744"
         },
         {
           "color" : "#16812B",
@@ -993,8 +477,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "19:10:00",
-          "train_no" : "1760D"
+          "time_at_station" : "19:23:00",
+          "train_no" : "1748"
         },
         {
           "color" : "#16812B",
@@ -1003,8 +487,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "19:31:00",
-          "train_no" : "1764D"
+          "time_at_station" : "19:43:00",
+          "train_no" : "1752"
         },
         {
           "color" : "#16812B",
@@ -1013,18 +497,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "19:50:00",
-          "train_no" : "1768D"
-        },
-        {
-          "color" : "#16812B",
-          "dest_station" : "RK",
-          "dest_station_name" : "RANGKASBITUNG",
-          "line_name" : "Commuter Line Rangkasbitung",
-          "route" : "TANAHABANG-RANGKASBITUNG",
-          "station_name" : "MAJA",
-          "time_at_station" : "20:13:00",
-          "train_no" : "1770D"
+          "time_at_station" : "20:10:00",
+          "train_no" : "1756"
         },
         {
           "color" : "#16812B",
@@ -1034,7 +508,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
           "time_at_station" : "20:30:00",
-          "train_no" : "1774D"
+          "train_no" : "1760"
         },
         {
           "color" : "#16812B",
@@ -1043,8 +517,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "20:52:00",
-          "train_no" : "1778D"
+          "time_at_station" : "20:50:00",
+          "train_no" : "1764"
         },
         {
           "color" : "#16812B",
@@ -1053,8 +527,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "21:10:00",
-          "train_no" : "1782D"
+          "time_at_station" : "21:12:00",
+          "train_no" : "1768"
         },
         {
           "color" : "#16812B",
@@ -1063,8 +537,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "21:32:00",
-          "train_no" : "1786D"
+          "time_at_station" : "21:33:00",
+          "train_no" : "1772"
         },
         {
           "color" : "#16812B",
@@ -1074,7 +548,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
           "time_at_station" : "21:46:00",
-          "train_no" : "1790D"
+          "train_no" : "1774"
         },
         {
           "color" : "#16812B",
@@ -1083,8 +557,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "22:12:00",
-          "train_no" : "1792D"
+          "time_at_station" : "22:06:00",
+          "train_no" : "1778"
         },
         {
           "color" : "#16812B",
@@ -1094,7 +568,7 @@
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
           "time_at_station" : "22:33:00",
-          "train_no" : "1794D"
+          "train_no" : "1782"
         },
         {
           "color" : "#16812B",
@@ -1103,8 +577,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "23:00:00",
-          "train_no" : "1798D"
+          "time_at_station" : "22:48:00",
+          "train_no" : "1784"
         },
         {
           "color" : "#16812B",
@@ -1113,8 +587,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "23:18:00",
-          "train_no" : "1802D"
+          "time_at_station" : "23:04:00",
+          "train_no" : "1786"
         },
         {
           "color" : "#16812B",
@@ -1123,8 +597,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "23:30:00",
-          "train_no" : "1804D"
+          "time_at_station" : "23:33:00",
+          "train_no" : "1792"
         },
         {
           "color" : "#16812B",
@@ -1133,8 +607,534 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "TANAHABANG-RANGKASBITUNG",
           "station_name" : "MAJA",
-          "time_at_station" : "23:58:00",
-          "train_no" : "1810D"
+          "time_at_station" : "23:47:00",
+          "train_no" : "1794"
+        }
+      ]
+    },
+    {
+      "dest_station" : "THB",
+      "dest_station_name" : "TANAHABANG",
+      "trains" : [
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "04:17:00",
+          "train_no" : "1615"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "04:36:00",
+          "train_no" : "1619"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "04:56:00",
+          "train_no" : "1623"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "05:16:00",
+          "train_no" : "1627"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "05:36:00",
+          "train_no" : "1631"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "05:56:00",
+          "train_no" : "1635"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "06:16:00",
+          "train_no" : "1639"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "06:36:00",
+          "train_no" : "1643"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "07:02:00",
+          "train_no" : "1647"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "07:23:00",
+          "train_no" : "1651"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "07:43:00",
+          "train_no" : "1655"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "08:03:00",
+          "train_no" : "1659"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "08:23:00",
+          "train_no" : "1663"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "08:44:00",
+          "train_no" : "1667"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "09:04:00",
+          "train_no" : "1671"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "09:26:00",
+          "train_no" : "1675"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "09:46:00",
+          "train_no" : "1679"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "10:04:00",
+          "train_no" : "1681"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "10:30:00",
+          "train_no" : "1685"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "10:54:00",
+          "train_no" : "1689"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "11:19:00",
+          "train_no" : "1693"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "11:36:00",
+          "train_no" : "1695"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "12:06:00",
+          "train_no" : "1699"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "12:32:00",
+          "train_no" : "1703"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "12:56:00",
+          "train_no" : "1707"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "13:16:00",
+          "train_no" : "1713"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "13:32:00",
+          "train_no" : "1715"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "13:49:00",
+          "train_no" : "1717"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "14:12:00",
+          "train_no" : "1721"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "14:25:00",
+          "train_no" : "1723"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "14:45:00",
+          "train_no" : "1727"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "15:14:00",
+          "train_no" : "1733"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "15:34:00",
+          "train_no" : "1737"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "15:56:00",
+          "train_no" : "1741"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "16:16:00",
+          "train_no" : "1745"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "16:36:00",
+          "train_no" : "1749"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "16:56:00",
+          "train_no" : "1753"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "17:14:00",
+          "train_no" : "1755"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "17:34:00",
+          "train_no" : "1759"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "17:54:00",
+          "train_no" : "1763"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "18:14:00",
+          "train_no" : "1767"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "18:34:00",
+          "train_no" : "1771"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "18:54:00",
+          "train_no" : "1775"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "19:14:00",
+          "train_no" : "1779"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "19:35:00",
+          "train_no" : "1783"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "19:56:00",
+          "train_no" : "1787"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "20:16:00",
+          "train_no" : "1789"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "20:34:00",
+          "train_no" : "1791"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "21:00:00",
+          "train_no" : "1795"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "21:20:00",
+          "train_no" : "1799"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "21:44:00",
+          "train_no" : "1803"
+        },
+        {
+          "color" : "#16812B",
+          "dest_station" : "THB",
+          "dest_station_name" : "TANAHABANG",
+          "line_name" : "Commuter Line Rangkasbitung",
+          "route" : "RANGKASBITUNG-TANAHABANG",
+          "station_name" : "MAJA",
+          "time_at_station" : "22:19:00",
+          "train_no" : "1805"
         }
       ]
     },
@@ -1149,8 +1149,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "MAJA",
-          "time_at_station" : "21:56:00",
-          "train_no" : "1817D"
+          "time_at_station" : "22:32:00",
+          "train_no" : "1807"
         },
         {
           "color" : "#16812B",
@@ -1159,8 +1159,8 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "MAJA",
-          "time_at_station" : "22:41:00",
-          "train_no" : "1821D"
+          "time_at_station" : "22:45:00",
+          "train_no" : "1809"
         },
         {
           "color" : "#16812B",
@@ -1169,11 +1169,11 @@
           "line_name" : "Commuter Line Rangkasbitung",
           "route" : "RANGKASBITUNG-SERPONG",
           "station_name" : "MAJA",
-          "time_at_station" : "23:16:00",
-          "train_no" : "1825D"
+          "time_at_station" : "23:23:00",
+          "train_no" : "1813"
         }
       ]
     }
   ],
-  "timestamp" : 1794990199
+  "timestamp" : 1796389505
 }

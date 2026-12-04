@@ -1,0 +1,26 @@
+{
+  "data" : [
+    [
+      {
+        "distance" : 0,
+        "i_lat" : -6.1109480000000005,
+        "i_long" : 106.880089,
+        "line" : 4,
+        "station_id" : "TPK",
+        "station_name" : "Tanjung Priok",
+        "time" : 0,
+        "transit" : false
+      },
+      {
+        "distance" : 2611,
+        "i_lat" : -6.1229681,
+        "i_long" : 106.8598038,
+        "line" : 0,
+        "station_id" : "JIS",
+        "station_name" : "Jakarta International Stadium",
+        "time" : 5,
+        "transit" : false
+      }
+    ]
+  ]
+}

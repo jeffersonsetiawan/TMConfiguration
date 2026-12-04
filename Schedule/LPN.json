@@ -1,132 +1,6 @@
 {
   "data" : [
     {
-      "dest_station" : "YK",
-      "dest_station_name" : "YOGYAKARTA",
-      "trains" : [
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "06:19:00",
-          "train_no" : "701"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "07:25:00",
-          "train_no" : "711"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "08:35:00",
-          "train_no" : "721"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "10:23:00",
-          "train_no" : "703"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "11:55:00",
-          "train_no" : "723"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "14:08:00",
-          "train_no" : "705"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "15:01:00",
-          "train_no" : "725"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "16:52:00",
-          "train_no" : "715"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "17:49:00",
-          "train_no" : "707"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "19:21:00",
-          "train_no" : "727"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "21:05:00",
-          "train_no" : "717"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "YK",
-          "dest_station_name" : "YOGYAKARTA",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "PALUR-YOGYAKARTA",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "21:57:00",
-          "train_no" : "709"
-        }
-      ]
-    },
-    {
       "dest_station" : "PL",
       "dest_station_name" : "PALUR",
       "trains" : [
@@ -137,7 +11,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "05:10:00",
+          "time_at_station" : "05:00:00",
           "train_no" : "720"
         },
         {
@@ -147,8 +21,8 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "06:06:00",
-          "train_no" : "730F"
+          "time_at_station" : "06:05:00",
+          "train_no" : "730"
         },
         {
           "color" : "#E30A16",
@@ -157,7 +31,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "07:10:00",
+          "time_at_station" : "07:00:00",
           "train_no" : "702"
         },
         {
@@ -177,7 +51,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "08:54:00",
+          "time_at_station" : "08:44:00",
           "train_no" : "722"
         },
         {
@@ -187,7 +61,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "11:01:00",
+          "time_at_station" : "10:12:00",
           "train_no" : "704"
         },
         {
@@ -197,17 +71,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "12:12:00",
-          "train_no" : "724"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "14:02:00",
+          "time_at_station" : "12:19:00",
           "train_no" : "714"
         },
         {
@@ -217,7 +81,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "15:06:00",
+          "time_at_station" : "14:02:00",
           "train_no" : "706"
         },
         {
@@ -227,17 +91,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "16:15:00",
-          "train_no" : "726"
-        },
-        {
-          "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
-          "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
-          "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "17:40:00",
+          "time_at_station" : "15:40:00",
           "train_no" : "716"
         },
         {
@@ -247,7 +101,7 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "18:13:00",
+          "time_at_station" : "17:20:00",
           "train_no" : "708"
         },
         {
@@ -257,31 +111,177 @@
           "line_name" : "Commuter Line Yogyakarta",
           "route" : "YOGYAKARTA-PALUR",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "20:20:00",
+          "time_at_station" : "18:06:00",
+          "train_no" : "726"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "19:13:00",
+          "train_no" : "718"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "20:38:00",
+          "train_no" : "736"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "PL",
+          "dest_station_name" : "PALUR",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "YOGYAKARTA-PALUR",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "23:00:00",
           "train_no" : "728"
+        }
+      ]
+    },
+    {
+      "dest_station" : "YK",
+      "dest_station_name" : "YOGYAKARTA",
+      "trains" : [
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "06:29:00",
+          "train_no" : "701"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
+          "route" : "PALUR-YOGYAKARTA",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "21:30:00",
-          "train_no" : "718A"
+          "time_at_station" : "07:29:00",
+          "train_no" : "711"
         },
         {
           "color" : "#E30A16",
-          "dest_station" : "PL",
-          "dest_station_name" : "PALUR",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
           "line_name" : "Commuter Line Yogyakarta",
-          "route" : "YOGYAKARTA-PALUR",
+          "route" : "PALUR-YOGYAKARTA",
           "station_name" : "LEMPUYANGAN",
-          "time_at_station" : "22:40:00",
-          "train_no" : "710"
+          "time_at_station" : "08:22:00",
+          "train_no" : "721"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "09:54:00",
+          "train_no" : "703"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "12:00:00",
+          "train_no" : "713"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "13:38:00",
+          "train_no" : "705"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "15:18:00",
+          "train_no" : "715"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "16:45:00",
+          "train_no" : "707"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "17:45:00",
+          "train_no" : "725"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "18:29:00",
+          "train_no" : "717"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "19:54:00",
+          "train_no" : "735"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "21:20:00",
+          "train_no" : "709"
+        },
+        {
+          "color" : "#E30A16",
+          "dest_station" : "YK",
+          "dest_station_name" : "YOGYAKARTA",
+          "line_name" : "Commuter Line Yogyakarta",
+          "route" : "PALUR-YOGYAKARTA",
+          "station_name" : "LEMPUYANGAN",
+          "time_at_station" : "22:36:00",
+          "train_no" : "727"
         }
       ]
     }
   ],
-  "timestamp" : 1794990214
+  "timestamp" : 1796389547
 }

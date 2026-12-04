@@ -68,7 +68,7 @@
         "line" : 6,
         "station_id" : "PRP",
         "station_name" : "Parung Panjang",
-        "time" : 9,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -78,7 +78,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -98,7 +98,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -108,219 +108,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 2413,
-        "i_lat" : -6.314823,
-        "i_long" : 106.675475,
-        "line" : 6,
-        "station_id" : "RU",
-        "station_name" : "Rawa Buntu",
-        "time" : 3,
-        "transit" : false
-      },
-      {
-        "distance" : 4566,
-        "i_lat" : -6.296963,
-        "i_long" : 106.712277,
-        "line" : 6,
-        "station_id" : "SDM",
-        "station_name" : "Sudimara",
-        "time" : 6,
-        "transit" : false
-      },
-      {
-        "distance" : 1994,
-        "i_lat" : -6.288927,
-        "i_long" : 106.728916,
-        "line" : 6,
-        "station_id" : "JMU",
-        "station_name" : "Jurang Mangu",
-        "time" : 3,
-        "transit" : false
-      },
-      {
-        "distance" : 2179,
-        "i_lat" : -6.276362,
-        "i_long" : 106.74273,
-        "line" : 6,
-        "station_id" : "PDJ",
-        "station_name" : "Pondok Ranji",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 6218,
-        "i_lat" : -6.237242,
-        "i_long" : 106.780334,
-        "line" : 6,
-        "station_id" : "KBY",
-        "station_name" : "Kebayoran",
-        "time" : 8,
-        "transit" : false
-      },
-      {
-        "distance" : 3737,
-        "i_lat" : -6.207404,
-        "i_long" : 106.79689,
-        "line" : 6,
-        "station_id" : "PLM",
-        "station_name" : "Palmerah",
-        "time" : 6,
-        "transit" : false
-      },
-      {
-        "distance" : 3191,
-        "i_lat" : -6.185545,
-        "i_long" : 106.811091,
-        "line" : 1,
-        "station_id" : "THB",
-        "station_name" : "Tanah Abang",
         "time" : 5,
-        "transit" : true
-      },
-      {
-        "distance" : 3632,
-        "i_lat" : -6.155215,
-        "i_long" : 106.800832,
-        "line" : 1,
-        "station_id" : "DU",
-        "station_name" : "Duri",
-        "time" : 6,
-        "transit" : false
-      },
-      {
-        "distance" : 1230,
-        "i_lat" : -6.144674,
-        "i_long" : 106.79867,
-        "line" : 1,
-        "station_id" : "AK",
-        "station_name" : "Angke",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 4102,
-        "i_lat" : -6.132549,
-        "i_long" : 106.826365,
-        "line" : 4,
-        "station_id" : "KPB",
-        "station_name" : "Kampung Bandan",
-        "time" : 8,
-        "transit" : false
-      }
-    ],
-    [
-      {
-        "distance" : 0,
-        "i_lat" : -6.332307,
-        "i_long" : 106.394373,
-        "line" : 6,
-        "station_id" : "MJ",
-        "station_name" : "Maja",
-        "time" : 0,
-        "transit" : false
-      },
-      {
-        "distance" : 1853,
-        "i_lat" : -6.33561,
-        "i_long" : 106.411216,
-        "line" : 3,
-        "station_id" : "CKY",
-        "station_name" : "Cikoya",
-        "time" : 3,
-        "transit" : false
-      },
-      {
-        "distance" : 2651,
-        "i_lat" : -6.328533,
-        "i_long" : 106.425991,
-        "line" : 6,
-        "station_id" : "TGS",
-        "station_name" : "Tigaraksa",
-        "time" : 5,
-        "transit" : false
-      },
-      {
-        "distance" : 2974,
-        "i_lat" : -6.327251,
-        "i_long" : 106.460812,
-        "line" : 6,
-        "station_id" : "TEJ",
-        "station_name" : "Tenjo",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 3902,
-        "i_lat" : -6.338021,
-        "i_long" : 106.491338,
-        "line" : 0,
-        "station_id" : "DAR",
-        "station_name" : "Daru",
-        "time" : 6,
-        "transit" : false
-      },
-      {
-        "distance" : 2675,
-        "i_lat" : -6.354349,
-        "i_long" : 106.508482,
-        "line" : 3,
-        "station_id" : "CJT",
-        "station_name" : "Cilejit",
-        "time" : 3,
-        "transit" : false
-      },
-      {
-        "distance" : 7025,
-        "i_lat" : -6.3441410000000005,
-        "i_long" : 106.568863,
-        "line" : 6,
-        "station_id" : "PRP",
-        "station_name" : "Parung Panjang",
-        "time" : 9,
-        "transit" : false
-      },
-      {
-        "distance" : 4370,
-        "i_lat" : -6.3348327,
-        "i_long" : 106.6040965,
-        "line" : 3,
-        "station_id" : "JTK",
-        "station_name" : "Jatake",
-        "time" : 5,
-        "transit" : false
-      },
-      {
-        "distance" : 1598,
-        "i_lat" : -6.329547,
-        "i_long" : 106.617853,
-        "line" : 3,
-        "station_id" : "CC",
-        "station_name" : "Cicayur",
-        "time" : 2,
-        "transit" : false
-      },
-      {
-        "distance" : 2519,
-        "i_lat" : -6.32484,
-        "i_long" : 106.640411,
-        "line" : 3,
-        "station_id" : "CSK",
-        "station_name" : "Cisauk",
-        "time" : 4,
-        "transit" : false
-      },
-      {
-        "distance" : 1784,
-        "i_lat" : -6.319871,
-        "i_long" : 106.66566,
-        "line" : 6,
-        "station_id" : "SRP",
-        "station_name" : "Serpong",
-        "time" : 4,
         "transit" : false
       },
       {
@@ -440,7 +228,7 @@
         "line" : 2,
         "station_id" : "CKI",
         "station_name" : "Cikini",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -450,7 +238,7 @@
         "line" : 2,
         "station_id" : "GDD",
         "station_name" : "Gondangdia",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -460,7 +248,7 @@
         "line" : 2,
         "station_id" : "JUA",
         "station_name" : "Juanda",
-        "time" : 7,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -470,7 +258,7 @@
         "line" : 2,
         "station_id" : "SW",
         "station_name" : "Sawah Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -480,7 +268,7 @@
         "line" : 2,
         "station_id" : "MGB",
         "station_name" : "Mangga Besar",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -490,7 +278,7 @@
         "line" : 2,
         "station_id" : "JAY",
         "station_name" : "Jayakarta",
-        "time" : 7,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -582,7 +370,7 @@
         "line" : 6,
         "station_id" : "PRP",
         "station_name" : "Parung Panjang",
-        "time" : 9,
+        "time" : 8,
         "transit" : false
       },
       {
@@ -592,7 +380,7 @@
         "line" : 3,
         "station_id" : "JTK",
         "station_name" : "Jatake",
-        "time" : 5,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -612,7 +400,7 @@
         "line" : 3,
         "station_id" : "CSK",
         "station_name" : "Cisauk",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -622,7 +410,7 @@
         "line" : 6,
         "station_id" : "SRP",
         "station_name" : "Serpong",
-        "time" : 4,
+        "time" : 5,
         "transit" : false
       },
       {
@@ -742,7 +530,7 @@
         "line" : 1,
         "station_id" : "MTR",
         "station_name" : "Matraman",
-        "time" : 2,
+        "time" : 4,
         "transit" : false
       },
       {
@@ -762,7 +550,7 @@
         "line" : 11,
         "station_id" : "POK",
         "station_name" : "Pondok Jati",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -772,7 +560,7 @@
         "line" : 11,
         "station_id" : "KMT",
         "station_name" : "Kramat",
-        "time" : 2,
+        "time" : 3,
         "transit" : false
       },
       {
@@ -782,7 +570,7 @@
         "line" : 11,
         "station_id" : "GST",
         "station_name" : "Gang Sentiong",
-        "time" : 1,
+        "time" : 2,
         "transit" : false
       },
       {
@@ -792,7 +580,7 @@
         "line" : 11,
         "station_id" : "PSE",
         "station_name" : "Pasar Senen",
-        "time" : 7,
+        "time" : 6,
         "transit" : false
       },
       {
@@ -812,7 +600,7 @@
         "line" : 11,
         "station_id" : "RJW",
         "station_name" : "Rajawali",
-        "time" : 3,
+        "time" : 4,
         "transit" : false
       },
       {
