@@ -523,7 +523,7 @@
         "station_id" : "DU",
         "station_name" : "Duri",
         "time" : 6,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 1700,
@@ -603,7 +603,7 @@
         "station_id" : "BPR",
         "station_name" : "Batu Ceper",
         "time" : 4,
-        "transit" : true
+        "transit" : false
       },
       {
         "distance" : 2028,

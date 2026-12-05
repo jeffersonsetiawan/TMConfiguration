@@ -81,7 +81,7 @@
         "station_id" : "DU",
         "station_name" : "Duri",
         "time" : 3,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 3632,
@@ -243,7 +243,7 @@
         "station_id" : "DU",
         "station_name" : "Duri",
         "time" : 3,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 3632,
@@ -293,7 +293,7 @@
         "station_id" : "MRI",
         "station_name" : "Manggarai",
         "time" : 8,
-        "transit" : true
+        "transit" : false
       },
       {
         "distance" : 1275,

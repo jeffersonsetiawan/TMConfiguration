@@ -79,7 +79,7 @@
         "station_id" : "DU",
         "station_name" : "Duri",
         "time" : 6,
-        "transit" : false
+        "transit" : true
       },
       {
         "distance" : 1700,
